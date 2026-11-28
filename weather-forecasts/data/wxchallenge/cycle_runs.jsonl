@@ -486,3 +486,7 @@
 {"fetched_at_utc":"2026-11-28T16:00:09+00:00","station":"PAYA","target_date":"2026-11-25","model":"GFS","init_time_utc":"2026-11-24T18","error":"IncompleteCycle: 9 of 9 forecast hours not posted yet (f012-f036)"}
 {"fetched_at_utc":"2026-11-28T16:00:09+00:00","station":"PAYA","target_date":"2026-11-24","model":"RRFS","init_time_utc":"2026-11-23T18","error":"IncompleteCycle: 25 of 25 forecast hours not posted yet (f012-f036)"}
 {"fetched_at_utc":"2026-11-28T16:00:09+00:00","station":"PAYA","target_date":"2026-11-24","model":"GFS","init_time_utc":"2026-11-23T18","error":"IncompleteCycle: 9 of 9 forecast hours not posted yet (f012-f036)"}
+{"fetched_at_utc":"2026-11-28T20:06:13+00:00","station":"PAYA","target_date":"2026-11-29","model":"GFS_MOS","init_time_utc":"2026-11-28T12","tmax_f":36.0,"tmin_f":26,"wind_max_kt":3.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-28T20:06:13+00:00","station":"PAYA","target_date":"2026-11-29","model":"NBM","init_time_utc":"2026-11-28T18","tmax_f":33.0,"tmin_f":23.0,"wind_max_kt":3.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-28T20:06:13+00:00","station":"PAYA","target_date":"2026-11-29","model":"USL","init_time_utc":"2026-11-28T12","tmax_f":35.0,"tmin_f":24.0,"wind_max_kt":6.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-28T20:06:13+00:00","station":"PAYA","target_date":"2026-11-28","model":"RRFS","init_time_utc":"2026-11-27T12","error":"IncompleteCycle: 25 of 25 forecast hours not posted yet (f018-f042)"}
