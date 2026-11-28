@@ -15573,7 +15573,7 @@
     }
   },
   "period_start": "2026-10-12",
-  "generated_at_utc": "2026-11-28T14:48:18+00:00",
+  "generated_at_utc": "2026-11-28T16:00:10+00:00",
   "observations": [
     {
       "date": "2026-10-12",
@@ -21251,14 +21251,14 @@
   },
   "today": {
     "date": "2026-11-28",
-    "through_utc": "2026-11-28T12:53",
-    "n_obs": 7,
+    "through_utc": "2026-11-28T15:40",
+    "n_obs": 9,
     "provisional": true,
     "obs": {
-      "tmax_f": 38,
+      "tmax_f": 39,
       "tmin_f": 37,
       "wind_max_kt": 11,
-      "precip_in": 0.12
+      "precip_in": 0.56
     },
     "models": {},
     "cycles": {
@@ -21270,8 +21270,78 @@
             "wind_max_kt": 12,
             "precip_in": 0.8
           },
-          "points": 17.4,
+          "points": 6.9,
           "run": "2026-11-27T12"
+        },
+        "18": {
+          "forecast": {
+            "tmax_f": 39,
+            "tmin_f": 32,
+            "wind_max_kt": 9,
+            "precip_in": 0.75
+          },
+          "points": 7.9,
+          "run": "2026-11-27T18"
+        }
+      },
+      "RRFS": {
+        "18": {
+          "forecast": {
+            "tmax_f": 40,
+            "tmin_f": 30,
+            "wind_max_kt": 9,
+            "precip_in": 0.91
+          },
+          "points": 12.5,
+          "run": "2026-11-27T18"
+        }
+      },
+      "GFS": {
+        "18": {
+          "forecast": {
+            "tmax_f": 44,
+            "tmin_f": 39,
+            "wind_max_kt": 19,
+            "precip_in": 1.0
+          },
+          "points": 15.4,
+          "run": "2026-11-27T18"
+        }
+      },
+      "IFS": {
+        "12": {
+          "forecast": {
+            "tmax_f": 42,
+            "tmin_f": 35,
+            "wind_max_kt": 12,
+            "precip_in": 0.62
+          },
+          "points": 6.1,
+          "run": "2026-11-27T12"
+        }
+      },
+      "IFS_HRES": {
+        "12": {
+          "forecast": {
+            "tmax_f": 41,
+            "tmin_f": 34,
+            "wind_max_kt": 12,
+            "precip_in": 0.62
+          },
+          "points": 6.1,
+          "run": "2026-11-27T12"
+        }
+      },
+      "GFS_MOS": {
+        "18": {
+          "forecast": {
+            "tmax_f": 42,
+            "tmin_f": 33,
+            "wind_max_kt": 9,
+            "precip_in": 0.27
+          },
+          "points": 13.2,
+          "run": "2026-11-27T18"
         }
       }
     }

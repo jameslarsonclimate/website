@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-28T13:05:06+00:00",
+  "generated_at_utc": "2026-11-28T16:00:09+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Yakutat, AK (PAYA)",
@@ -188,7 +188,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-11-28T14",
+      "init_time_utc": "2026-11-28T15",
       "valid_range_utc": [
         "2026-11-29T06",
         "2026-11-30T06"
@@ -201,7 +201,7 @@
       "precip_in": null,
       "init_time_utc": null,
       "valid_range_utc": null,
-      "error": "no USL run for 2026-11-29 available at 2026-11-28 15Z"
+      "error": "no USL run for 2026-11-29 available at 2026-11-28 16Z"
     },
     "ENS": {
       "tmax_f": 34.4,
@@ -936,7 +936,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-11-28T13:05:06+00:00",
+    "checked_at_utc": "2026-11-28T16:00:09+00:00",
     "connectivity": false,
     "failed": [
       "HRRRCAST",
