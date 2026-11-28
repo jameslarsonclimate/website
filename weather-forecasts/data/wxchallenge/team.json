@@ -3,8 +3,8 @@
  "school": "csu",
  "school_label": "Colorado State Univ.",
  "season": "26-27",
- "fetched_at_utc": "2026-11-24T22:03:26+00:00",
- "generated_at_utc": "2026-11-24T22:14:29+00:00",
+ "fetched_at_utc": "2026-11-28T13:05:06+00:00",
+ "generated_at_utc": "2026-11-28T15:30:28+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Mothmn": {
@@ -1674,29 +1674,61 @@
      },
      "points": 3.5,
      "summary": "Clear, calm ridge day at PAYA. The high is cut to 33\u00b0F, below the 36.5 consensus, because every model ran 4\u20136\u00b0F too warm on the last two clear days. The low is 23\u00b0F, between GFS MOS and the consensus, since the air is moister than last night. Light wind and no precipitation."
+    },
+    "2026-11-24": {
+     "forecast": {
+      "tmax_f": 37,
+      "tmin_f": 23,
+      "wind_max_kt": 11,
+      "precip_in": 0.03
+     },
+     "error": {
+      "tmax_f": -4,
+      "tmin_f": 2,
+      "wind_max_kt": 2,
+      "precip_in": 0.03
+     },
+     "points": 8.2,
+     "summary": "A glancing front passes Monday night with easterly downslope over an entrenched cold pool. Low early in clear, calm air near MOS (23); high below consensus because models run warm here (37); brief frontal wind of 11 kt; light precip of 0.03."
+    },
+    "2026-11-25": {
+     "forecast": {
+      "tmax_f": 40,
+      "tmin_f": 33,
+      "wind_max_kt": 14,
+      "precip_in": 0.45
+     },
+     "error": {
+      "tmax_f": -2,
+      "tmin_f": 2,
+      "wind_max_kt": 6,
+      "precip_in": 0.31
+     },
+     "points": 14.3,
+     "summary": "The brief is stale (it is for 11-24), so I forecast from the AFD and regime. The gale low passes offshore at the start of the window, then onshore flow and another wave arrive late, giving rain at mild temperatures, a breezy SE wind and moderate totals."
     }
    },
    "summary": {
-    "n_days": 5,
-    "total_points": 24.8,
-    "mean_points": 4.96,
+    "n_days": 7,
+    "total_points": 47.3,
+    "mean_points": 6.76,
     "bias": {
-     "tmax_f": 1.043,
-     "tmin_f": 2.522,
-     "wind_max_kt": 0.807,
-     "precip_in": -0.014
+     "tmax_f": -0.329,
+     "tmin_f": 2.343,
+     "wind_max_kt": 1.821,
+     "precip_in": 0.048
     },
     "mae": {
-     "tmax_f": 1.779,
-     "tmin_f": 2.522,
-     "wind_max_kt": 0.807,
-     "precip_in": 0.032
+     "tmax_f": 2.184,
+     "tmin_f": 2.343,
+     "wind_max_kt": 1.821,
+     "precip_in": 0.079
     },
     "n_eff": {
-     "tmax_f": 4.94,
-     "tmin_f": 4.94,
-     "wind_max_kt": 4.99,
-     "precip_in": 4.97
+     "tmax_f": 6.84,
+     "tmin_f": 6.84,
+     "wind_max_kt": 6.96,
+     "precip_in": 6.91
     }
    },
    "summary_hindcast": {
@@ -1788,46 +1820,46 @@
        },
        "points": 4.5,
        "summary": "Clear, calm ridge day with a cold pool. High trimmed below consensus because the models are running much too warm; low between MOS (+3 for its recent cold bias) and USL; light wind; dry."
+      },
+      "2026-11-24": {
+       "forecast": {
+        "tmax_f": 36,
+        "tmin_f": 22,
+        "wind_max_kt": 11,
+        "precip_in": 0.03
+       },
+       "error": {
+        "tmax_f": -5,
+        "tmin_f": 1,
+        "wind_max_kt": 2,
+        "precip_in": 0.03
+       },
+       "points": 8.2,
+       "summary": "The models are running 8\u201316\u00b0F too warm on today's cold, clear, calm air at Yakutat, so I've gone colder than consensus: high 36\u00b0F, low 22\u00b0F near the 06Z start before clouds arrive. Wind is near IFS at 11 kt, and the weak front gives light precip of 0.03\"."
       }
      },
      "summary": {
-      "n_days": 4,
-      "total_points": 20.0,
-      "mean_points": 5.0,
+      "n_days": 5,
+      "total_points": 28.2,
+      "mean_points": 5.64,
       "bias": {
-       "tmax_f": 1.534,
-       "tmin_f": 2.558,
-       "wind_max_kt": 0.755,
-       "precip_in": 0.011
+       "tmax_f": 0.019,
+       "tmin_f": 2.196,
+       "wind_max_kt": 1.023,
+       "precip_in": 0.016
       },
       "mae": {
-       "tmax_f": 1.978,
-       "tmin_f": 2.558,
-       "wind_max_kt": 0.755,
-       "precip_in": 0.011
+       "tmax_f": 2.679,
+       "tmin_f": 2.196,
+       "wind_max_kt": 1.023,
+       "precip_in": 0.016
       },
       "n_eff": {
-       "tmax_f": 3.97,
-       "tmin_f": 3.97,
-       "wind_max_kt": 3.99,
-       "precip_in": 3.98
+       "tmax_f": 4.94,
+       "tmin_f": 4.94,
+       "wind_max_kt": 4.99,
+       "precip_in": 4.97
       }
-     },
-     "today": {
-      "forecast": {
-       "tmax_f": 36,
-       "tmin_f": 22,
-       "wind_max_kt": 11,
-       "precip_in": 0.03
-      },
-      "error": {
-       "tmax_f": -5,
-       "tmin_f": 3,
-       "wind_max_kt": 3,
-       "precip_in": -0.03
-      },
-      "points": 10.7,
-      "summary": "The models are running 8\u201316\u00b0F too warm on today's cold, clear, calm air at Yakutat, so I've gone colder than consensus: high 36\u00b0F, low 22\u00b0F near the 06Z start before clouds arrive. Wind is near IFS at 11 kt, and the weak front gives light precip of 0.03\"."
      }
     },
     "21Z": {
@@ -1895,46 +1927,62 @@
        },
        "points": 5.0,
        "summary": "Clear, calm ridge day: models ran about 11 F warm in today's cold pool, so the high goes well under consensus at 30 (newest HRRR minus a bit) and the low near MOS at 21. Light wind with some evening outflow risk; dry."
+      },
+      "2026-11-24": {
+       "forecast": {
+        "tmax_f": 37,
+        "tmin_f": 23,
+        "wind_max_kt": 11,
+        "precip_in": 0.03
+       },
+       "error": {
+        "tmax_f": -4,
+        "tmin_f": 2,
+        "wind_max_kt": 2,
+        "precip_in": 0.03
+       },
+       "points": 8.2,
+       "summary": "A glancing front passes Monday night with easterly downslope over an entrenched cold pool. Low early in clear, calm air near MOS (23); high below consensus because models run warm here (37); brief frontal wind of 11 kt; light precip of 0.03."
+      },
+      "2026-11-25": {
+       "forecast": {
+        "tmax_f": 40,
+        "tmin_f": 33,
+        "wind_max_kt": 14,
+        "precip_in": 0.45
+       },
+       "error": {
+        "tmax_f": -2,
+        "tmin_f": 2,
+        "wind_max_kt": 6,
+        "precip_in": 0.31
+       },
+       "points": 14.3,
+       "summary": "The brief is stale (it is for 11-24), so I forecast from the AFD and regime. The gale low passes offshore at the start of the window, then onshore flow and another wave arrive late, giving rain at mild temperatures, a breezy SE wind and moderate totals."
       }
      },
      "summary": {
-      "n_days": 4,
-      "total_points": 24.0,
-      "mean_points": 6.0,
+      "n_days": 6,
+      "total_points": 46.5,
+      "mean_points": 7.75,
       "bias": {
-       "tmax_f": 0.213,
-       "tmin_f": 2.479,
-       "wind_max_kt": 1.274,
-       "precip_in": -0.011
+       "tmax_f": -1.012,
+       "tmin_f": 2.294,
+       "wind_max_kt": 2.267,
+       "precip_in": 0.058
       },
       "mae": {
-       "tmax_f": 2.778,
-       "tmin_f": 2.479,
-       "wind_max_kt": 1.274,
-       "precip_in": 0.011
+       "tmax_f": 2.849,
+       "tmin_f": 2.294,
+       "wind_max_kt": 2.267,
+       "precip_in": 0.072
       },
       "n_eff": {
-       "tmax_f": 3.97,
-       "tmin_f": 3.97,
-       "wind_max_kt": 3.99,
-       "precip_in": 3.98
+       "tmax_f": 5.9,
+       "tmin_f": 5.9,
+       "wind_max_kt": 5.97,
+       "precip_in": 5.94
       }
-     },
-     "today": {
-      "forecast": {
-       "tmax_f": 37,
-       "tmin_f": 23,
-       "wind_max_kt": 11,
-       "precip_in": 0.03
-      },
-      "error": {
-       "tmax_f": -4,
-       "tmin_f": 4,
-       "wind_max_kt": 3,
-       "precip_in": -0.03
-      },
-      "points": 10.7,
-      "summary": "A glancing front passes Monday night with easterly downslope over an entrenched cold pool. Low early in clear, calm air near MOS (23); high below consensus because models run warm here (37); brief frontal wind of 11 kt; light precip of 0.03."
      }
     },
     "2350Z": {
@@ -2342,26 +2390,5 @@
    }
   }
  },
- "today": {
-  "date": "2026-11-24",
-  "status": null,
-  "forecasters": {
-   "Claude": {
-    "forecast": {
-     "tmax_f": 37,
-     "tmin_f": 23,
-     "wind_max_kt": 11,
-     "precip_in": 0.03
-    },
-    "error": {
-     "tmax_f": -4,
-     "tmin_f": 4,
-     "wind_max_kt": 3,
-     "precip_in": -0.03
-    },
-    "points": 10.7,
-    "summary": "A glancing front passes Monday night with easterly downslope over an entrenched cold pool. Low early in clear, calm air near MOS (23); high below consensus because models run warm here (37); brief frontal wind of 11 kt; light precip of 0.03."
-   }
-  }
- }
+ "today": null
 }
