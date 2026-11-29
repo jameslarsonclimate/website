@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T19:30:10+00:00",
+  "generated_at_utc": "2026-11-29T20:13:14+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Yakutat, AK (PAYA)",
@@ -70,18 +70,18 @@
       "wind_window": "LST"
     },
     "IFS": {
-      "tmax_f": 32.3,
-      "tmin_f": 27.3,
-      "wind_max_kt": 7.0,
+      "tmax_f": 32.8,
+      "tmin_f": 27.8,
+      "wind_max_kt": 7.1,
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-29T06",
+      "init_time_utc": "2026-11-29T12",
       "valid_range_utc": [
         "2026-11-30T06",
         "2026-12-01T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 5.4,
+      "wind_max_kt_06z": 5.1,
       "wind_window_utc": [
         "2026-11-30T09",
         "2026-12-01T09"
@@ -89,17 +89,17 @@
       "wind_window": "LST"
     },
     "IFS_HRES": {
-      "tmax_f": 31.6,
-      "tmin_f": 26.2,
-      "wind_max_kt": 6.1,
-      "wind_max_kt_06z": 4.5,
+      "tmax_f": 32.1,
+      "tmin_f": 26.7,
+      "wind_max_kt": 6.2,
+      "wind_max_kt_06z": 4.3,
       "wind_window": "LST",
       "wind_window_utc": [
         "2026-11-30T09",
         "2026-12-01T09"
       ],
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-29T06",
+      "init_time_utc": "2026-11-29T12",
       "valid_range_utc": [
         "2026-11-30T06",
         "2026-12-01T06"
@@ -832,8 +832,8 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 32.2,
-      "tmin_f": 22.2,
+      "tmax_f": 32.3,
+      "tmin_f": 22.3,
       "wind_max_kt": 5.9,
       "precip_in": 0.0,
       "method": {
@@ -946,7 +946,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-11-29T19:30:10+00:00",
+    "checked_at_utc": "2026-11-29T20:13:14+00:00",
     "connectivity": false,
     "failed": [
       "HRRRCAST"
@@ -1045,6 +1045,24 @@
         "tmax_f": null,
         "tmin_f": null,
         "wind_max_kt": null,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-29T12"
+      }
+    },
+    "IFS": {
+      "12": {
+        "tmax_f": 32.8,
+        "tmin_f": 27.8,
+        "wind_max_kt": 7.1,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-29T12"
+      }
+    },
+    "IFS_HRES": {
+      "12": {
+        "tmax_f": 32.1,
+        "tmin_f": 26.7,
+        "wind_max_kt": 6.2,
         "precip_in": 0.0,
         "init_time_utc": "2026-11-29T12"
       }
