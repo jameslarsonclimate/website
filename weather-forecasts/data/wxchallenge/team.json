@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-11-28T13:05:06+00:00",
- "generated_at_utc": "2026-11-28T23:40:44+00:00",
+ "generated_at_utc": "2026-11-29T15:38:29+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Mothmn": {
@@ -1894,6 +1894,22 @@
        "wind_max_kt": 4.99,
        "precip_in": 4.97
       }
+     },
+     "today": {
+      "forecast": {
+       "tmax_f": 34,
+       "tmin_f": 23,
+       "wind_max_kt": 5,
+       "precip_in": 0.0
+      },
+      "error": {
+       "tmax_f": 1,
+       "tmin_f": -5,
+       "wind_max_kt": 2,
+       "precip_in": 0.0
+      },
+      "points": 7.0,
+      "summary": "Dry, clear, calm day after the front: no precip, a high of about 34 set early in the window, a cold clear-night low shaded below consensus to 23 (fog risk keeps it off the full MOS\u22123 rule), and light winds near 5 kt."
      }
     },
     "21Z": {
@@ -2458,5 +2474,26 @@
    }
   }
  },
- "today": null
+ "today": {
+  "date": "2026-11-29",
+  "status": null,
+  "forecasters": {
+   "Claude": {
+    "forecast": {
+     "tmax_f": 34,
+     "tmin_f": 23,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 1,
+     "tmin_f": -5,
+     "wind_max_kt": 2,
+     "precip_in": 0.0
+    },
+    "points": 7.0,
+    "summary": "Dry, clear, calm day after the front: no precip, a high of about 34 set early in the window, a cold clear-night low shaded below consensus to 23 (fog risk keeps it off the full MOS\u22123 rule), and light winds near 5 kt."
+   }
+  }
+ }
 }
