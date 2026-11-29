@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-11-29T16:00:08+00:00",
- "generated_at_utc": "2026-11-29T18:00:39+00:00",
+ "generated_at_utc": "2026-11-29T18:30:33+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Mothmn": {
@@ -1740,6 +1740,23 @@
      "points": 4.2,
      "summary": "A weak front brings warm southerly flow and afternoon rain on Friday. The high is at consensus +1. The low comes early in the cool, dry evening air near GFS_MOS/USL. Wind follows IFS's frontal peak, and rain is slightly above consensus.",
      "hindcast": true
+    },
+    "2026-11-28": {
+     "forecast": {
+      "tmax_f": 40,
+      "tmin_f": 29,
+      "wind_max_kt": 10,
+      "precip_in": 0.72
+     },
+     "error": {
+      "tmax_f": 0,
+      "tmin_f": -3,
+      "wind_max_kt": -3,
+      "precip_in": -0.22
+     },
+     "points": 6.7,
+     "summary": "An onshore front brings about 0.7 in of rain overnight with a high near 40. It clears and goes calm Saturday evening, so the 06Z low should fall below guidance to about 29. Wind peaks near 10 kt as the front passes.",
+     "hindcast": true
     }
    },
    "summary": {
@@ -1766,26 +1783,26 @@
     }
    },
    "summary_hindcast": {
-    "n_days": 18,
-    "total_points": 110.3,
-    "mean_points": 6.13,
+    "n_days": 19,
+    "total_points": 117.0,
+    "mean_points": 6.16,
     "bias": {
-     "tmax_f": -0.107,
-     "tmin_f": 0.94,
-     "wind_max_kt": 0.572,
-     "precip_in": -0.056
+     "tmax_f": -0.092,
+     "tmin_f": 0.393,
+     "wind_max_kt": 0.253,
+     "precip_in": -0.075
     },
     "mae": {
-     "tmax_f": 1.534,
-     "tmin_f": 2.146,
-     "wind_max_kt": 1.592,
-     "precip_in": 0.125
+     "tmax_f": 1.321,
+     "tmin_f": 2.264,
+     "wind_max_kt": 1.718,
+     "precip_in": 0.135
     },
     "n_eff": {
-     "tmax_f": 12.99,
-     "tmin_f": 12.99,
-     "wind_max_kt": 16.67,
-     "precip_in": 15.03
+     "tmax_f": 13.1,
+     "tmin_f": 13.1,
+     "wind_max_kt": 17.32,
+     "precip_in": 15.36
     }
    },
    "runs": {
@@ -1904,11 +1921,11 @@
       },
       "error": {
        "tmax_f": 1,
-       "tmin_f": -3,
+       "tmin_f": -2,
        "wind_max_kt": 2,
        "precip_in": 0.0
       },
-      "points": 5.0,
+      "points": 4.0,
       "summary": "Dry, clear, calm day after the front: no precip, a high of about 34 set early in the window, a cold clear-night low shaded below consensus to 23 (fog risk keeps it off the full MOS\u22123 rule), and light winds near 5 kt."
      }
     },
@@ -2422,6 +2439,23 @@
        "points": 4.2,
        "summary": "A weak front brings warm southerly flow and afternoon rain on Friday. The high is at consensus +1. The low comes early in the cool, dry evening air near GFS_MOS/USL. Wind follows IFS's frontal peak, and rain is slightly above consensus.",
        "hindcast": true
+      },
+      "2026-11-28": {
+       "forecast": {
+        "tmax_f": 40,
+        "tmin_f": 29,
+        "wind_max_kt": 10,
+        "precip_in": 0.72
+       },
+       "error": {
+        "tmax_f": 0,
+        "tmin_f": -3,
+        "wind_max_kt": -3,
+        "precip_in": -0.22
+       },
+       "points": 6.7,
+       "summary": "An onshore front brings about 0.7 in of rain overnight with a high near 40. It clears and goes calm Saturday evening, so the 06Z low should fall below guidance to about 29. Wind peaks near 10 kt as the front passes.",
+       "hindcast": true
       }
      },
      "summary": {
@@ -2448,26 +2482,26 @@
       }
      },
      "summary_hindcast": {
-      "n_days": 18,
-      "total_points": 110.3,
-      "mean_points": 6.13,
+      "n_days": 19,
+      "total_points": 117.0,
+      "mean_points": 6.16,
       "bias": {
-       "tmax_f": -0.107,
-       "tmin_f": 0.94,
-       "wind_max_kt": 0.572,
-       "precip_in": -0.056
+       "tmax_f": -0.092,
+       "tmin_f": 0.393,
+       "wind_max_kt": 0.253,
+       "precip_in": -0.075
       },
       "mae": {
-       "tmax_f": 1.534,
-       "tmin_f": 2.146,
-       "wind_max_kt": 1.592,
-       "precip_in": 0.125
+       "tmax_f": 1.321,
+       "tmin_f": 2.264,
+       "wind_max_kt": 1.718,
+       "precip_in": 0.135
       },
       "n_eff": {
-       "tmax_f": 12.99,
-       "tmin_f": 12.99,
-       "wind_max_kt": 16.67,
-       "precip_in": 15.03
+       "tmax_f": 13.1,
+       "tmin_f": 13.1,
+       "wind_max_kt": 17.32,
+       "precip_in": 15.36
       }
      }
     }
@@ -2487,11 +2521,11 @@
     },
     "error": {
      "tmax_f": 1,
-     "tmin_f": -3,
+     "tmin_f": -2,
      "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 5.0,
+    "points": 4.0,
     "summary": "Dry, clear, calm day after the front: no precip, a high of about 34 set early in the window, a cold clear-night low shaded below consensus to 23 (fog risk keeps it off the full MOS\u22123 rule), and light winds near 5 kt."
    }
   }
