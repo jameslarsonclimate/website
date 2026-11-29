@@ -6534,7 +6534,7 @@
     }
   },
   "period_start": "2026-10-24",
-  "generated_at_utc": "2026-11-28T15:35:30+00:00",
+  "generated_at_utc": "2026-11-28T23:32:28+00:00",
   "observations": [
     {
       "date": "2026-10-24",
@@ -11391,13 +11391,13 @@
   },
   "today": {
     "date": "2026-11-28",
-    "through_utc": "2026-11-28T15:15",
-    "n_obs": 9,
+    "through_utc": "2026-11-28T23:15",
+    "n_obs": 17,
     "provisional": true,
     "obs": {
-      "tmax_f": 34,
+      "tmax_f": 48,
       "tmin_f": 21,
-      "wind_max_kt": 4,
+      "wind_max_kt": 12,
       "precip_in": 0.0
     },
     "models": {}
