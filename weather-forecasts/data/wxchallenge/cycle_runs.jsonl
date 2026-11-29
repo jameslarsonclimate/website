@@ -520,3 +520,6 @@
 {"fetched_at_utc":"2026-11-29T16:00:08+00:00","station":"PAYA","target_date":"2026-11-25","model":"NBM","init_time_utc":"2026-11-24T18","tmax_f":39.0,"tmin_f":31.0,"wind_max_kt":7.0,"precip_in":0.07}
 {"fetched_at_utc":"2026-11-29T16:00:08+00:00","station":"PAYA","target_date":"2026-11-25","model":"USL","init_time_utc":"2026-11-24T22","tmax_f":41.0,"tmin_f":31.0,"wind_max_kt":10.0,"precip_in":0.26}
 {"fetched_at_utc":"2026-11-29T16:00:08+00:00","station":"PAYA","target_date":"2026-11-24","model":"RRFS","init_time_utc":"2026-11-23T18","tmax_f":38.2,"tmin_f":27.5,"wind_max_kt":7.5,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-29T16:30:10+00:00","station":"PAYA","target_date":"2026-11-24","model":"GFS","init_time_utc":"2026-11-23T18","tmax_f":42.1,"tmin_f":35.2,"wind_max_kt":10.5,"precip_in":0.02}
+{"fetched_at_utc":"2026-11-29T16:30:10+00:00","station":"PAYA","target_date":"2026-11-24","model":"GFS_MOS","init_time_utc":"2026-11-23T18","tmax_f":40.0,"tmin_f":23.0,"wind_max_kt":4.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-29T16:30:10+00:00","station":"PAYA","target_date":"2026-11-24","model":"USL","init_time_utc":"2026-11-23T22","tmax_f":39.0,"tmin_f":24.0,"wind_max_kt":9.0,"precip_in":0.03}

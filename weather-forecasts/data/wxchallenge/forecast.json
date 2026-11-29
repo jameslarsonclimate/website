@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T16:00:08+00:00",
+  "generated_at_utc": "2026-11-29T16:30:10+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Yakutat, AK (PAYA)",
@@ -127,8 +127,8 @@
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 33.0,
-      "tmin_f": 19.0,
+      "tmax_f": 30.0,
+      "tmin_f": 20.0,
       "wind_max_kt": 3.0,
       "wind_max_kt_06z": 3.0,
       "wind_window": "LST",
@@ -141,20 +141,20 @@
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.02,
-          "12-18": 0.04,
+          "06-12": 0.04,
+          "12-18": 0.03,
           "18-00": 0.05,
-          "00-06": 0.0
+          "00-06": 0.02
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
           0.05,
-          0.106
+          0.133
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-11-29T06",
+      "init_time_utc": "2026-11-29T12",
       "valid_range_utc": [
         "2026-11-30T06",
         "2026-12-01T06"
@@ -195,13 +195,15 @@
       ]
     },
     "USL": {
-      "tmax_f": null,
-      "tmin_f": null,
-      "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
-      "error": "no USL run for 2026-11-30 available at 2026-11-29 16Z"
+      "tmax_f": 33.0,
+      "tmin_f": 22.0,
+      "wind_max_kt": 7.0,
+      "precip_in": 0.0,
+      "init_time_utc": "2026-11-29T12",
+      "valid_range_utc": [
+        "2026-11-30T06",
+        "2026-12-01T06"
+      ]
     },
     "ENS": {
       "tmax_f": 32.8,
@@ -830,8 +832,8 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 32.6,
-      "tmin_f": 22.1,
+      "tmax_f": 32.3,
+      "tmin_f": 22.2,
       "wind_max_kt": 5.9,
       "precip_in": 0.0,
       "method": {
@@ -844,16 +846,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.129,
-            "RRFS": 0.145,
-            "IFS": 0.168,
-            "GFS": 0.112,
-            "GFS_MOS": 0.153,
-            "NBM": 0.144,
-            "ENS": 0.149
+            "HRRR": 0.115,
+            "RRFS": 0.128,
+            "IFS": 0.149,
+            "GFS": 0.099,
+            "GFS_MOS": 0.136,
+            "NBM": 0.128,
+            "USL": 0.113,
+            "ENS": 0.133
           },
           "excluded_same_model": [
             "IFS_HRES"
@@ -868,16 +872,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.105,
-            "RRFS": 0.139,
-            "IFS_HRES": 0.129,
-            "GFS": 0.028,
-            "GFS_MOS": 0.392,
-            "NBM": 0.159,
-            "ENS": 0.048
+            "HRRR": 0.083,
+            "RRFS": 0.111,
+            "IFS_HRES": 0.102,
+            "GFS": 0.023,
+            "GFS_MOS": 0.311,
+            "NBM": 0.126,
+            "USL": 0.206,
+            "ENS": 0.038
           },
           "excluded_same_model": [
             "IFS"
@@ -892,16 +898,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.148,
-            "RRFS": 0.155,
-            "IFS_HRES": 0.184,
-            "GFS": 0.09,
-            "GFS_MOS": 0.122,
-            "NBM": 0.123,
-            "ENS": 0.178
+            "HRRR": 0.129,
+            "RRFS": 0.135,
+            "IFS_HRES": 0.16,
+            "GFS": 0.079,
+            "GFS_MOS": 0.107,
+            "NBM": 0.108,
+            "USL": 0.127,
+            "ENS": 0.156
           },
           "excluded_same_model": [
             "IFS"
@@ -916,16 +924,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.112,
-            "RRFS": 0.152,
-            "IFS": 0.159,
-            "GFS": 0.127,
-            "GFS_MOS": 0.084,
-            "NBM": 0.125,
-            "ENS": 0.241
+            "HRRR": 0.096,
+            "RRFS": 0.13,
+            "IFS": 0.136,
+            "GFS": 0.109,
+            "GFS_MOS": 0.072,
+            "NBM": 0.107,
+            "USL": 0.144,
+            "ENS": 0.206
           },
           "excluded_same_model": [
             "IFS_HRES"
@@ -936,11 +946,10 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-11-29T16:00:08+00:00",
+    "checked_at_utc": "2026-11-29T16:30:10+00:00",
     "connectivity": false,
     "failed": [
-      "HRRRCAST",
-      "USL"
+      "HRRRCAST"
     ],
     "carried_over": []
   },
@@ -968,6 +977,24 @@
         "tmax_f": 33.1,
         "tmin_f": 31.5,
         "wind_max_kt": 5.3,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-29T12"
+      }
+    },
+    "GFS_MOS": {
+      "12": {
+        "tmax_f": 30.0,
+        "tmin_f": 20.0,
+        "wind_max_kt": 3.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-29T12"
+      }
+    },
+    "USL": {
+      "12": {
+        "tmax_f": 33.0,
+        "tmin_f": 22.0,
+        "wind_max_kt": 7.0,
         "precip_in": 0.0,
         "init_time_utc": "2026-11-29T12"
       }
