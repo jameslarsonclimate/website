@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T22:07:21+00:00",
+  "generated_at_utc": "2026-11-29T22:22:44+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Yakutat, AK (PAYA)",
@@ -128,8 +128,8 @@
     },
     "GFS_MOS": {
       "tmax_f": 30.0,
-      "tmin_f": 20.0,
-      "wind_max_kt": 3.0,
+      "tmin_f": 17.0,
+      "wind_max_kt": 4.0,
       "wind_max_kt_06z": 3.0,
       "wind_window": "LST",
       "wind_window_utc": [
@@ -137,24 +137,24 @@
         "2026-12-01T09"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 5,
+      "pop06_max_pct": 6,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.04,
-          "12-18": 0.03,
-          "18-00": 0.05,
-          "00-06": 0.02
+          "12-18": 0.05,
+          "18-00": 0.06,
+          "00-06": 0.01
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.05,
-          0.133
+          0.06,
+          0.151
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-11-29T12",
+      "init_time_utc": "2026-11-29T18",
       "valid_range_utc": [
         "2026-11-30T06",
         "2026-12-01T06"
@@ -833,8 +833,8 @@
     },
     "CONSENSUS": {
       "tmax_f": 32.3,
-      "tmin_f": 22.2,
-      "wind_max_kt": 5.9,
+      "tmin_f": 21.3,
+      "wind_max_kt": 6.0,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -946,7 +946,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-11-29T22:07:21+00:00",
+    "checked_at_utc": "2026-11-29T22:22:44+00:00",
     "connectivity": false,
     "failed": [
       "HRRRCAST"
@@ -1009,6 +1009,13 @@
         "wind_max_kt": 3.0,
         "precip_in": 0.0,
         "init_time_utc": "2026-11-29T12"
+      },
+      "18": {
+        "tmax_f": 30.0,
+        "tmin_f": 17.0,
+        "wind_max_kt": 4.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-29T18"
       }
     },
     "USL": {
