@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T20:13:14+00:00",
+  "generated_at_utc": "2026-11-29T20:43:51+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Yakutat, AK (PAYA)",
@@ -51,18 +51,19 @@
       "wind_window": "LST"
     },
     "RRFS": {
-      "tmax_f": 31.0,
-      "tmin_f": 28.9,
-      "wind_max_kt": 4.9,
+      "tmax_f": 31.2,
+      "tmin_f": 28.7,
+      "wind_max_kt": 5.0,
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-29T12",
+      "init_time_utc": "2026-11-29T18",
       "valid_range_utc": [
         "2026-11-30T06",
         "2026-12-01T06"
       ],
       "n_steps": 25,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 4.6,
+      "note": "TMAX/TMIN unavailable (RuntimeError: Processing failed: HTTPSConnectionPool(host='noaa-rrfs-ops-pds.s3.amazonaws.com', port=443): Read timed out. (read timeo)",
+      "wind_max_kt_06z": 4.7,
       "wind_window_utc": [
         "2026-11-30T09",
         "2026-12-01T09"
@@ -164,31 +165,31 @@
       "tmax_f": 32.0,
       "tmin_f": 22.0,
       "wind_max_kt": 5.0,
-      "wind_max_kt_06z": 4.0,
+      "wind_max_kt_06z": 5.0,
       "wind_window": "LST",
       "wind_window_utc": [
         "2026-11-30T09",
         "2026-12-01T09"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 13,
+      "pop06_max_pct": 2,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.0,
-          "12-18": 0.07,
-          "18-00": 0.09,
-          "00-06": 0.13
+          "12-18": 0.01,
+          "18-00": 0.01,
+          "00-06": 0.02
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.13,
-          0.264
+          0.02,
+          0.04
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-11-29T18",
+      "init_time_utc": "2026-11-29T19",
       "valid_range_utc": [
         "2026-11-30T06",
         "2026-12-01T06"
@@ -724,8 +725,8 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "precip_mean_in": 0.01,
-      "init_time_utc": "2026-11-29T12",
+      "precip_mean_in": 0.0,
+      "init_time_utc": "2026-11-29T18",
       "valid_range_utc": [
         "2026-11-30T06",
         "2026-12-01T06"
@@ -733,7 +734,7 @@
       "note": "median of 14 members",
       "precip_only": true,
       "pop": {
-        "p24": 0.214,
+        "p24": 0.0,
         "blocks": {
           "06-12": null,
           "12-18": null,
@@ -747,38 +748,38 @@
         "n_members": 14,
         "stats": {
           "precip_in": {
-            "mean": 0.011,
-            "std": 0.024,
+            "mean": 0.0,
+            "std": 0.0,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.0,
-            "p75": 0.005,
-            "p90": 0.03,
-            "p100": 0.089
+            "p75": 0.0,
+            "p90": 0.0,
+            "p100": 0.0
           },
           "precip_prob": {
-            "0.01": 0.214,
+            "0.01": 0.0,
             "0.10": 0.0,
             "0.25": 0.0,
             "0.50": 0.0
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
@@ -790,12 +791,12 @@
             0.0,
             0.0,
             0.0,
-            0.037,
-            0.015,
-            0.089,
             0.0,
-            0.005,
-            0.005
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
           ]
         }
       }
@@ -833,7 +834,7 @@
     },
     "CONSENSUS": {
       "tmax_f": 32.3,
-      "tmin_f": 22.3,
+      "tmin_f": 22.2,
       "wind_max_kt": 5.9,
       "precip_in": 0.0,
       "method": {
@@ -946,7 +947,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-11-29T20:13:14+00:00",
+    "checked_at_utc": "2026-11-29T20:43:51+00:00",
     "connectivity": false,
     "failed": [
       "HRRRCAST"
@@ -961,6 +962,13 @@
         "wind_max_kt": 4.9,
         "precip_in": 0.0,
         "init_time_utc": "2026-11-29T12"
+      },
+      "18": {
+        "tmax_f": 31.2,
+        "tmin_f": 28.7,
+        "wind_max_kt": 5.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-29T18"
       }
     },
     "REFS": {
@@ -970,6 +978,13 @@
         "wind_max_kt": null,
         "precip_in": 0.0,
         "init_time_utc": "2026-11-29T12"
+      },
+      "18": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-29T18"
       }
     },
     "HRRR": {
