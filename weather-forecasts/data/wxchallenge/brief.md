@@ -3,7 +3,7 @@
 - Station: **PAYA**
 - Target day: **2026-11-30**, scored over 2026-11-30T06Z to 2026-12-01T06Z (UTC, 06Z to 06Z)
 - Submission deadline: 2026-11-30T00Z (forecasts for a day are due at 00Z that day)
-- Generated: 2026-11-29T18:30:08+00:00 (refreshed several times an hour while the forecast job runs)
+- Generated: 2026-11-29T19:00:07+00:00 (refreshed several times an hour while the forecast job runs)
 - Units: temperature °F, wind kt (max sustained), precipitation inches (liquid)
 
 ## How to use this brief (for AI assistants)
@@ -35,7 +35,7 @@ Run = day/hour (UTC) of the model initialization.
 | IFS_HRES | 29/06Z | 31.6 | 26.2 | 6.1 | 0.00 |
 | GFS | 29/12Z | 36.5 | 32.9 | 5.8 | 0.00 |
 | GFS_MOS | 29/12Z | 30.0 | 20.0 | 3.0 | 0.00 |
-| NBM | 29/17Z | 32.0 | 22.0 | 5.0 | 0.00 |
+| NBM | 29/18Z | 32.0 | 22.0 | 5.0 | 0.00 |
 | USL | 29/12Z | 33.0 | 22.0 | 7.0 | 0.00 |
 | ENS | 29/06Z | 32.8 | 28.9 | 7.9 | 0.00 |
 | GEFS | 29/12Z | 29.9 | 26.6 | 6.5 | 0.00 |
@@ -239,31 +239,31 @@ Total cloud cover (%):
 
 | UTC | Local (AKST) | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
 | --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 11-30 06Z | Sun 21:00 | 100 | 100 | 100 | 100 | 100 | 0 | 87 | 100 | 99 | 96 |
-| 11-30 07Z | Sun 22:00 | 100 | 100 |  | 99 |  |  | 84 | 100 | 93 | 96 |
-| 11-30 08Z | Sun 23:00 | 100 | 100 |  | 85 |  |  | 82 | 100 | 84 | 98 |
-| 11-30 09Z | Mon 00:00 | 100 | 100 | 48 | 50 | 100 | 0 | 80 | 100 | 77 | 99 |
-| 11-30 10Z | Mon 01:00 | 100 | 100 |  | 32 |  |  | 85 | 100 | 71 | 98 |
-| 11-30 11Z | Mon 02:00 | 100 | 100 |  | 41 |  |  | 85 | 100 | 65 | 98 |
+| 11-30 06Z | Sun 21:00 | 100 | 100 | 100 | 100 | 100 | 0 | 88 | 100 | 99 | 96 |
+| 11-30 07Z | Sun 22:00 | 100 | 100 |  | 99 |  |  | 86 | 100 | 93 | 96 |
+| 11-30 08Z | Sun 23:00 | 100 | 100 |  | 85 |  |  | 85 | 100 | 84 | 98 |
+| 11-30 09Z | Mon 00:00 | 100 | 100 | 48 | 50 | 100 | 0 | 85 | 100 | 77 | 99 |
+| 11-30 10Z | Mon 01:00 | 100 | 100 |  | 32 |  |  | 79 | 100 | 71 | 98 |
+| 11-30 11Z | Mon 02:00 | 100 | 100 |  | 41 |  |  | 86 | 100 | 65 | 98 |
 | 11-30 12Z | Mon 03:00 | 100 | 100 | 53 | 52 | 100 | 0 | 86 | 100 | 62 | 96 |
-| 11-30 13Z | Mon 04:00 | 100 | 100 |  | 98 |  |  | 84 | 100 | 65 | 91 |
-| 11-30 14Z | Mon 05:00 | 100 | 100 |  | 98 |  |  | 81 | 100 | 71 | 84 |
-| 11-30 15Z | Mon 06:00 | 100 | 100 | 94 | 95 | 100 | 19 | 82 | 100 | 72 | 79 |
-| 11-30 16Z | Mon 07:00 | 100 | 100 |  | 92 |  |  | 79 | 99 | 62 | 72 |
-| 11-30 17Z | Mon 08:00 | 53 | 100 |  | 52 |  |  | 76 | 95 | 48 | 64 |
-| 11-30 18Z | Mon 09:00 | 12 | 74 | 41 | 48 | 69 | 19 | 54 | 89 | 36 | 56 |
-| 11-30 19Z | Mon 10:00 | 11 | 71 |  | 55 |  |  |  | 78 | 30 | 44 |
+| 11-30 13Z | Mon 04:00 | 100 | 100 |  | 98 |  |  | 85 | 100 | 65 | 91 |
+| 11-30 14Z | Mon 05:00 | 100 | 100 |  | 98 |  |  | 82 | 100 | 71 | 84 |
+| 11-30 15Z | Mon 06:00 | 100 | 100 | 94 | 95 | 100 | 19 | 83 | 100 | 72 | 79 |
+| 11-30 16Z | Mon 07:00 | 100 | 100 |  | 92 |  |  | 80 | 99 | 62 | 72 |
+| 11-30 17Z | Mon 08:00 | 53 | 100 |  | 52 |  |  | 71 | 95 | 48 | 64 |
+| 11-30 18Z | Mon 09:00 | 12 | 74 | 41 | 48 | 69 | 19 | 48 | 89 | 36 | 56 |
+| 11-30 19Z | Mon 10:00 | 11 | 71 |  | 55 |  |  | 44 | 78 | 30 | 44 |
 | 11-30 20Z | Mon 11:00 | 10 | 14 |  | 70 |  |  |  | 63 | 26 | 31 |
-| 11-30 21Z | Mon 12:00 | 7 | 13 | 59 | 64 | 4 | 19 | 39 | 50 | 25 | 21 |
+| 11-30 21Z | Mon 12:00 | 7 | 13 | 59 | 64 | 4 | 19 | 24 | 50 | 25 | 21 |
 | 11-30 22Z | Mon 13:00 | 100 | 2 |  | 15 |  |  |  | 39 | 28 | 16 |
 | 11-30 23Z | Mon 14:00 | 100 | 0 |  | 13 |  |  |  | 31 | 35 | 14 |
-| 12-01 00Z | Mon 15:00 | 54 | 0 | 5 | 2 | 5 | 19 | 37 | 29 | 44 | 13 |
+| 12-01 00Z | Mon 15:00 | 54 | 0 | 5 | 2 | 5 | 19 | 29 | 29 | 44 | 13 |
 | 12-01 01Z | Mon 16:00 | 34 | 9 |  | 42 |  |  |  | 32 | 61 | 20 |
 | 12-01 02Z | Mon 17:00 | 100 | 30 |  | 73 |  |  |  | 39 | 81 | 31 |
-| 12-01 03Z | Mon 18:00 | 100 | 100 | 100 | 100 | 100 | 19 | 74 | 47 | 96 | 42 |
+| 12-01 03Z | Mon 18:00 | 100 | 100 | 100 | 100 | 100 | 19 | 69 | 47 | 96 | 42 |
 | 12-01 04Z | Mon 19:00 | 100 | 100 |  | 100 |  |  |  | 56 | 95 | 57 |
 | 12-01 05Z | Mon 20:00 | 100 | 100 |  | 100 |  |  |  | 65 | 92 | 75 |
-| 12-01 06Z | Mon 21:00 | 100 | 81 | 95 | 95 | 100 | 44 | 74 | 74 | 90 | 87 |
+| 12-01 06Z | Mon 21:00 | 100 | 81 | 95 | 95 | 100 | 44 | 80 | 74 | 90 | 87 |
 
 ## Track record this period
 
@@ -883,7 +883,7 @@ Observed dewpoint (°F) and RH (%) from the METAR nearest each hour, against the
 
 ## Newest runs vs obs so far today (2026-11-29)
 
-The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-11-29 18:30Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
+The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-11-29 19:00Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
 
 How each run is doing so far (forecast - observed; Hours = hours compared). Cloud bias is in percentage points against the METAR sky cover. Precip = the run's total since its first valid time / what was observed over the same span:
 
@@ -894,7 +894,7 @@ How each run is doing so far (forecast - observed; Hours = hours compared). Clou
 | IFS | 29/06Z | 09Z | 4 | +3.7 | 3.7 | +3.0 | +3.9 | +1.6 | +56 | 0.00 / 0.00 |
 | GFS | 29/12Z | 15Z | 2 | +9.8 | 9.8 | +11.6 | +1.9 | +2.0 | +96 | 0.00 / 0.00 |
 | GFS_MOS | 29/12Z | 18Z | 1 | +0.9 | 0.9 | -0.1 | +1.0 | +0.0 | +0 | — |
-| NBM | 29/17Z | 21Z | 0 | — | — | — | — | — | — | — |
+| NBM | 29/18Z | 00Z | 0 | — | — | — | — | — | — | — |
 
 Rest of today (after the last report to 06Z; hourly values, so 3-hourly guidance can miss the true extreme). Day high/low = the run's extreme for the rest of the day combined with the observed high 33.1 / low 25.0 °F so far:
 
@@ -905,7 +905,7 @@ Rest of today (after the last report to 06Z; hourly values, so 3-hourly guidance
 | IFS | 29/06Z | 4 | 31.3 | 30.2 | 1.5 | 33.1 | 25.0 |
 | GFS | 29/12Z | 4 | 36.7 | 35.7 | 3.7 | 36.7 | 25.0 |
 | GFS_MOS | 29/12Z | 4 | 33.0 | 25.0 | 2.0 | 33.1 | 25.0 |
-| NBM | 29/17Z | 4 | 31.0 | 25.0 | 3.0 | 33.1 | 25.0 |
+| NBM | 29/18Z | 3 | 31.0 | 25.0 | 1.0 | 33.1 | 25.0 |
 
 Hour by hour (°F, kt; obs blank after the last report):
 
@@ -923,7 +923,7 @@ Hour by hour (°F, kt; obs blank after the last report):
 | 11-29 18Z | Sun 09:00 | 26.1 | 25.0 | 0 | 31.8 | 28.7 | 1 | 31.1 | 29.4 | 1 | 30.0 | 29.2 | 2 | 35.8 | 26.8 | 3 | 27.0 | 26.0 | 0 |  |  |  |
 | 11-29 19Z | Sun 10:00 |  |  |  | 31.8 | 28.7 | 2 | 31.4 | 29.3 | 0 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 11-29 20Z | Sun 11:00 |  |  |  | 32.2 | 29.7 | 2 | 31.8 | 29.3 | 1 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11-29 21Z | Sun 12:00 |  |  |  | 32.6 | 30.5 | 2 | 32.5 | 29.3 | 2 | 31.3 | 30.4 | 2 | 35.7 | 25.9 | 2 | 32.0 | 27.0 | 2 | 31.0 | 30.0 | 3 |
+| 11-29 21Z | Sun 12:00 |  |  |  | 32.6 | 30.5 | 2 | 32.5 | 29.3 | 2 | 31.3 | 30.4 | 2 | 35.7 | 25.9 | 2 | 32.0 | 27.0 | 2 |  |  |  |
 | 11-29 22Z | Sun 13:00 |  |  |  | 32.6 | 31.6 | 2 | 32.1 | 28.0 | 2 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 11-29 23Z | Sun 14:00 |  |  |  | 32.0 | 31.4 | 2 | 31.7 | 27.8 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 11-30 00Z | Sun 15:00 |  |  |  | 31.9 | 31.2 | 2 | 31.4 | 28.0 | 3 | 31.2 | 29.3 | 0 | 36.3 | 24.5 | 2 | 33.0 | 27.0 | 2 | 31.0 | 30.0 | 1 |
