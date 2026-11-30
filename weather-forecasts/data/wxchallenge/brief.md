@@ -3,7 +3,7 @@
 - Station: **KCLE**
 - Target day: **2026-12-01**, scored over 2026-12-01T06Z to 2026-12-02T06Z (UTC, 06Z to 06Z)
 - Submission deadline: 2026-12-01T00Z (forecasts for a day are due at 00Z that day)
-- Generated: 2026-11-30T20:00:09+00:00 (refreshed several times an hour while the forecast job runs)
+- Generated: 2026-11-30T20:18:19+00:00 (refreshed several times an hour while the forecast job runs)
 - Units: temperature °F, wind kt (max sustained), precipitation inches (liquid)
 
 ## How to use this brief (for AI assistants)
@@ -584,21 +584,21 @@ Day dewpoint: observed mean (°F) and each model's error (forecast - observed, �
 | 11-28 h | 32.0 | +2.6 | +2.4 | +1.0 | -1.6 | -0.6 | +0.3 | -2.5 |
 | 11-29 h | 37.8 | +2.9 | +3.9 | +2.8 | +1.9 | +0.7 | +0.0 | +0.9 |
 
-## Today so far (2026-11-30, through 2026-11-30T18:51Z)
+## Today so far (2026-11-30, through 2026-11-30T19:51Z)
 
-This is the day in progress (not the target day), scored against the runs submitted before its deadline. Observed so far: high 46.9 °F, low 39.0 °F, max wind 20 kt, precip 0.28" (13 hourly obs).
+This is the day in progress (not the target day), scored against the runs submitted before its deadline. Observed so far: high 46.9 °F, low 39.0 °F, max wind 20 kt, precip 0.28" (14 hourly obs).
 
 Temp bias/MAE are over the hourly obs so far. High/low columns show the model's daily value and (in brackets) its difference from the observed extreme so far; "pending" means the model's expected time of that extreme hasn't passed, so the observed value can still change.
 
 | Model | Run | Temp bias | Temp MAE | High (err) | Low (err) | Wind bias | Precip so far | Precip err |
 | --- | --- | --: | --: | --: | --: | --: | --: | --: |
-| HRRR | 29/18Z | -0.6 | 0.7 | 47 (+0) | 36 (-3) pending | +0.2 | 0.24 | -0.04 |
-| RRFS | 29/18Z | +0.2 | 0.5 | 47 (+0) | 37 (-2) pending | -1.6 | 0.24 | -0.04 |
-| IFS | 29/12Z | +2.1 | 2.1 | 48 (+2) | 41 (+2) | +2.3 | 0.15 | -0.13 |
-| IFS_HRES | 29/12Z | +0.1 | 0.8 | 46 (-1) | 36 (-3) pending | -1.7 | 0.17 | -0.12 |
-| GFS | 29/18Z | +0.8 | 0.8 | 48 (+1) | 39 (+0) | +1.9 | 0.14 | -0.14 |
-| GFS_MOS | 29/18Z | +1.5 | 1.5 | 49 (+2) | 35 (-4) pending | +1.2 | — | — |
-| NBM | 29/23Z | -0.5 | 1.1 | 46 (-1) | 34 (-5) pending | +0.5 | — | — |
+| HRRR | 29/18Z | -0.6 | 0.7 | 47 (+0) | 36 (-3) pending | +0.3 | 0.24 | -0.04 |
+| RRFS | 29/18Z | +0.2 | 0.5 | 47 (+0) | 37 (-2) pending | -1.5 | 0.24 | -0.04 |
+| IFS | 29/12Z | +2.1 | 2.1 | 48 (+2) | 41 (+2) | +2.4 | 0.15 | -0.13 |
+| IFS_HRES | 29/12Z | +0.1 | 0.8 | 46 (-1) | 36 (-3) pending | -1.5 | 0.17 | -0.12 |
+| GFS | 29/18Z | +0.8 | 0.8 | 48 (+1) | 39 (+0) | +2.0 | 0.14 | -0.14 |
+| GFS_MOS | 29/18Z | +1.6 | 1.6 | 49 (+2) | 35 (-4) pending | +1.3 | — | — |
+| NBM | 29/23Z | -0.6 | 1.1 | 46 (-1) | 34 (-5) pending | +0.7 | — | — |
 
 ## Clouds so far today (2026-11-30, observed vs forecast)
 
@@ -620,6 +620,7 @@ Cloud cover (%) each hour of the day in progress. GOES = satellite cloud fractio
 | 11-30 17Z | Mon 12:00 | 100 | 100 | 26 | 27 |  | 98 |  |  | 60 |
 | 11-30 18Z | Mon 13:00 | 100 | 100 | 30 | 67 | 100 | 100 | 98 | 100 | 77 |
 | 11-30 19Z | Mon 14:00 | 100 | 100 | 100 | 71 |  | 100 |  |  | 81 |
+| 11-30 20Z | Mon 15:00 | 100 | 100 | 100 | 73 |  | 100 |  |  | 79 |
 
 ## Dewpoint so far today (2026-11-30, observed vs forecast)
 
@@ -640,18 +641,19 @@ Observed dewpoint (°F) and RH (%) from the METAR nearest each hour, against the
 | 11-30 17Z | Mon 12:00 | 28.9 | 62 | 32.1 | 31.9 |  | 28.9 |  |  |  |
 | 11-30 18Z | Mon 13:00 | 28.9 | 62 | 31.8 | 33.4 | 32.4 | 29.3 | 28.7 | 33.0 | 31.0 |
 | 11-30 19Z | Mon 14:00 | 28.0 | 60 | 32.2 | 32.9 |  | 29.6 |  |  |  |
-| Bias so far |  |  |  | +2.2 | +2.5 | +3.8 | +0.8 | +1.0 | +3.0 | +3.0 |
+| 11-30 20Z | Mon 15:00 | 28.0 | 60 | 33.6 | 33.2 |  | 28.9 |  |  |  |
+| Bias so far |  |  |  | +2.5 | +2.7 | +3.8 | +0.8 | +1.0 | +3.0 | +3.0 |
 
 ## Newest runs vs obs so far today (2026-11-30)
 
-The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-11-30 20:00Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
+The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-11-30 20:18Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
 
 How each run is doing so far (forecast - observed; Hours = hours compared). Cloud bias is in percentage points against the METAR sky cover. Precip = the run's total since its first valid time / what was observed over the same span:
 
 | Model | Run | From | Hours | Temp bias | Temp MAE | Submitted run temp bias | Td bias | Wind bias | Cloud bias | Precip fcst / obs |
 | --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| HRRR | 30/18Z | 19Z | 1 | -0.1 | 0.1 | -0.8 | +3.7 | -4.7 | -1 | 0.00 / 0.00 |
-| RRFS | 30/12Z | 13Z | 7 | -0.5 | 0.7 | +0.1 | +1.6 | -0.9 | -25 | 0.00 / 0.00 |
+| HRRR | 30/18Z | 19Z | 2 | -0.2 | 0.2 | -1.0 | +3.8 | -2.3 | +0 | 0.00 / 0.00 |
+| RRFS | 30/12Z | 13Z | 8 | -0.4 | 0.6 | +0.0 | +2.0 | -0.7 | -26 | 0.00 / 0.00 |
 | IFS | 30/12Z | 15Z | 2 | +2.1 | 2.1 | +2.1 | +3.6 | +4.1 | -6 | 0.00 / 0.00 |
 | GFS | 30/12Z | 15Z | 2 | +1.2 | 1.2 | +0.9 | +0.0 | +4.2 | -15 | 0.00 / 0.00 |
 | GFS_MOS | 30/12Z | 18Z | 1 | +2.0 | 2.0 | +3.0 | +0.1 | +5.0 | +0 | — |
@@ -661,8 +663,8 @@ Rest of today (after the last report to 06Z; hourly values, so 3-hourly guidance
 
 | Model | Run | Hours left | Max T | Min T | Max wind | Day high | Day low |
 | --- | --- | --: | --: | --: | --: | --: | --: |
-| HRRR | 30/18Z | 11 | 40.6 | 36.4 | 9.0 | 46.9 | 36.4 |
-| RRFS | 30/12Z | 11 | 40.9 | 37.4 | 9.4 | 46.9 | 37.4 |
+| HRRR | 30/18Z | 10 | 39.3 | 36.4 | 8.5 | 46.9 | 36.4 |
+| RRFS | 30/12Z | 10 | 39.7 | 37.4 | 8.4 | 46.9 | 37.4 |
 | IFS | 30/12Z | 4 | 43.2 | 41.0 | 12.0 | 46.9 | 39.0 |
 | GFS | 30/12Z | 4 | 41.9 | 39.7 | 11.8 | 46.9 | 39.0 |
 | GFS_MOS | 30/12Z | 4 | 43.0 | 34.0 | 10.0 | 46.9 | 34.0 |
@@ -679,7 +681,7 @@ Hour by hour (°F, kt; obs blank after the last report):
 | 11-30 17Z | Mon 12:00 | 41.0 | 28.9 | 10 |  |  |  | 39.5 | 31.4 | 10 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 11-30 18Z | Mon 13:00 | 41.0 | 28.9 | 9 |  |  |  | 40.7 | 31.4 | 10 | 42.2 | 32.0 | 14 | 42.0 | 28.7 | 14 | 43.0 | 29.0 | 14 |  |  |  |
 | 11-30 19Z | Mon 14:00 | 41.0 | 28.0 | 14 | 40.9 | 31.7 | 9 | 41.1 | 31.6 | 10 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 11-30 20Z | Mon 15:00 |  |  |  | 40.6 | 31.8 | 9 | 40.9 | 33.1 | 9 |  |  |  |  |  |  |  |  |  |  |  |  |
+| 11-30 20Z | Mon 15:00 | 41.0 | 28.0 | 9 | 40.6 | 31.8 | 9 | 40.9 | 33.1 | 9 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 11-30 21Z | Mon 16:00 |  |  |  | 39.3 | 33.2 | 8 | 39.7 | 32.1 | 8 | 42.2 | 32.5 | 12 | 41.9 | 28.8 | 12 | 43.0 | 29.0 | 10 |  |  |  |
 | 11-30 22Z | Mon 17:00 |  |  |  | 38.2 | 33.9 | 7 | 38.6 | 32.1 | 7 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 11-30 23Z | Mon 18:00 |  |  |  | 37.2 | 33.0 | 7 | 38.5 | 32.7 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |
