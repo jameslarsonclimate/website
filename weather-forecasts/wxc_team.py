@@ -350,7 +350,8 @@ def claude_scores(station: str, days: list, T: Optional[dict]) -> Optional[dict]
     """The "Claude" forecaster (wxc_claude.py; display only): its days scored like the team's.
     Hindcast days are marked and left out of `summary` (the rank), which counts live days only;
     `summary_hindcast` is the same over the hindcast days. Only days with observations are
-    included, so a forecast for a day not started yet never reaches team.json."""
+    included in `days`; the upcoming day's live forecast, not scored yet, is `next` (and
+    runs[slot]["next"]), for the page's tomorrow column."""
     try:
         import wxc_claude
         recs = wxc_claude.best_records(station)
@@ -411,7 +412,32 @@ def claude_scores(station: str, days: list, T: Optional[dict]) -> Optional[dict]
             runs[slot] = r_out
     if runs:
         out["runs"] = runs
-    return out if out["days"] or out.get("today") else None
+    # the upcoming day's forecast (not scored yet; James wants it public as soon as each run is
+    # made): THE forecast, and each slot's run for the split view
+    nxt = _next_day(days, T)
+    if nxt:
+        rec = recs.get(nxt)
+        if rec and not rec.get("hindcast"):
+            out["next"] = _next_rec(rec)
+            out["model"] = out["model"] or rec.get("model")
+        for slot, by_day in wxc_claude.slot_records(station).items():
+            r = by_day.get(nxt)
+            if r and not r.get("hindcast"):
+                out.setdefault("runs", {}).setdefault(slot, {"days": {}})["next"] = _next_rec(r)
+    return out if out["days"] or out.get("today") or out.get("next") else None
+
+
+def _next_day(days: list, T: Optional[dict]) -> Optional[str]:
+    """The day after the newest scored (or provisional today) day: the one being forecast."""
+    last = max([d["date"] for d in days] + ([T["date"]] if T and T.get("date") else []), default=None)
+    if not last:
+        return None
+    return (date.fromisoformat(last) + timedelta(days=1)).isoformat()
+
+
+def _next_rec(rec: dict) -> dict:
+    return {"date": rec["target_date"], "forecast": rec["forecast"], "summary": rec.get("summary", ""),
+            "issued_at_utc": rec.get("issued_at_utc"), "slot": rec.get("slot"), "kind": rec.get("kind")}
 
 
 def write_scores() -> Optional[dict]:

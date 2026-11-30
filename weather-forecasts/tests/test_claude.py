@@ -141,9 +141,13 @@ def test_team_json_row_live_ranked_hindcast_marked():
                                              "hindcast": kind != "live", "issued_at_utc": d + "T23:00:00+00:00",
                                              "model": wxc_claude.MODEL, "summary": "s",
                                              "forecast": {**OBS, "tmax_f": t}})
-    # a forecast for a day without observations yet must not appear
+    # the upcoming day (no observations yet): not scored, only shown as "next" (the page's
+    # tomorrow column); anything further out never appears
     wxc_claude._append(wxc_claude.RUNS, {"station": "PAYA", "target_date": "2026-11-16", "kind": "live",
-                                         "hindcast": False, "issued_at_utc": "2026-11-15T23:00:00+00:00",
+                                         "hindcast": False, "issued_at_utc": "2026-11-15T18:10:00+00:00",
+                                         "slot": "18Z", "summary": "tomorrow", "forecast": OBS})
+    wxc_claude._append(wxc_claude.RUNS, {"station": "PAYA", "target_date": "2026-11-17", "kind": "live",
+                                         "hindcast": False, "issued_at_utc": "2026-11-16T18:10:00+00:00",
                                          "forecast": OBS})
     verif = {"station": "PAYA", "days": [_day("2026-11-14", OBS), _day("2026-11-15", OBS)]}
     out = wxc_team.scores({"stations": {}}, verif)
@@ -152,7 +156,30 @@ def test_team_json_row_live_ranked_hindcast_marked():
     assert c["days"]["2026-11-14"]["hindcast"] and not c["days"]["2026-11-15"].get("hindcast")
     assert c["summary"]["n_days"] == 1 and c["summary"]["total_points"] == 1.0      # live only
     assert c["summary_hindcast"]["n_days"] == 1 and c["summary_hindcast"]["total_points"] == 2.0
-    assert "2026-11-16" not in json.dumps(out)
+    assert "2026-11-16" not in c["days"] and "2026-11-17" not in json.dumps(out)
+    assert c["next"] == {"date": "2026-11-16", "forecast": OBS, "summary": "tomorrow",
+                         "issued_at_utc": "2026-11-15T18:10:00+00:00", "slot": "18Z", "kind": "live"}
+    assert c["runs"]["18Z"]["next"]["date"] == "2026-11-16"
+
+
+def test_team_json_next_with_today_in_progress():
+    """While today is provisional, "next" is the day after it; a hindcast is never "next"."""
+    for d, kind in (("2026-11-16", "live"), ("2026-11-17", "hindcast")):
+        wxc_claude._append(wxc_claude.RUNS, {"station": "PAYA", "target_date": d, "kind": kind,
+                                             "hindcast": kind != "live", "issued_at_utc": "2026-11-15T21:00:00+00:00",
+                                             "slot": "21Z", "forecast": OBS})
+    verif = {"station": "PAYA", "days": [_day("2026-11-15", OBS)],
+             "today": {"date": "2026-11-16", "obs": {**OBS, "wind_max_kt": 5}, "models": {}}}
+    c = wxc_team.scores({"stations": {}}, verif)["forecasters"]["Claude"]
+    assert "next" not in c and "today" in json.dumps(wxc_team.scores({"stations": {}}, verif))
+
+
+def test_live_forecast_kicks_the_pipeline(data, monkeypatch):
+    monkeypatch.setattr(wxc_claude, "fetch_afd", lambda wfo, t: "AFD")
+    monkeypatch.setattr(wxc_claude, "_now", lambda: datetime(2026, 11, 14, 18, 5, tzinfo=timezone.utc))
+    wxc_claude.make_forecast(STATION, D, wxc_claude._now(), "brief", "live",
+                             call=_fake({"tmax_f": 47, "tmin_f": 38, "wind_max_kt": 11, "precip_in": 0.04}))
+    assert wxc_claude._test_kicks == [1]
 
 
 def test_late_forecast_counts_as_live(data, monkeypatch):

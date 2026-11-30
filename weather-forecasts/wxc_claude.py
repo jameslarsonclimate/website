@@ -27,9 +27,10 @@ Notes (Claude's memory for a station)
   * Each version is kept (claude_forecaster/notes/<ICAO>/<as_of>.md), and each forecast records
     the version it used.
 
-Privacy: the raw records live in claude_forecaster/ (gitignored), not data/wxchallenge (which the
-pipeline pushes), so tomorrow's forecast isn't public before the deadline. Only scored days reach
-the page, through team.json.
+Publishing: the raw records (prompts, reasoning) live in claude_forecaster/ (gitignored). The page
+gets them through team.json: scored days, plus the upcoming day's forecast and summary as soon as
+each run is made (James chose that, 2026-11-30: it's public before the deadline). A live run kicks
+the pipeline so the new forecast goes up right away.
 
   python wxc_claude.py auto              what the schedule runs: the live forecast in its
                                          window; otherwise a new city's study and hindcasts
@@ -592,6 +593,8 @@ def make_forecast(station, day: date, as_of: datetime, brief: str, kind: str, ca
         return rec
     _append(RUNS, rec)
     log("forecast", station=station.icao, day=day.isoformat(), kind=kind, **fc)
+    if kind in ("live", "late"):
+        _kick_pipeline()          # team.json's "next" (the page's tomorrow column) goes up now
     return rec
 
 

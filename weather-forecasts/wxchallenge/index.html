@@ -157,6 +157,10 @@
     /* today so far: provisional (italic), not in the totals */
     #score td.cell.today{font-style:italic}
     #score tr.span th.today{color:var(--ink-2)}
+    /* tomorrow: the forecasts for the day being forecast now; not scored, so never coloured */
+    #score td.cell.next{background:transparent;color:var(--ink);border:1px dashed var(--line)}
+    #score tr.obs td.next{background:var(--head);color:var(--ink-3);font-weight:400}
+    #score tr.span th.next{color:var(--ink-2)}
     /* phones: keep the sticky columns narrow so several days stay visible between them */
     @media (max-width:600px){
       #score th, #score td{padding:5px 5px;font-size:0.85rem}
@@ -475,10 +479,12 @@
       them; the Observed cell's tooltip says which, and gives this page's own value where the two differed. Shaded days come before this city's first
       forecast day: they are hindcasts (the runs available at 23Z the day before), there to give every model a
       track record from day one. The consensus on those days (<i>italic</i>, <sup>r</sup>) was not submitted: it
-      is reconstructed the way the consensus works now, using only the days before it. The last column (<i>so
-      far</i>) is today: the forecasts scored against the observations so far. It isn't final (the high or low
+      is reconstructed the way the consensus works now, using only the days before it. The <i>so far</i>
+      column is today: the forecasts scored against the observations so far. It isn't final (the high or low
       may not have happened yet), so it is left out of the totals, the averages and the consensus's track
-      record. <span id="decay-note"></span></p>
+      record. The <i>forecast</i> column (dashed) is tomorrow: each model's current forecast (high/low on the
+      points tab), and Claude's latest run if you added Claude. It isn't scored or coloured until the day is over.
+      <span id="decay-note"></span></p>
     <p class="small">One run per model per day is scored: its last one before the deadline (mostly the 18Z run;
       12Z for the IFS and ENS, about 22Z for NBM, 22Z for USL). <i>Score the 12Z and 18Z runs separately</i>
       gives each model a row per run from the day before instead (12Z and 18Z; USL 12Z and 22Z; NBM also its
@@ -745,6 +751,51 @@ function todayCell(t, row, CV, rowsDef){
   return `<td ${at} style="${style}">${txt}${r}</td>`;
 }
 
+/* tomorrow (forecast.json): each row's current forecast for the day being forecast now. Not
+   scored yet, so no colours and never in the totals; Claude's runs come from team.json "next". */
+function nextCol(days, T){
+  const d = FC?.meta?.target_date, last = T ? T.date : days.length ? days[days.length - 1].date : '';
+  return d && FC.meta.station === VERIF.station && d > last ? d : null;
+}
+// a row's forecast: the submitted one, or in split view that cycle's run
+function nextFc(row){
+  const m = FC.models?.[row.name];
+  if (!row.cyc) return m || null;
+  const e = FC.earlier_runs?.[row.name]?.[row.cyc];
+  return e || (m && String(m.init_time_utc || '').endsWith('T' + row.cyc) ? m : null);
+}
+const r0 = v => v == null ? '—' : Math.round(v);
+function nextTxt(f, CV){
+  if (!f || CV) return null;
+  if (VIEW === 'points') return f.tmax_f == null && f.tmin_f == null ? null : `${r0(f.tmax_f)}/${r0(f.tmin_f)}`;
+  return f[VIEW] == null ? null : fmt(f[VIEW], VARS[VIEW].dec);
+}
+function nextHead(d){
+  const wd = new Date(d + 'T12:00:00Z').toLocaleDateString(undefined, { weekday: 'short', timeZone: 'UTC' });
+  return `<th class="day next" title="Tomorrow: the current forecasts, not scored yet">${d.slice(5)}<span>${wd}</span>` +
+    `<span class="w">forecast</span></th>`;
+}
+// attrs: the data-* attributes for the tooltip
+function nextCell(f, CV, attrs){
+  const txt = nextTxt(f, CV);
+  return txt == null ? '<td class="cell small next">—</td>' : `<td class="cell next" data-day="next" ${attrs}>${txt}</td>`;
+}
+function nextLines(f){
+  return ['tmax_f', 'tmin_f', 'wind_max_kt', 'precip_in'].map(k =>
+    `${VARS[k].name}: ${fmt(f[k], VARS[k].dec)}${f[k] == null ? '' : ' ' + VARS[k].unit}`).join('<br>');
+}
+function nextTip(td, ev){
+  const N = FC?.meta?.target_date, name = td.dataset.model, cyc = td.dataset.cyc;
+  const f = name ? nextFc({ name, cyc }) : null;
+  if (!N || !f) return;
+  const who = `${LABEL[name] || name}${cyc ? ` ${cyc}Z run` : ''}`;
+  tip.innerHTML = `<b>${who} · ${N} forecast</b><br>` + nextLines(f) +
+    (f.init_time_utc ? `<br><span style="opacity:.75">run ${runLabel(f.init_time_utc)}${cyc ? '' : name === 'NBM' ? ', submitted' : ''}</span>` : '') +
+    `<br><span style="opacity:.75">not scored yet</span>`;
+  tip.style.display = 'block';
+  moveTip(ev);
+}
+
 function renderScore(){
   const v = VERIF, table = document.getElementById('score'), legend = document.getElementById('legend');
   const days = (v.days || []).filter(d => Object.keys(d.models).length);
@@ -763,6 +814,8 @@ function renderScore(){
   const nHind = firstCity < 0 ? days.length : firstCity;
   // today so far (provisional): its own last column, never in the totals or the consensus
   const T = todayCol(days);
+  // tomorrow: the current forecasts (not scored), after today
+  const N = nextCol(days, T);
   // models with only a provisional today score (e.g. USL on a new city's first day) go after the
   // scored ones, by today's points, with dashes for the past days; the consensus stays last
   const fresh = T ? Object.keys(T.models).filter(n => !summary[n])
@@ -808,10 +861,10 @@ function renderScore(){
     head += '<tr class="span"><th class="model"></th>' +
       `<th colspan="${nHind}" class="hind">Hindcast (before the city)</th>` +
       (nHind < days.length ? `<th colspan="${days.length - nHind}" class="city1">City forecasts</th>` : '') +
-      (T ? '<th class="today">Today</th>' : '') +
+      (T ? '<th class="today">Today</th>' : '') + (N ? '<th class="next">Tomorrow</th>' : '') +
       (VIEW === 'points' ? '<th class="avg"></th>' : '') + '<th class="sum"></th></tr>';
   }
-  head += '<tr><th class="model">Model</th>' + days.map((d, i) => dayHead(d, cls[i])).join('') + (T ? todayHead(T) : '');
+  head += '<tr><th class="model">Model</th>' + days.map((d, i) => dayHead(d, cls[i])).join('') + (T ? todayHead(T) : '') + (N ? nextHead(N) : '');
   head += VIEW === 'points' ? '<th class="avg">Avg<span>per day</span></th><th class="sum">Total<span>points · weight</span></th>'
                             : CV ? '<th class="sum">Error<span>weighted · days</span></th>'
                             : '<th class="sum">Error<span>weighted · weight</span></th>';
@@ -840,7 +893,8 @@ function renderScore(){
       (co.goes_day_pct != null || co.goes_night_pct != null
         ? `\nGOES satellite: night ${pct0(co.goes_night_pct)}, day ${pct0(co.goes_day_pct)}` : '') : '';
     return `<td class="cell${cls[i]}" data-obs="${d.date}" title="${title}${ctitle}">${txt}${mark}</td>`;
-  }).join('') + (T ? todayObsCell(T, CV) : '') + (VIEW === 'points' ? '<td class="avg"></td>' : '') + '<td class="sum"></td></tr>';
+  }).join('') + (T ? todayObsCell(T, CV) : '') +
+    (N ? '<td class="cell small next" title="Not observed yet">—</td>' : '') + (VIEW === 'points' ? '<td class="avg"></td>' : '') + '<td class="sum"></td></tr>';
 
   const rows = rowsDef.map(row => {
     const name = row.name, s = sumOf(row);
@@ -871,6 +925,7 @@ function renderScore(){
       }
     });
     if (T) tr += todayCell(T, row, CV, SP ? rowsDef : null);
+    if (N) tr += nextCell(nextFc(row), CV, `data-model="${name}"${dc}`);      // the submitted row: no cyc
     const cw = name === 'CONSENSUS' || row.cyc ? null : consWeight(name);
     const wt = cw === null ? '' : ` · ${Math.round(cw * 100)}%`;
     if (!s) {
@@ -897,7 +952,7 @@ function renderScore(){
     : s ? [0, SP ? s.total_points / s.n_days : s.mean_points] : [1, today ?? Infinity];
   const after = (a, b) => a[0] - b[0] || a[1] - b[1];
   const modelKeys = rowsDef.map(r => rankKey(sumOf(r), todayOf(r)?.points, r.name === 'CONSENSUS'));
-  const people = personRows(days, T, CV, cls, range);
+  const people = personRows(days, T, CV, cls, range, N);
   const out = rows.map((html, i) => ({ html, k: modelKeys[i] }));
   for (const p of people) {
     const k = rankKey(p.s, p.today, false);
@@ -927,6 +982,8 @@ function renderScore(){
   }
   if (people.length) legend.insertAdjacentHTML('beforeend', `<span>· rows with a blue edge are the forecasters you added, ranked with the models by average points,
     scored like the models (penalties included, so their points match WxChallenge's); never in the consensus</span>`);
+  if (N) legend.insertAdjacentHTML('beforeend', `<span>· Tomorrow (dashed): the current forecasts for ${N.slice(5)}${VIEW === 'points' ? ', high/low' : ''},
+    not scored yet${CV ? ' (no cloud forecasts here)' : ''}</span>`);
   if (SP) legend.insertAdjacentHTML('beforeend', `<span>· one row per model run (12Z, 18Z; USL 22Z) from
     the day before, each scored and ranked on its own; the normal view and the consensus use the submitted run</span>`);
   const box = document.getElementById('split-runs'), lab = document.getElementById('split-label');
@@ -955,7 +1012,7 @@ function teamKey(name){
   return Object.keys(TEAM.forecasters || {}).find(k => k.toLowerCase() === n) || null;
 }
 // each forecaster's row {html, s: summary, today: today's points}; range: each day's best/worst model points (the colour scale is the models')
-function personRows(days, T, CV, cls, range){
+function personRows(days, T, CV, cls, range, N){
   if (!teamOk()) return [];
   const tToday = T && TEAM.today?.date === T.date ? TEAM.today.forecasters : null;
   const tp = T ? Object.values(T.models).map(m => m.points) : [];
@@ -991,6 +1048,7 @@ function personRows(days, T, CV, cls, range){
       const m = todayM;
       tr += !m || CV ? '<td class="cell small today">—</td>' : cell(m, 'today', Math.min(...tp), Math.max(...tp), ' today');
     }
+    if (N) tr += nextCell(P.next?.date === N ? P.next.forecast : null, CV, at);
     if (!s) tr += (VIEW === 'points' ? '<td class="avg"><b>—</b></td>' : '') + '<td class="sum"><b>—</b><span>0 d</span></td>';
     else if (CV) tr += '<td class="sum"><b>—</b><span>no cloud forecast</span></td>';
     else if (VIEW === 'points') tr += `<td class="avg" title="${esc(sameDays(P))}"><b>${s.mean_points.toFixed(1)}</b></td>` +
@@ -1021,6 +1079,7 @@ function sameDays(P){
     ` (better than ${beat} of ${Object.keys(avg).length})`;
 }
 function personTip(td, ev){
+  if (td.dataset.day === 'next') return personNextTip(td, ev);
   const name = td.dataset.person, now = td.dataset.day === 'today';
   const d = now ? VERIF.today : VERIF.days.filter(x => Object.keys(x.models).length)[+td.dataset.day];
   const R = td.dataset.run ? TEAM.forecasters[name]?.runs?.[td.dataset.run] : null;   // split view, per run
@@ -1042,6 +1101,22 @@ function personTip(td, ev){
     `<br><b>${m.points.toFixed(1)} points${so}</b> · better than ${beat} of ${others.length} models` +
     (extra.length ? `<br><span style="opacity:.75">${extra.join('<br>')}</span>` : '') +
     (now ? `<br><span style="opacity:.75">observations through ${thru(d)}; not final</span>` : '');
+  tip.style.display = 'block';
+  moveTip(ev);
+}
+// a forecaster's forecast for tomorrow (Claude's, team.json "next"): not scored yet
+function personNextTip(td, ev){
+  const name = td.dataset.person, F = TEAM.forecasters[name];
+  const n = td.dataset.run ? F?.runs?.[td.dataset.run]?.next : F?.next;
+  if (!n) return;
+  const slot = n.slot === '2350Z' ? '23:50Z' : n.slot;
+  const extra = [];
+  if (n.summary) extra.push(`“${esc(n.summary)}”`);
+  const at = n.issued_at_utc ? `${n.issued_at_utc.slice(5, 10).replace('-', '/')} ${n.issued_at_utc.slice(11, 16)}Z` : '—';
+  extra.push(`${slot && !td.dataset.run ? `${slot} run, ` : ''}issued ${at}` +
+    `${n.kind === 'late' ? ' (late)' : ''}; not scored yet`);
+  tip.innerHTML = `<b>${esc(name)}${td.dataset.run ? ` ${td.dataset.run} run` : ''} · ${n.date} forecast</b><br>` +
+    nextLines(n.forecast) + `<br><span style="opacity:.75">${extra.join('<br>')}</span>`;
   tip.style.display = 'block';
   moveTip(ev);
 }
@@ -1091,6 +1166,7 @@ function cloudTip(d, name, m){
 }
 
 function showTip(td, ev){
+  if (td.dataset.day === 'next') return nextTip(td, ev);
   const now = td.dataset.day === 'today';
   const d = now ? VERIF.today : VERIF.days.filter(x => Object.keys(x.models).length)[+td.dataset.day];
   const name = td.dataset.model, cyc = td.dataset.cyc;
