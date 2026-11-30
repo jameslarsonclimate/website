@@ -828,7 +828,8 @@ function renderScore(){
   // in the forecast table's order, with dashes for the past days
   const ahead = N ? (FC.meta?.models || Object.keys(FC.models || {}))
     .filter(n => n !== 'CONSENSUS' && !summary[n] && !fresh.includes(n) &&
-      ['tmax_f', 'tmin_f', 'wind_max_kt', 'precip_in'].some(k => FC.models?.[n]?.[k] != null)) : [];   // same rows on every tab
+      // a temperature forecast: leaves out the precip-only models (REFS, HRRRCast, NBM QMD); same rows on every tab
+      ['tmax_f', 'tmin_f'].some(k => FC.models?.[n]?.[k] != null)) : [];
   const models = Object.keys(summary).filter(n => n !== 'CONSENSUS')
     .sort((a, b) => summary[a].mean_points - summary[b].mean_points)
     .concat(fresh, ahead, summary.CONSENSUS || (N && FC.models?.CONSENSUS) ? ['CONSENSUS'] : []);
