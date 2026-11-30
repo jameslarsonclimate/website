@@ -4,8 +4,611 @@
  "school_label": "Colorado State Univ.",
  "season": null,
  "fetched_at_utc": "2026-11-29T16:00:08+00:00",
- "generated_at_utc": "2026-11-30T18:09:23+00:00",
+ "generated_at_utc": "2026-11-30T18:40:32+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
- "forecasters": {},
+ "forecasters": {
+  "Claude": {
+   "ai": true,
+   "model": "claude-opus-5-5",
+   "days": {
+    "2026-11-14": {
+     "forecast": {
+      "tmax_f": 44,
+      "tmin_f": 36,
+      "wind_max_kt": 17,
+      "precip_in": 0.07
+     },
+     "error": {
+      "tmax_f": 1,
+      "tmin_f": -3,
+      "wind_max_kt": 0,
+      "precip_in": 0.07
+     },
+     "points": 6.8,
+     "summary": "I'm forecasting light lake-effect rain at KCLE on cloudy northwest flow. The high of 44 matches the consensus. The low is 36, a bit below consensus because the warm-biased GFS and IFS pull it up. I raised the wind to 17 kt because every model has run too light, and the precip of 0.07 is the middle of the model totals.",
+     "hindcast": true
+    },
+    "2026-11-15": {
+     "forecast": {
+      "tmax_f": 46,
+      "tmin_f": 39,
+      "wind_max_kt": 13,
+      "precip_in": 0.05
+     },
+     "error": {
+      "tmax_f": 1,
+      "tmin_f": -2,
+      "wind_max_kt": -3,
+      "precip_in": 0.05
+     },
+     "points": 6.5,
+     "summary": "Cool northwest-flow day with lake-effect showers ending Sunday morning. High 46\u00b0F near consensus; low 39\u00b0F, between HRRR and the NBM/MOS group, because lake air and cloud limit cooling; wind 13 kt, bumped up for the models' known low-wind bias; 0.05\" for scattered showers.",
+     "hindcast": true
+    },
+    "2026-11-16": {
+     "forecast": {
+      "tmax_f": 47,
+      "tmin_f": 36,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": 0,
+      "tmin_f": 4,
+      "wind_max_kt": 0,
+      "precip_in": 0.0
+     },
+     "points": 4.0,
+     "summary": "High pressure is building in, but low cloud may linger at KCLE into Monday evening, so the high is a bit under the consensus at 47. Clearing Monday night drops the low to about 36 near the end of the window. Wind is nudged up for the models' low bias, and precip is dry.",
+     "hindcast": true
+    },
+    "2026-11-17": {
+     "forecast": {
+      "tmax_f": 53,
+      "tmin_f": 34,
+      "wind_max_kt": 8,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": 5,
+      "wind_max_kt": 1,
+      "precip_in": 0.0
+     },
+     "points": 6.5,
+     "summary": "Sunny, dry high-pressure day with light SW winds. Clearing overnight supports a radiational low a bit under consensus (34). High 53 is near consensus, wind 8 kt is slightly above it, and precip is 0.00.",
+     "hindcast": true
+    },
+    "2026-11-18": {
+     "forecast": {
+      "tmax_f": 59,
+      "tmin_f": 33,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -2,
+      "tmin_f": 4,
+      "wind_max_kt": 0,
+      "precip_in": 0.0
+     },
+     "points": 6.0,
+     "summary": "Clear, dry day under high pressure with SW warm advection. Calm, clear radiational night with fog puts the low near 33, below a consensus inflated by GFS/IFS warm biases. High near 59 in full sun, light wind about 9 kt, no precip.",
+     "hindcast": true
+    },
+    "2026-11-19": {
+     "forecast": {
+      "tmax_f": 63,
+      "tmin_f": 37,
+      "wind_max_kt": 10,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": 4,
+      "wind_max_kt": -4,
+      "precip_in": 0.0
+     },
+     "points": 7.0,
+     "summary": "Dry, mild south-southwest flow under the eastern ridge. A sunny warm-advection afternoon gives a high of about 63. The low is 37, below consensus because the models have run warm on the recent clear nights, but the steady 6 kt wind limits radiational cooling. Wind 10 kt, no precip.",
+     "hindcast": true
+    },
+    "2026-11-20": {
+     "forecast": {
+      "tmax_f": 64,
+      "tmin_f": 41,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -2,
+      "tmin_f": -2,
+      "wind_max_kt": -1,
+      "precip_in": 0.0
+     },
+     "points": 4.5,
+     "summary": "Ridge brings a sunny, dry day. High 64 (above the 61 consensus, since models have run cold on warm SW days), low 41 (below the 44 consensus, since models ran warm on recent clear nights), wind 9 kt, no precip.",
+     "hindcast": true
+    },
+    "2026-11-21": {
+     "forecast": {
+      "tmax_f": 67,
+      "tmin_f": 39,
+      "wind_max_kt": 10,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": 6,
+      "wind_max_kt": -3,
+      "precip_in": 0.0
+     },
+     "points": 8.5,
+     "summary": "Dry, clear day in mild southerly flow. The high is warmer than consensus (67\u00b0F) because sunny warm-advection days have run 2\u20133\u00b0F cool. The low is well colder (39\u00b0F) because clear nights here have run 4\u20135\u00b0F warm, with dewpoints near 40\u00b0F limiting the drop.",
+     "hindcast": true
+    },
+    "2026-11-22": {
+     "forecast": {
+      "tmax_f": 66,
+      "tmin_f": 44,
+      "wind_max_kt": 14,
+      "precip_in": 0.03
+     },
+     "error": {
+      "tmax_f": 0,
+      "tmin_f": 0,
+      "wind_max_kt": -3,
+      "precip_in": -0.01
+     },
+     "points": 1.9,
+     "summary": "Warm pre-frontal Sunday: high 66, warmer than consensus because models have run cold on sunny south-flow days. Clear evening gives a 44 low before dawn. Late frontal winds and showers give 14 kt and 0.03 in.",
+     "hindcast": true
+    },
+    "2026-11-23": {
+     "forecast": {
+      "tmax_f": 51,
+      "tmin_f": 35,
+      "wind_max_kt": 15,
+      "precip_in": 0.02
+     },
+     "error": {
+      "tmax_f": 0,
+      "tmin_f": -4,
+      "wind_max_kt": -2,
+      "precip_in": 0.02
+     },
+     "points": 5.8,
+     "summary": "Front passes near 06Z, so the high (51) comes at the start of the period. Low 35 under lake clouds with cold advection, slightly below consensus. Wind 15 kt for the post-frontal northwest burst. Light precip 0.02 because northwest-flow lake showers usually miss KCLE.",
+     "hindcast": true
+    },
+    "2026-11-24": {
+     "forecast": {
+      "tmax_f": 41,
+      "tmin_f": 30,
+      "wind_max_kt": 13,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": 1,
+      "tmin_f": -2,
+      "wind_max_kt": -5,
+      "precip_in": 0.0
+     },
+     "points": 5.5,
+     "summary": "Cold advection ends and lake showers stop Tuesday morning. Clearing high pressure Tuesday evening should set a low near 30F by 06Z, 2F below consensus. The high is about consensus at 41, wind slightly above at 13 kt (from the early northwest flow), and precip dry.",
+     "hindcast": true
+    },
+    "2026-11-25": {
+     "forecast": {
+      "tmax_f": 47,
+      "tmin_f": 29,
+      "wind_max_kt": 14,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": 1,
+      "tmin_f": 0,
+      "wind_max_kt": 0,
+      "precip_in": 0.0
+     },
+     "points": 1.0,
+     "summary": "Dry high-pressure day: high 47, slightly above consensus because the models run cold on sunny days; low 29, below consensus on a mostly clear, dry night; wind 14 kt as the gradient tightens Wednesday evening ahead of the East Coast storm; no precip.",
+     "hindcast": true
+    },
+    "2026-11-26": {
+     "forecast": {
+      "tmax_f": 44,
+      "tmin_f": 37,
+      "wind_max_kt": 25,
+      "precip_in": 1.5
+     },
+     "error": {
+      "tmax_f": 2,
+      "tmin_f": -2,
+      "wind_max_kt": 6,
+      "precip_in": 0.0
+     },
+     "points": 7.0,
+     "summary": "An occluding low brings heavy rain and strong NE winds coming off Lake Erie. Temperatures and rain stay near consensus (44/37, 1.50\"). Wind is raised to 25 kt because the guidance runs low on wind and gale-force flow crosses the lake to reach the station.",
+     "hindcast": true
+    },
+    "2026-11-27": {
+     "forecast": {
+      "tmax_f": 44,
+      "tmin_f": 39,
+      "wind_max_kt": 18,
+      "precip_in": 0.38
+     },
+     "error": {
+      "tmax_f": 2,
+      "tmin_f": 2,
+      "wind_max_kt": 0,
+      "precip_in": -0.06
+     },
+     "points": 5.2,
+     "summary": "This is a wet, cloudy, windy day after the low passes. I'm at consensus for the temperatures (44/39), above it on wind (18 kt) given the post-frontal NW mixing and the models' low wind bias, and below it on precip (0.38) because lake-enhanced rain usually sets up east of KCLE.",
+     "hindcast": true
+    },
+    "2026-11-28": {
+     "forecast": {
+      "tmax_f": 44,
+      "tmin_f": 34,
+      "wind_max_kt": 16,
+      "precip_in": 0.03
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": -2,
+      "wind_max_kt": -1,
+      "precip_in": 0.03
+     },
+     "points": 4.7,
+     "summary": "Dry ridge day after the departing low: high 44\u00b0F (consensus minus the warm GFS MOS), dawn low 34\u00b0F, 16 kt early NW gradient wind, and 0.03\" for lingering showers right after 06Z.",
+     "hindcast": true
+    },
+    "2026-11-29": {
+     "forecast": {
+      "tmax_f": 50,
+      "tmin_f": 36,
+      "wind_max_kt": 17,
+      "precip_in": 0.55
+     },
+     "error": {
+      "tmax_f": -4,
+      "tmin_f": 0,
+      "wind_max_kt": 2,
+      "precip_in": 0.33
+     },
+     "points": 11.4,
+     "summary": "Warm-sector day ahead of a cold front with rain from mid-afternoon. High 50\u00b0F at consensus; low 36\u00b0F, 1\u00b0F under consensus (mid-30s before clouds arrive); wind 17 kt, above consensus because wind guidance has run low; rain 0.55 in near consensus.",
+     "hindcast": true
+    }
+   },
+   "summary_hindcast": {
+    "n_days": 16,
+    "total_points": 92.3,
+    "mean_points": 5.77,
+    "bias": {
+     "tmax_f": -0.294,
+     "tmin_f": 0.212,
+     "wind_max_kt": -0.688,
+     "precip_in": 0.034
+    },
+    "mae": {
+     "tmax_f": 1.418,
+     "tmin_f": 2.294,
+     "wind_max_kt": 1.998,
+     "precip_in": 0.045
+    },
+    "n_eff": {
+     "tmax_f": 14.25,
+     "tmin_f": 14.25,
+     "wind_max_kt": 15.51,
+     "precip_in": 14.95
+    }
+   },
+   "runs": {
+    "2350Z": {
+     "days": {
+      "2026-11-14": {
+       "forecast": {
+        "tmax_f": 44,
+        "tmin_f": 36,
+        "wind_max_kt": 17,
+        "precip_in": 0.07
+       },
+       "error": {
+        "tmax_f": 1,
+        "tmin_f": -3,
+        "wind_max_kt": 0,
+        "precip_in": 0.07
+       },
+       "points": 6.8,
+       "summary": "I'm forecasting light lake-effect rain at KCLE on cloudy northwest flow. The high of 44 matches the consensus. The low is 36, a bit below consensus because the warm-biased GFS and IFS pull it up. I raised the wind to 17 kt because every model has run too light, and the precip of 0.07 is the middle of the model totals.",
+       "hindcast": true
+      },
+      "2026-11-15": {
+       "forecast": {
+        "tmax_f": 46,
+        "tmin_f": 39,
+        "wind_max_kt": 13,
+        "precip_in": 0.05
+       },
+       "error": {
+        "tmax_f": 1,
+        "tmin_f": -2,
+        "wind_max_kt": -3,
+        "precip_in": 0.05
+       },
+       "points": 6.5,
+       "summary": "Cool northwest-flow day with lake-effect showers ending Sunday morning. High 46\u00b0F near consensus; low 39\u00b0F, between HRRR and the NBM/MOS group, because lake air and cloud limit cooling; wind 13 kt, bumped up for the models' known low-wind bias; 0.05\" for scattered showers.",
+       "hindcast": true
+      },
+      "2026-11-16": {
+       "forecast": {
+        "tmax_f": 47,
+        "tmin_f": 36,
+        "wind_max_kt": 9,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": 0,
+        "tmin_f": 4,
+        "wind_max_kt": 0,
+        "precip_in": 0.0
+       },
+       "points": 4.0,
+       "summary": "High pressure is building in, but low cloud may linger at KCLE into Monday evening, so the high is a bit under the consensus at 47. Clearing Monday night drops the low to about 36 near the end of the window. Wind is nudged up for the models' low bias, and precip is dry.",
+       "hindcast": true
+      },
+      "2026-11-17": {
+       "forecast": {
+        "tmax_f": 53,
+        "tmin_f": 34,
+        "wind_max_kt": 8,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -1,
+        "tmin_f": 5,
+        "wind_max_kt": 1,
+        "precip_in": 0.0
+       },
+       "points": 6.5,
+       "summary": "Sunny, dry high-pressure day with light SW winds. Clearing overnight supports a radiational low a bit under consensus (34). High 53 is near consensus, wind 8 kt is slightly above it, and precip is 0.00.",
+       "hindcast": true
+      },
+      "2026-11-18": {
+       "forecast": {
+        "tmax_f": 59,
+        "tmin_f": 33,
+        "wind_max_kt": 9,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -2,
+        "tmin_f": 4,
+        "wind_max_kt": 0,
+        "precip_in": 0.0
+       },
+       "points": 6.0,
+       "summary": "Clear, dry day under high pressure with SW warm advection. Calm, clear radiational night with fog puts the low near 33, below a consensus inflated by GFS/IFS warm biases. High near 59 in full sun, light wind about 9 kt, no precip.",
+       "hindcast": true
+      },
+      "2026-11-19": {
+       "forecast": {
+        "tmax_f": 63,
+        "tmin_f": 37,
+        "wind_max_kt": 10,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -1,
+        "tmin_f": 4,
+        "wind_max_kt": -4,
+        "precip_in": 0.0
+       },
+       "points": 7.0,
+       "summary": "Dry, mild south-southwest flow under the eastern ridge. A sunny warm-advection afternoon gives a high of about 63. The low is 37, below consensus because the models have run warm on the recent clear nights, but the steady 6 kt wind limits radiational cooling. Wind 10 kt, no precip.",
+       "hindcast": true
+      },
+      "2026-11-20": {
+       "forecast": {
+        "tmax_f": 64,
+        "tmin_f": 41,
+        "wind_max_kt": 9,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -2,
+        "tmin_f": -2,
+        "wind_max_kt": -1,
+        "precip_in": 0.0
+       },
+       "points": 4.5,
+       "summary": "Ridge brings a sunny, dry day. High 64 (above the 61 consensus, since models have run cold on warm SW days), low 41 (below the 44 consensus, since models ran warm on recent clear nights), wind 9 kt, no precip.",
+       "hindcast": true
+      },
+      "2026-11-21": {
+       "forecast": {
+        "tmax_f": 67,
+        "tmin_f": 39,
+        "wind_max_kt": 10,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -1,
+        "tmin_f": 6,
+        "wind_max_kt": -3,
+        "precip_in": 0.0
+       },
+       "points": 8.5,
+       "summary": "Dry, clear day in mild southerly flow. The high is warmer than consensus (67\u00b0F) because sunny warm-advection days have run 2\u20133\u00b0F cool. The low is well colder (39\u00b0F) because clear nights here have run 4\u20135\u00b0F warm, with dewpoints near 40\u00b0F limiting the drop.",
+       "hindcast": true
+      },
+      "2026-11-22": {
+       "forecast": {
+        "tmax_f": 66,
+        "tmin_f": 44,
+        "wind_max_kt": 14,
+        "precip_in": 0.03
+       },
+       "error": {
+        "tmax_f": 0,
+        "tmin_f": 0,
+        "wind_max_kt": -3,
+        "precip_in": -0.01
+       },
+       "points": 1.9,
+       "summary": "Warm pre-frontal Sunday: high 66, warmer than consensus because models have run cold on sunny south-flow days. Clear evening gives a 44 low before dawn. Late frontal winds and showers give 14 kt and 0.03 in.",
+       "hindcast": true
+      },
+      "2026-11-23": {
+       "forecast": {
+        "tmax_f": 51,
+        "tmin_f": 35,
+        "wind_max_kt": 15,
+        "precip_in": 0.02
+       },
+       "error": {
+        "tmax_f": 0,
+        "tmin_f": -4,
+        "wind_max_kt": -2,
+        "precip_in": 0.02
+       },
+       "points": 5.8,
+       "summary": "Front passes near 06Z, so the high (51) comes at the start of the period. Low 35 under lake clouds with cold advection, slightly below consensus. Wind 15 kt for the post-frontal northwest burst. Light precip 0.02 because northwest-flow lake showers usually miss KCLE.",
+       "hindcast": true
+      },
+      "2026-11-24": {
+       "forecast": {
+        "tmax_f": 41,
+        "tmin_f": 30,
+        "wind_max_kt": 13,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": 1,
+        "tmin_f": -2,
+        "wind_max_kt": -5,
+        "precip_in": 0.0
+       },
+       "points": 5.5,
+       "summary": "Cold advection ends and lake showers stop Tuesday morning. Clearing high pressure Tuesday evening should set a low near 30F by 06Z, 2F below consensus. The high is about consensus at 41, wind slightly above at 13 kt (from the early northwest flow), and precip dry.",
+       "hindcast": true
+      },
+      "2026-11-25": {
+       "forecast": {
+        "tmax_f": 47,
+        "tmin_f": 29,
+        "wind_max_kt": 14,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": 1,
+        "tmin_f": 0,
+        "wind_max_kt": 0,
+        "precip_in": 0.0
+       },
+       "points": 1.0,
+       "summary": "Dry high-pressure day: high 47, slightly above consensus because the models run cold on sunny days; low 29, below consensus on a mostly clear, dry night; wind 14 kt as the gradient tightens Wednesday evening ahead of the East Coast storm; no precip.",
+       "hindcast": true
+      },
+      "2026-11-26": {
+       "forecast": {
+        "tmax_f": 44,
+        "tmin_f": 37,
+        "wind_max_kt": 25,
+        "precip_in": 1.5
+       },
+       "error": {
+        "tmax_f": 2,
+        "tmin_f": -2,
+        "wind_max_kt": 6,
+        "precip_in": 0.0
+       },
+       "points": 7.0,
+       "summary": "An occluding low brings heavy rain and strong NE winds coming off Lake Erie. Temperatures and rain stay near consensus (44/37, 1.50\"). Wind is raised to 25 kt because the guidance runs low on wind and gale-force flow crosses the lake to reach the station.",
+       "hindcast": true
+      },
+      "2026-11-27": {
+       "forecast": {
+        "tmax_f": 44,
+        "tmin_f": 39,
+        "wind_max_kt": 18,
+        "precip_in": 0.38
+       },
+       "error": {
+        "tmax_f": 2,
+        "tmin_f": 2,
+        "wind_max_kt": 0,
+        "precip_in": -0.06
+       },
+       "points": 5.2,
+       "summary": "This is a wet, cloudy, windy day after the low passes. I'm at consensus for the temperatures (44/39), above it on wind (18 kt) given the post-frontal NW mixing and the models' low wind bias, and below it on precip (0.38) because lake-enhanced rain usually sets up east of KCLE.",
+       "hindcast": true
+      },
+      "2026-11-28": {
+       "forecast": {
+        "tmax_f": 44,
+        "tmin_f": 34,
+        "wind_max_kt": 16,
+        "precip_in": 0.03
+       },
+       "error": {
+        "tmax_f": -1,
+        "tmin_f": -2,
+        "wind_max_kt": -1,
+        "precip_in": 0.03
+       },
+       "points": 4.7,
+       "summary": "Dry ridge day after the departing low: high 44\u00b0F (consensus minus the warm GFS MOS), dawn low 34\u00b0F, 16 kt early NW gradient wind, and 0.03\" for lingering showers right after 06Z.",
+       "hindcast": true
+      },
+      "2026-11-29": {
+       "forecast": {
+        "tmax_f": 50,
+        "tmin_f": 36,
+        "wind_max_kt": 17,
+        "precip_in": 0.55
+       },
+       "error": {
+        "tmax_f": -4,
+        "tmin_f": 0,
+        "wind_max_kt": 2,
+        "precip_in": 0.33
+       },
+       "points": 11.4,
+       "summary": "Warm-sector day ahead of a cold front with rain from mid-afternoon. High 50\u00b0F at consensus; low 36\u00b0F, 1\u00b0F under consensus (mid-30s before clouds arrive); wind 17 kt, above consensus because wind guidance has run low; rain 0.55 in near consensus.",
+       "hindcast": true
+      }
+     },
+     "summary_hindcast": {
+      "n_days": 16,
+      "total_points": 92.3,
+      "mean_points": 5.77,
+      "bias": {
+       "tmax_f": -0.294,
+       "tmin_f": 0.212,
+       "wind_max_kt": -0.688,
+       "precip_in": 0.034
+      },
+      "mae": {
+       "tmax_f": 1.418,
+       "tmin_f": 2.294,
+       "wind_max_kt": 1.998,
+       "precip_in": 0.045
+      },
+      "n_eff": {
+       "tmax_f": 14.25,
+       "tmin_f": 14.25,
+       "wind_max_kt": 15.51,
+       "precip_in": 14.95
+      }
+     }
+    }
+   }
+  }
+ },
  "today": null
 }
