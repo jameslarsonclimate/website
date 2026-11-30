@@ -1,17 +1,17 @@
 {
   "date": "2026-11-30",
-  "through_utc": "2026-11-30T17:55",
+  "through_utc": "2026-11-30T19:15",
   "obs": {
     "high": 32.0,
     "low": 28.4,
     "wind": 5,
     "precip": 0.0,
-    "n_obs": 12
+    "n_obs": 13
   },
   "models": {
     "HRRR": {
       "init_time_utc": "2026-11-29T18",
-      "n": 12,
+      "n": 13,
       "temp_bias": 0.7,
       "temp_mae": 0.8,
       "high_fcst": 35.1,
@@ -24,14 +24,14 @@
       "low_source": "daily",
       "low_err": 0.5,
       "low_pending": false,
-      "wind_bias": 4.0,
+      "wind_bias": 3.8,
       "precip_so_far": 0.0,
       "precip_err": 0.0
     },
     "RRFS": {
       "init_time_utc": "2026-11-29T18",
-      "n": 12,
-      "temp_bias": -2.9,
+      "n": 13,
+      "temp_bias": -2.5,
       "temp_mae": 3.6,
       "high_fcst": 36.4,
       "high_at": "2026-11-30T20:00",
@@ -43,15 +43,15 @@
       "low_source": "daily",
       "low_err": -8.6,
       "low_pending": false,
-      "wind_bias": 1.4,
+      "wind_bias": 1.2,
       "precip_so_far": 0.0,
       "precip_err": 0.0
     },
     "IFS": {
       "init_time_utc": "2026-11-29T12",
-      "n": 12,
-      "temp_bias": -2.4,
-      "temp_mae": 2.4,
+      "n": 13,
+      "temp_bias": -2.2,
+      "temp_mae": 2.3,
       "high_fcst": 34.6,
       "high_at": "2026-11-30T21:00",
       "high_source": "daily",
@@ -62,15 +62,15 @@
       "low_source": "daily",
       "low_err": -5.8,
       "low_pending": false,
-      "wind_bias": 1.0,
+      "wind_bias": 0.9,
       "precip_so_far": 0.0,
       "precip_err": 0.0
     },
     "IFS_HRES": {
       "init_time_utc": "2026-11-29T12",
-      "n": 12,
-      "temp_bias": -2.5,
-      "temp_mae": 2.7,
+      "n": 13,
+      "temp_bias": -2.1,
+      "temp_mae": 2.6,
       "high_fcst": 35.0,
       "high_at": "2026-11-30T20:00",
       "high_source": "daily",
@@ -81,14 +81,14 @@
       "low_source": "daily",
       "low_err": -5.4,
       "low_pending": false,
-      "wind_bias": 0.9,
+      "wind_bias": 0.7,
       "precip_so_far": 0.0,
       "precip_err": 0.0
     },
     "GFS": {
       "init_time_utc": "2026-11-29T18",
-      "n": 12,
-      "temp_bias": -2.1,
+      "n": 13,
+      "temp_bias": -1.8,
       "temp_mae": 2.5,
       "high_fcst": 35.4,
       "high_at": "2026-11-30T21:00",
@@ -106,9 +106,9 @@
     },
     "GFS_MOS": {
       "init_time_utc": "2026-11-29T18",
-      "n": 12,
-      "temp_bias": -6.7,
-      "temp_mae": 6.8,
+      "n": 13,
+      "temp_bias": -6.0,
+      "temp_mae": 6.4,
       "high_fcst": 36.0,
       "high_at": "2026-11-30T21:00",
       "high_source": "daily",
@@ -119,13 +119,13 @@
       "low_source": "daily",
       "low_err": -12.4,
       "low_pending": false,
-      "wind_bias": -1.0
+      "wind_bias": -0.9
     },
     "NBM": {
       "init_time_utc": "2026-11-29T22",
-      "n": 12,
-      "temp_bias": -8.9,
-      "temp_mae": 8.9,
+      "n": 13,
+      "temp_bias": -8.2,
+      "temp_mae": 8.2,
       "high_fcst": 35.0,
       "high_at": "2026-11-30T21:00",
       "high_source": "daily",
@@ -140,8 +140,8 @@
     },
     "ENS": {
       "init_time_utc": "2026-11-29T12",
-      "n": 12,
-      "temp_bias": -2.2,
+      "n": 13,
+      "temp_bias": -1.9,
       "temp_mae": 2.2,
       "high_fcst": 34.3,
       "high_at": "2026-11-30T20:00",
@@ -153,14 +153,14 @@
       "low_source": "daily",
       "low_err": -4.5,
       "low_pending": false,
-      "wind_bias": 0.9,
+      "wind_bias": 0.7,
       "precip_so_far": 0.0,
       "precip_err": 0.0
     },
     "GEFS": {
       "init_time_utc": "2026-11-29T12",
-      "n": 12,
-      "temp_bias": -1.6,
+      "n": 13,
+      "temp_bias": -1.4,
       "temp_mae": 1.9,
       "high_fcst": 34.8,
       "high_at": "2026-11-30T20:00",
@@ -172,11 +172,11 @@
       "low_source": "daily",
       "low_err": -2.8,
       "low_pending": false,
-      "wind_bias": 1.0,
+      "wind_bias": 0.9,
       "precip_so_far": 0.0,
       "precip_err": 0.0
     }
   },
   "station": "KLXL",
-  "generated_at_utc": "2026-11-30T18:15:14+00:00"
+  "generated_at_utc": "2026-11-30T19:29:12+00:00"
 }
