@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T22:00:09+00:00",
+  "generated_at_utc": "2026-11-30T22:12:09+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -127,7 +127,7 @@
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 47.0,
+      "tmax_f": 46.0,
       "tmin_f": 32.0,
       "wind_max_kt": 6.0,
       "wind_max_kt_06z": 6.0,
@@ -154,7 +154,7 @@
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-11-30T12",
+      "init_time_utc": "2026-11-30T18",
       "valid_range_utc": [
         "2026-12-01T06",
         "2026-12-02T06"
@@ -911,7 +911,7 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 43.1,
+      "tmax_f": 43.0,
       "tmin_f": 31.4,
       "wind_max_kt": 8.9,
       "precip_in": 0.0,
@@ -1049,7 +1049,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-11-30T22:00:09+00:00",
+    "checked_at_utc": "2026-11-30T22:12:09+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1135,6 +1135,13 @@
         "wind_max_kt": 6.0,
         "precip_in": 0.0,
         "init_time_utc": "2026-11-30T12"
+      },
+      "18": {
+        "tmax_f": 46.0,
+        "tmin_f": 32.0,
+        "wind_max_kt": 6.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-30T18"
       }
     },
     "GFS": {
