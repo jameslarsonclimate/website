@@ -251,3 +251,18 @@ def test_team_json_runs_split_by_slot():
 def test_no_claude_row_without_records():
     verif = {"station": "PAYA", "days": [_day("2026-11-14", OBS)]}
     assert "Claude" not in wxc_team.scores({"stations": {}}, verif)["forecasters"]
+
+
+def test_brief_freshness_uses_the_briefs_own_time(data, monkeypatch):
+    """2026-11-30: an 18:05Z run used the 17:30Z brief (36 min old) and recorded the 18:06Z
+    forecast.json time. Freshness and the record now go by the brief's own Generated line."""
+    brief = data / "brief.md"
+    monkeypatch.setattr(wxc_claude.wxc_brief, "BRIEF", brief)
+    (data / "forecast.json").write_text(json.dumps({"generated_at_utc": "2026-11-14T18:06:02+00:00",
+                                                   "meta": {"target_date": "2026-11-15"}}))
+    monkeypatch.setattr(wxc_claude, "_now", lambda: _utc(2026, 11, 14, 18, 7))
+    brief.write_text("# Brief\n- Generated: 2026-11-14T17:30:10+00:00 (refreshed)\n")
+    assert wxc_claude._brief_fresh(D) is None                       # stale, despite forecast.json
+    brief.write_text("# Brief\n- Generated: 2026-11-14T18:06:02+00:00 (refreshed)\n")
+    assert wxc_claude._brief_fresh(D)
+    assert wxc_claude.brief_generated(brief.read_text()) == "2026-11-14T18:06:02+00:00"

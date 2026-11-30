@@ -48,6 +48,7 @@ import glob
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -78,7 +79,9 @@ AS_OF_HOUR = 23                 # 23Z the day before the target day: an hour bef
 # forecast. A run that starts late (laptop asleep) takes the newest slot whose time has passed.
 SLOTS = [("18Z", 18, 0), ("21Z", 21, 0), ("2350Z", 23, 50)]
 HINDCAST_SLOT = "2350Z"         # hindcasts (as of 23Z) sit in the last run's row in the split view
-BRIEF_MAX_AGE = timedelta(minutes=40)
+# a brief older than this is refreshed first (kick the pipeline, wait up to BRIEF_WAIT). The
+# pipeline runs every 30 min, so 40 min let an 18:05Z run use the 17:30Z brief (2026-11-30)
+BRIEF_MAX_AGE = timedelta(minutes=15)
 BRIEF_WAIT = timedelta(minutes=15)
 HINDCAST_DAYS = 16
 NOTES_EVERY = 2
@@ -565,7 +568,8 @@ def make_forecast(station, day: date, as_of: datetime, brief: str, kind: str, ca
     if dry_run:
         print(f"--- prompt for {day} ({kind}): {len(prompt):,} chars, notes {ver}, sha {digest}")
     INPUTS_DIR.mkdir(parents=True, exist_ok=True)
-    (INPUTS_DIR / f"{station.icao}_{day}_{kind}{'_dry' if dry_run else ''}.md").write_text(prompt)
+    tag = f"_{slot}" if slot and kind == "live" else ""
+    (INPUTS_DIR / f"{station.icao}_{day}_{kind}{tag}{'_dry' if dry_run else ''}.md").write_text(prompt)
     out = None
     for attempt in range(2):
         try:
@@ -654,15 +658,23 @@ def slot_records(icao: str) -> dict:
 # ----------------------------------------------------------------------------
 # live and hindcast runs
 # ----------------------------------------------------------------------------
+def brief_generated(text: str) -> Optional[str]:
+    """The brief's own "Generated:" time (forecast.json can be newer: the pipeline may finish a
+    run between reading the brief and recording it)."""
+    m = re.search(r"^- Generated: (\S+)", text, re.M)
+    return m.group(1) if m else None
+
+
 def _brief_fresh(day: date) -> Optional[str]:
-    """brief.md's text when it's for `day` and recent enough, else None."""
+    """brief.md's text when it's for `day` and recent enough (by its own Generated time), else None."""
     fc = _load("forecast.json") or {}
     if (fc.get("meta") or {}).get("target_date") != day.isoformat() or not wxc_brief.BRIEF.exists():
         return None
-    gen = _t(fc["generated_at_utc"])
+    text = wxc_brief.BRIEF.read_text()
+    gen = _t(brief_generated(text) or fc["generated_at_utc"])
     if _now() - gen > BRIEF_MAX_AGE:
         return None
-    return wxc_brief.BRIEF.read_text()
+    return text
 
 
 def _kick_pipeline():
@@ -681,8 +693,10 @@ def late(day: date, call=None) -> Optional[dict]:
         raise SystemExit(f"brief.md is for {(fc.get('meta') or {}).get('target_date')}, not {day}")
     now = _now()
     maybe_update_notes(station, now, call=call)
-    return make_forecast(station, day, now, wxc_brief.BRIEF.read_text(), "late", call=call,
-                         brief_info={"generated_at_utc": fc.get("generated_at_utc"), "source": "brief.md"})
+    brief = wxc_brief.BRIEF.read_text()
+    return make_forecast(station, day, now, brief, "late", call=call,
+                         brief_info={"generated_at_utc": brief_generated(brief) or fc.get("generated_at_utc"),
+                                     "source": "brief.md"})
 
 
 def live(dry_run=False, call=None, now: Optional[datetime] = None) -> Optional[dict]:
@@ -717,7 +731,7 @@ def live(dry_run=False, call=None, now: Optional[datetime] = None) -> Optional[d
     if notes_at(station.icao, now)[0] is None:
         ensure_study(station, day, call=call, dry_run=dry_run)
     maybe_update_notes(station, now, call=call, dry_run=dry_run)
-    gen = (_load("forecast.json") or {}).get("generated_at_utc")
+    gen = brief_generated(brief) or (_load("forecast.json") or {}).get("generated_at_utc")
     return make_forecast(station, day, now, brief, "live", call=call, dry_run=dry_run,
                          brief_info={"generated_at_utc": gen, "source": "brief.md"}, slot=slot)
 
