@@ -732,3 +732,16 @@
 {"fetched_at_utc":"2026-11-30T21:04:43+00:00","station":"KCLE","target_date":"2026-11-11","model":"USL","init_time_utc":"2026-11-10T12","error":"no USL run for 2026-11-11 available at 2026-11-10 12Z"}
 {"fetched_at_utc":"2026-11-30T21:04:43+00:00","station":"KCLE","target_date":"2026-11-11","model":"USL","init_time_utc":"2026-11-10T22","error":"no USL run for 2026-11-11 available at 2026-11-10 22Z"}
 {"fetched_at_utc":"2026-11-30T21:04:43+00:00","station":"KCLE","target_date":"2026-11-10","model":"HRRR","init_time_utc":"2026-11-09T12","tmax_f":58.3,"tmin_f":39.7,"wind_max_kt":10.1,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-12","model":"USL","init_time_utc":"2026-11-11T12","error":"no USL run for 2026-11-12 available at 2026-11-11 12Z"}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-12","model":"USL","init_time_utc":"2026-11-11T22","error":"no USL run for 2026-11-12 available at 2026-11-11 22Z"}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-11","model":"USL","init_time_utc":"2026-11-10T12","error":"no USL run for 2026-11-11 available at 2026-11-10 12Z"}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-11","model":"USL","init_time_utc":"2026-11-10T22","error":"no USL run for 2026-11-11 available at 2026-11-10 22Z"}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-10","model":"RRFS","init_time_utc":"2026-11-09T12","tmax_f":57.8,"tmin_f":40.7,"wind_max_kt":8.7,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-10","model":"GFS","init_time_utc":"2026-11-09T12","tmax_f":58.2,"tmin_f":48.5,"wind_max_kt":13.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-10","model":"GFS_MOS","init_time_utc":"2026-11-09T12","tmax_f":63.0,"tmin_f":43.0,"wind_max_kt":11.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-10","model":"NBM","init_time_utc":"2026-11-09T12","tmax_f":62.0,"tmin_f":40.0,"wind_max_kt":11.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-10","model":"NBM","init_time_utc":"2026-11-09T18","tmax_f":59.0,"tmin_f":39.0,"wind_max_kt":10.0,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-10","model":"USL","init_time_utc":"2026-11-09T12","error":"no USL run for 2026-11-10 available at 2026-11-09 12Z"}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-10","model":"USL","init_time_utc":"2026-11-09T22","error":"no USL run for 2026-11-10 available at 2026-11-09 22Z"}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-09","model":"HRRR","init_time_utc":"2026-11-08T12","tmax_f":49.6,"tmin_f":39.6,"wind_max_kt":11.4,"precip_in":0.0}
+{"fetched_at_utc":"2026-11-30T21:30:10+00:00","station":"KCLE","target_date":"2026-11-09","model":"RRFS","init_time_utc":"2026-11-08T12","tmax_f":50.9,"tmin_f":41.7,"wind_max_kt":10.4,"precip_in":0.0}
