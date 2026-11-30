@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T16:30:06+00:00",
+  "generated_at_utc": "2026-11-30T17:00:10+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -109,17 +109,17 @@
     },
     "GFS": {
       "tmax_f": 44.6,
-      "tmin_f": 35.5,
-      "wind_max_kt": 7.3,
+      "tmin_f": 35.9,
+      "wind_max_kt": 7.2,
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T06",
+      "init_time_utc": "2026-11-30T12",
       "valid_range_utc": [
         "2026-12-01T06",
         "2026-12-02T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 7.4,
+      "wind_max_kt_06z": 7.6,
       "wind_window_utc": [
         "2026-12-01T05",
         "2026-12-02T05"
@@ -177,18 +177,18 @@
         "blocks": {
           "06-12": 0.0,
           "12-18": 0.01,
-          "18-00": 0.0,
+          "18-00": 0.01,
           "00-06": 0.0
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
           0.01,
-          0.01
+          0.02
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-11-30T15",
+      "init_time_utc": "2026-11-30T16",
       "valid_range_utc": [
         "2026-12-01T06",
         "2026-12-02T06"
@@ -913,7 +913,7 @@
     "CONSENSUS": {
       "tmax_f": 43.4,
       "tmin_f": 31.1,
-      "wind_max_kt": 9.3,
+      "wind_max_kt": 9.2,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -1049,7 +1049,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-11-30T16:30:06+00:00",
+    "checked_at_utc": "2026-11-30T17:00:10+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1105,6 +1105,15 @@
         "tmax_f": 47.0,
         "tmin_f": 32.0,
         "wind_max_kt": 6.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-11-30T12"
+      }
+    },
+    "GFS": {
+      "12": {
+        "tmax_f": 44.6,
+        "tmin_f": 35.9,
+        "wind_max_kt": 7.2,
         "precip_in": 0.0,
         "init_time_utc": "2026-11-30T12"
       }
