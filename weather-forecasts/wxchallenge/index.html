@@ -158,7 +158,7 @@
     #score td.cell.today{font-style:italic}
     #score tr.span th.today{color:var(--ink-2)}
     /* tomorrow: the forecasts for the day being forecast now; not scored, so never coloured */
-    #score td.cell.next{background:transparent;color:var(--ink);border:1px dashed var(--line)}
+    #score td.cell.next{background:transparent;color:var(--ink);border:1px dashed var(--line);white-space:nowrap}
     #score tr.obs td.next{background:var(--head);color:var(--ink-3);font-weight:400}
     #score tr.span th.next{color:var(--ink-2)}
     /* phones: keep the sticky columns narrow so several days stay visible between them */
@@ -482,7 +482,7 @@
       is reconstructed the way the consensus works now, using only the days before it. The <i>so far</i>
       column is today: the forecasts scored against the observations so far. It isn't final (the high or low
       may not have happened yet), so it is left out of the totals, the averages and the consensus's track
-      record. The <i>forecast</i> column (dashed) is tomorrow: each model's current forecast (high/low on the
+      record. The <i>forecast</i> column (dashed) is tomorrow: each model's current forecast (high/low/wind/precip on the
       points tab), and Claude's latest run if you added Claude. It isn't scored or coloured until the day is over.
       <span id="decay-note"></span></p>
     <p class="small">One run per model per day is scored: its last one before the deadline (mostly the 18Z run;
@@ -767,7 +767,11 @@ function nextFc(row){
 const r0 = v => v == null ? '—' : Math.round(v);
 function nextTxt(f, CV){
   if (!f || CV) return null;
-  if (VIEW === 'points') return f.tmax_f == null && f.tmin_f == null ? null : `${r0(f.tmax_f)}/${r0(f.tmin_f)}`;
+  if (VIEW === 'points') {          // all four: 45/30/7kt/0.05"
+    if (['tmax_f', 'tmin_f', 'wind_max_kt', 'precip_in'].every(k => f[k] == null)) return null;
+    return `${r0(f.tmax_f)}/${r0(f.tmin_f)}/${r0(f.wind_max_kt)}${f.wind_max_kt == null ? '' : 'kt'}/` +
+           `${fmt(f.precip_in, 2)}${f.precip_in == null ? '' : '"'}`;
+  }
   return f[VIEW] == null ? null : fmt(f[VIEW], VARS[VIEW].dec);
 }
 function nextHead(d){
@@ -982,7 +986,7 @@ function renderScore(){
   }
   if (people.length) legend.insertAdjacentHTML('beforeend', `<span>· rows with a blue edge are the forecasters you added, ranked with the models by average points,
     scored like the models (penalties included, so their points match WxChallenge's); never in the consensus</span>`);
-  if (N) legend.insertAdjacentHTML('beforeend', `<span>· Tomorrow (dashed): the current forecasts for ${N.slice(5)}${VIEW === 'points' ? ', high/low' : ''},
+  if (N) legend.insertAdjacentHTML('beforeend', `<span>· Tomorrow (dashed): the current forecasts for ${N.slice(5)}${VIEW === 'points' ? ', high/low/wind/precip' : ''},
     not scored yet${CV ? ' (no cloud forecasts here)' : ''}</span>`);
   if (SP) legend.insertAdjacentHTML('beforeend', `<span>· one row per model run (12Z, 18Z; USL 22Z) from
     the day before, each scored and ranked on its own; the normal view and the consensus use the submitted run</span>`);
