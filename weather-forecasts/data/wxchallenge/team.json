@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": null,
  "fetched_at_utc": "2026-11-29T16:00:08+00:00",
- "generated_at_utc": "2026-11-30T23:48:28+00:00",
+ "generated_at_utc": "2026-11-30T23:51:28+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Claude": {
@@ -605,6 +605,19 @@
        "wind_max_kt": 15.51,
        "precip_in": 14.95
       }
+     },
+     "next": {
+      "date": "2026-12-01",
+      "forecast": {
+       "tmax_f": 42,
+       "tmin_f": 33,
+       "wind_max_kt": 9,
+       "precip_in": 0.0
+      },
+      "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain.",
+      "issued_at_utc": "2026-11-30T23:51:07+00:00",
+      "slot": "2350Z",
+      "kind": "live"
      }
     },
     "18Z": {
@@ -643,14 +656,14 @@
    "next": {
     "date": "2026-12-01",
     "forecast": {
-     "tmax_f": 41,
-     "tmin_f": 32,
-     "wind_max_kt": 8,
+     "tmax_f": 42,
+     "tmin_f": 33,
+     "wind_max_kt": 9,
      "precip_in": 0.0
     },
-    "summary": "Dry, cloudy high-pressure day. High 41 (a bit under consensus because the stratocumulus persists), low 32 (slightly above consensus because cloud likely limits cooling), light southerly wind of 8 kt, no precip.",
-    "issued_at_utc": "2026-11-30T21:04:40+00:00",
-    "slot": "21Z",
+    "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain.",
+    "issued_at_utc": "2026-11-30T23:51:07+00:00",
+    "slot": "2350Z",
     "kind": "live"
    }
   }
