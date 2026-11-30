@@ -692,7 +692,7 @@ function pinAvg(){
 // a model's share of today's consensus: the current variable's, or the average over the four
 function consWeight(name){
   const ks = VIEW === 'points' ? Object.keys(VARS) : [VIEW];
-  if (!ks.some(k => CONS_W[k])) return null;
+  if (!ks.some(k => CONS_W[k]?.[name] != null)) return null;     // not a consensus member: no share shown
   return ks.reduce((a, k) => a + (CONS_W[k]?.[name] ?? 0), 0) / ks.length;
 }
 
@@ -824,9 +824,14 @@ function renderScore(){
   // scored ones, by today's points, with dashes for the past days; the consensus stays last
   const fresh = T ? Object.keys(T.models).filter(n => !summary[n])
     .sort((a, b) => T.models[a].points - T.models[b].points) : [];
+  // models with only a forecast for tomorrow (new at this city, or precip-only) come after those,
+  // in the forecast table's order, with dashes for the past days
+  const ahead = N ? (FC.meta?.models || Object.keys(FC.models || {}))
+    .filter(n => n !== 'CONSENSUS' && !summary[n] && !fresh.includes(n) &&
+      ['tmax_f', 'tmin_f', 'wind_max_kt', 'precip_in'].some(k => FC.models?.[n]?.[k] != null)) : [];   // same rows on every tab
   const models = Object.keys(summary).filter(n => n !== 'CONSENSUS')
     .sort((a, b) => summary[a].mean_points - summary[b].mean_points)
-    .concat(fresh, summary.CONSENSUS ? ['CONSENSUS'] : []);
+    .concat(fresh, ahead, summary.CONSENSUS || (N && FC.models?.CONSENSUS) ? ['CONSENSUS'] : []);
   // the 12Z/18Z toggle (display only): each model gets a row per cycle (verification.json
   // "cycles", "cycle_summary"), NBM a "submitted" row too; the consensus keeps its own row.
   // Off, or on the cloud tabs (scored runs only), the table is the normal one.
@@ -837,7 +842,7 @@ function renderScore(){
   let rowsDef = !SP ? models.map(n => ({ name: n })) : models.flatMap(n => {
     const cs = n === 'CONSENSUS' ? null : cdef[n];
     const r = cs ? cs.map(c => c === 'sub' ? { name: n, sub: true } : { name: n, cyc: c })
-                     .filter(x => !x.cyc || sumOf(x) || todayOf(x)) : [];
+                     .filter(x => !x.cyc || sumOf(x) || todayOf(x) || (N && nextFc(x))) : [];
     return r.length ? r : [{ name: n }];
   });
   // split: every run row ranked on its own average points, like the models in the normal view
