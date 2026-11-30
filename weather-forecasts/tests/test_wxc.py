@@ -553,6 +553,12 @@ def test_station_registry():
     assert paya.afd_url == (
         "https://forecast.weather.gov/product.php?site=ajk&issuedby=ajk&product=afd"
         "&format=ci&version=1&glossary=1")
+    kcle = STATIONS["KCLE"]      # Cleveland: CONUS HRRR/RRFS, GOES-19 CONUS sector, EST
+    assert (kcle.hrrr_model, kcle.rrfs_domain, kcle.goes, kcle.goes_sector) == ("hrrr", "conus", "G19", "C")
+    assert kcle.cli_pil == "CLICLE" and kcle.lst_offset_hours == -5
+    assert kcle.afd_url == (
+        "https://forecast.weather.gov/product.php?site=cle&issuedby=cle&product=afd"
+        "&format=ci&version=1&glossary=1")
     assert Station("KXYZ", "Nowhere", 40.0, -100.0, tz="America/Chicago").afd_url is None
 
 
