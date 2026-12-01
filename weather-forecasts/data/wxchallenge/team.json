@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-01T13:00:32+00:00",
- "generated_at_utc": "2026-12-01T17:09:27+00:00",
+ "generated_at_utc": "2026-12-01T20:16:50+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -306,29 +306,46 @@
      "points": 11.4,
      "summary": "Warm-sector day ahead of a cold front with rain from mid-afternoon. High 50\u00b0F at consensus; low 36\u00b0F, 1\u00b0F under consensus (mid-30s before clouds arrive); wind 17 kt, above consensus because wind guidance has run low; rain 0.55 in near consensus.",
      "hindcast": true
+    },
+    "2026-11-30": {
+     "forecast": {
+      "tmax_f": 47,
+      "tmin_f": 37,
+      "wind_max_kt": 20,
+      "precip_in": 0.19
+     },
+     "error": {
+      "tmax_f": 0,
+      "tmin_f": -1,
+      "wind_max_kt": -4,
+      "precip_in": -0.09
+     },
+     "points": 5.4,
+     "summary": "The high comes at 06Z ahead of a 07Z cold front, followed by windy NW cold advection. High, low and precip are at consensus. Wind is raised to 20 kt because post-frontal mixing on onshore NW flow usually beats the guidance here.",
+     "hindcast": true
     }
    },
    "summary_hindcast": {
-    "n_days": 16,
-    "total_points": 92.3,
-    "mean_points": 5.77,
+    "n_days": 17,
+    "total_points": 97.7,
+    "mean_points": 5.75,
     "bias": {
-     "tmax_f": -0.294,
-     "tmin_f": 0.212,
-     "wind_max_kt": -0.688,
-     "precip_in": 0.034
+     "tmax_f": -0.264,
+     "tmin_f": 0.089,
+     "wind_max_kt": -0.948,
+     "precip_in": 0.023
     },
     "mae": {
-     "tmax_f": 1.418,
-     "tmin_f": 2.294,
-     "wind_max_kt": 1.998,
-     "precip_in": 0.045
+     "tmax_f": 1.274,
+     "tmin_f": 2.162,
+     "wind_max_kt": 2.155,
+     "precip_in": 0.049
     },
     "n_eff": {
-     "tmax_f": 14.25,
-     "tmin_f": 14.25,
-     "wind_max_kt": 15.51,
-     "precip_in": 14.95
+     "tmax_f": 14.93,
+     "tmin_f": 14.93,
+     "wind_max_kt": 16.42,
+     "precip_in": 15.76
     }
    },
    "runs": {
@@ -342,13 +359,26 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 3,
+       "tmax_f": 0,
        "tmin_f": -2,
-       "wind_max_kt": 3,
+       "wind_max_kt": 1,
        "precip_in": 0.0
       },
-      "points": 6.5,
+      "points": 2.5,
       "summary": "Stratus under the high probably lingers, so I go a bit cooler than consensus for the high (42) and milder for the low (33), hedging between cloudy HRRR/RRFS and the clearing ECMWF/NBM runs. Light southerly wind of 9 kt and dry."
+     },
+     "next": {
+      "date": "2026-12-02",
+      "forecast": {
+       "tmax_f": 54,
+       "tmin_f": 28,
+       "wind_max_kt": 11,
+       "precip_in": 0.0
+      },
+      "summary": "Dry warm-front day under high pressure moving off to the east. Clear, light-wind early morning, so the low goes below consensus to 28. Sunny SW afternoon, so the high nudges up to 54. Wind at consensus 11 kt, no precip.",
+      "issued_at_utc": "2026-12-01T19:03:20+00:00",
+      "slot": "18Z",
+      "kind": "live"
      }
     },
     "21Z": {
@@ -361,12 +391,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 2,
+       "tmax_f": -1,
        "tmin_f": -3,
-       "wind_max_kt": 2,
+       "wind_max_kt": 0,
        "precip_in": 0.0
       },
-      "points": 6.0,
+      "points": 4.0,
       "summary": "Dry, cloudy high-pressure day. High 41 (a bit under consensus because the stratocumulus persists), low 32 (slightly above consensus because cloud likely limits cooling), light southerly wind of 8 kt, no precip."
      }
     },
@@ -643,29 +673,46 @@
        "points": 11.4,
        "summary": "Warm-sector day ahead of a cold front with rain from mid-afternoon. High 50\u00b0F at consensus; low 36\u00b0F, 1\u00b0F under consensus (mid-30s before clouds arrive); wind 17 kt, above consensus because wind guidance has run low; rain 0.55 in near consensus.",
        "hindcast": true
+      },
+      "2026-11-30": {
+       "forecast": {
+        "tmax_f": 47,
+        "tmin_f": 37,
+        "wind_max_kt": 20,
+        "precip_in": 0.19
+       },
+       "error": {
+        "tmax_f": 0,
+        "tmin_f": -1,
+        "wind_max_kt": -4,
+        "precip_in": -0.09
+       },
+       "points": 5.4,
+       "summary": "The high comes at 06Z ahead of a 07Z cold front, followed by windy NW cold advection. High, low and precip are at consensus. Wind is raised to 20 kt because post-frontal mixing on onshore NW flow usually beats the guidance here.",
+       "hindcast": true
       }
      },
      "summary_hindcast": {
-      "n_days": 16,
-      "total_points": 92.3,
-      "mean_points": 5.77,
+      "n_days": 17,
+      "total_points": 97.7,
+      "mean_points": 5.75,
       "bias": {
-       "tmax_f": -0.294,
-       "tmin_f": 0.212,
-       "wind_max_kt": -0.688,
-       "precip_in": 0.034
+       "tmax_f": -0.264,
+       "tmin_f": 0.089,
+       "wind_max_kt": -0.948,
+       "precip_in": 0.023
       },
       "mae": {
-       "tmax_f": 1.418,
-       "tmin_f": 2.294,
-       "wind_max_kt": 1.998,
-       "precip_in": 0.045
+       "tmax_f": 1.274,
+       "tmin_f": 2.162,
+       "wind_max_kt": 2.155,
+       "precip_in": 0.049
       },
       "n_eff": {
-       "tmax_f": 14.25,
-       "tmin_f": 14.25,
-       "wind_max_kt": 15.51,
-       "precip_in": 14.95
+       "tmax_f": 14.93,
+       "tmin_f": 14.93,
+       "wind_max_kt": 16.42,
+       "precip_in": 15.76
       }
      },
      "today": {
@@ -676,15 +723,28 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 3,
+       "tmax_f": 0,
        "tmin_f": -2,
-       "wind_max_kt": 3,
+       "wind_max_kt": 1,
        "precip_in": 0.0
       },
-      "points": 6.5,
+      "points": 2.5,
       "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
      }
     }
+   },
+   "next": {
+    "date": "2026-12-02",
+    "forecast": {
+     "tmax_f": 54,
+     "tmin_f": 28,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "summary": "Dry warm-front day under high pressure moving off to the east. Clear, light-wind early morning, so the low goes below consensus to 28. Sunny SW afternoon, so the high nudges up to 54. Wind at consensus 11 kt, no precip.",
+    "issued_at_utc": "2026-12-01T19:03:20+00:00",
+    "slot": "18Z",
+    "kind": "live"
    }
   }
  },
@@ -700,12 +760,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 4,
+     "tmax_f": 1,
      "tmin_f": -1,
-     "wind_max_kt": 2,
+     "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 6.0,
+    "points": 2.0,
     "day": 1
    },
    "JerDvl": {
@@ -716,12 +776,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 3,
+     "tmax_f": 0,
      "tmin_f": -3,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 7.5,
+    "points": 3.5,
     "day": 1
    },
    "Hodags": {
@@ -732,12 +792,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 4,
+     "tmax_f": 1,
      "tmin_f": -3,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 8.5,
+    "points": 4.5,
     "day": 1
    },
    "Bigfut": {
@@ -748,12 +808,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 3,
+     "tmax_f": 0,
      "tmin_f": -4,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 8.5,
+    "points": 4.5,
     "day": 1
    },
    "Mothmn": {
@@ -764,12 +824,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 4,
+     "tmax_f": 1,
      "tmin_f": -4,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 9.5,
+    "points": 5.5,
     "day": 1
    },
    "Kraken": {
@@ -780,12 +840,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 7,
+     "tmax_f": 4,
      "tmin_f": -3,
-     "wind_max_kt": 0,
+     "wind_max_kt": -2,
      "precip_in": 0.0
     },
-    "points": 10.0,
+    "points": 8.0,
     "flag": "G",
     "day": 1
    },
@@ -797,12 +857,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 4,
+     "tmax_f": 1,
      "tmin_f": -4,
-     "wind_max_kt": 4,
+     "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 10.0,
+    "points": 6.0,
     "day": 1
    },
    "Wndigo": {
@@ -813,12 +873,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 5,
+     "tmax_f": 2,
      "tmin_f": -4,
-     "wind_max_kt": 4,
+     "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 11.0,
+    "points": 7.0,
     "day": 1
    },
    "Claude": {
@@ -829,12 +889,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 3,
+     "tmax_f": 0,
      "tmin_f": -2,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 6.5,
+    "points": 2.5,
     "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
    }
   }
