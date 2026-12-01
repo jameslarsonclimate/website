@@ -3,7 +3,7 @@
 - Station: **KCLE**
 - Target day: **2026-12-02**, scored over 2026-12-02T06Z to 2026-12-03T06Z (UTC, 06Z to 06Z)
 - Submission deadline: 2026-12-02T00Z (forecasts for a day are due at 00Z that day)
-- Generated: 2026-12-01T22:12:07+00:00 (refreshed several times an hour while the forecast job runs)
+- Generated: 2026-12-01T22:24:08+00:00 (refreshed several times an hour while the forecast job runs)
 - Units: temperature °F, wind kt (max sustained), precipitation inches (liquid)
 
 ## How to use this brief (for AI assistants)
@@ -35,7 +35,7 @@ Run = day/hour (UTC) of the model initialization.
 | IFS_HRES | 01/12Z | 51.6 | 31.6 | 8.0 | 0.00 |
 | GFS | 01/12Z | 51.3 | 38.0 | 10.6 | 0.00 |
 | GFS_MOS | 01/18Z | 53.0 | 34.0 | 9.0 | 0.00 |
-| NBM | 01/20Z | 52.0 | 29.0 | 8.0 | 0.00 |
+| NBM | 01/21Z | 52.0 | 29.0 | 8.0 | 0.00 |
 | USL | 01/12Z | 53.0 | 31.0 | 14.0 | 0.00 |
 | ENS | 01/06Z | 50.8 | 31.0 | 8.1 | -0.00 |
 | GEFS | 01/12Z | 49.4 | 36.4 | 10.2 | 0.00 |
@@ -243,22 +243,22 @@ Total cloud cover (%):
 | 12-02 06Z | Wed 01:00 | 3 | 0 | 14 | 9 | 5 | 0 | 5 | 75 | 8 | 50 |
 | 12-02 07Z | Wed 02:00 | 2 | 0 |  | 2 |  |  | 3 | 54 | 5 | 33 |
 | 12-02 08Z | Wed 03:00 | 3 | 1 |  | 2 |  |  | 8 | 22 | 6 | 15 |
-| 12-02 09Z | Wed 04:00 | 2 | 2 | 0 | 0 | 3 | 0 | 10 | 6 | 8 | 4 |
-| 12-02 10Z | Wed 05:00 | 2 | 5 |  | 2 |  |  | 11 | 16 | 15 | 6 |
-| 12-02 11Z | Wed 06:00 | 1 | 6 |  | 1 |  |  | 10 | 34 | 24 | 12 |
-| 12-02 12Z | Wed 07:00 | 0 | 8 | 30 | 15 | 4 | 0 | 12 | 48 | 28 | 16 |
-| 12-02 13Z | Wed 08:00 | 0 | 9 |  | 0 |  |  | 22 | 56 | 22 | 14 |
-| 12-02 14Z | Wed 09:00 | 0 | 1 |  | 0 |  |  | 18 | 63 | 10 | 9 |
-| 12-02 15Z | Wed 10:00 | 1 | 0 | 0 | 0 | 4 | 0 | 13 | 60 | 2 | 5 |
-| 12-02 16Z | Wed 11:00 | 3 | 0 |  | 0 |  |  | 10 | 51 | 2 | 4 |
+| 12-02 09Z | Wed 04:00 | 2 | 2 | 0 | 0 | 3 | 0 | 9 | 6 | 8 | 4 |
+| 12-02 10Z | Wed 05:00 | 2 | 5 |  | 2 |  |  | 10 | 16 | 15 | 6 |
+| 12-02 11Z | Wed 06:00 | 1 | 6 |  | 1 |  |  | 9 | 34 | 24 | 12 |
+| 12-02 12Z | Wed 07:00 | 0 | 8 | 30 | 15 | 4 | 0 | 11 | 48 | 28 | 16 |
+| 12-02 13Z | Wed 08:00 | 0 | 9 |  | 0 |  |  | 14 | 56 | 22 | 14 |
+| 12-02 14Z | Wed 09:00 | 0 | 1 |  | 0 |  |  | 13 | 63 | 10 | 9 |
+| 12-02 15Z | Wed 10:00 | 1 | 0 | 0 | 0 | 4 | 0 | 7 | 60 | 2 | 5 |
+| 12-02 16Z | Wed 11:00 | 3 | 0 |  | 0 |  |  | 6 | 51 | 2 | 4 |
 | 12-02 17Z | Wed 12:00 | 3 | 0 |  | 0 |  |  | 12 | 41 | 3 | 3 |
 | 12-02 18Z | Wed 13:00 | 3 | 0 | 14 | 3 | 3 | 0 | 13 | 31 | 6 | 2 |
-| 12-02 19Z | Wed 14:00 | 1 | 20 |  | 33 |  |  | 20 | 22 | 19 | 2 |
+| 12-02 19Z | Wed 14:00 | 1 | 20 |  | 33 |  |  | 19 | 22 | 19 | 2 |
 | 12-02 20Z | Wed 15:00 | 48 | 4 |  | 40 |  |  | 16 | 12 | 36 | 3 |
-| 12-02 21Z | Wed 16:00 | 100 | 22 | 39 | 25 | 38 | 0 | 29 | 3 | 52 | 6 |
-| 12-02 22Z | Wed 17:00 | 100 | 93 |  | 64 |  |  |  | 3 | 67 | 18 |
+| 12-02 21Z | Wed 16:00 | 100 | 22 | 39 | 25 | 38 | 0 | 24 | 3 | 52 | 6 |
+| 12-02 22Z | Wed 17:00 | 100 | 93 |  | 64 |  |  | 44 | 3 | 67 | 18 |
 | 12-02 23Z | Wed 18:00 | 100 | 100 |  | 70 |  |  |  | 18 | 82 | 33 |
-| 12-03 00Z | Wed 19:00 | 100 | 100 | 88 | 86 | 99 | 0 | 67 | 36 | 92 | 48 |
+| 12-03 00Z | Wed 19:00 | 100 | 100 | 88 | 86 | 99 | 0 | 68 | 36 | 92 | 48 |
 | 12-03 01Z | Wed 20:00 | 100 | 100 |  | 96 |  |  |  | 59 | 94 | 64 |
 | 12-03 02Z | Wed 21:00 | 100 | 100 |  | 95 |  |  |  | 84 | 92 | 79 |
 | 12-03 03Z | Wed 22:00 | 100 | 100 | 98 | 95 | 100 | 0 | 81 | 97 | 90 | 90 |
@@ -634,7 +634,7 @@ Observed dewpoint (°F) and RH (%) from the METAR nearest each hour, against the
 
 ## Newest runs vs obs so far today (2026-12-01)
 
-The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-12-01 22:12Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
+The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-12-01 22:24Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
 
 How each run is doing so far (forecast - observed; Hours = hours compared). Cloud bias is in percentage points against the METAR sky cover. Precip = the run's total since its first valid time / what was observed over the same span:
 
@@ -645,7 +645,7 @@ How each run is doing so far (forecast - observed; Hours = hours compared). Clou
 | IFS | 01/12Z | 15Z | 3 | +1.6 | 1.6 | -0.2 | +0.3 | -0.7 | +4 | 0.00 / 0.00 |
 | GFS | 01/12Z | 15Z | 3 | +0.7 | 0.8 | +0.0 | +0.1 | -0.1 | -2 | 0.00 / 0.00 |
 | GFS_MOS | 01/18Z | 00Z | 0 | — | — | — | — | — | — | — |
-| NBM | 01/20Z | 00Z | 0 | — | — | — | — | — | — | — |
+| NBM | 01/21Z | 03Z | 0 | — | — | — | — | — | — | — |
 
 Rest of today (after the last report to 06Z; hourly values, so 3-hourly guidance can miss the true extreme). Day high/low = the run's extreme for the rest of the day combined with the observed high 44.1 / low 34.0 °F so far:
 
@@ -656,7 +656,7 @@ Rest of today (after the last report to 06Z; hourly values, so 3-hourly guidance
 | IFS | 01/12Z | 3 | 41.9 | 38.3 | 5.8 | 44.1 | 34.0 |
 | GFS | 01/12Z | 3 | 43.0 | 40.1 | 6.4 | 44.1 | 34.0 |
 | GFS_MOS | 01/18Z | 3 | 41.0 | 38.0 | 5.0 | 44.1 | 34.0 |
-| NBM | 01/20Z | 3 | 37.0 | 32.0 | 5.0 | 44.1 | 32.0 |
+| NBM | 01/21Z | 2 | 34.0 | 32.0 | 5.0 | 44.1 | 32.0 |
 
 Hour by hour (°F, kt; obs blank after the last report):
 
@@ -671,7 +671,7 @@ Hour by hour (°F, kt; obs blank after the last report):
 | 12-01 21Z | Tue 16:00 | 43.0 | 30.9 | 3 | 42.2 | 34.2 | 4 | 42.8 | 33.7 | 3 | 44.7 | 30.1 | 2 | 44.5 | 29.4 | 4 |  |  |  |  |  |  |
 | 12-01 22Z | Tue 17:00 | 41.0 | 28.9 | 4 | 39.7 | 34.7 | 3 | 40.0 | 35.5 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 12-01 23Z | Tue 18:00 |  |  |  | 38.2 | 34.7 | 4 | 38.3 | 35.6 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-02 00Z | Tue 19:00 |  |  |  | 36.3 | 34.5 | 4 | 37.4 | 35.3 | 4 | 41.9 | 35.7 | 5 | 43.0 | 30.6 | 5 | 41.0 | 31.0 | 4 | 37.0 | 30.0 | 4 |
+| 12-02 00Z | Tue 19:00 |  |  |  | 36.3 | 34.5 | 4 | 37.4 | 35.3 | 4 | 41.9 | 35.7 | 5 | 43.0 | 30.6 | 5 | 41.0 | 31.0 | 4 |  |  |  |
 | 12-02 01Z | Tue 20:00 |  |  |  | 35.2 | 33.6 | 4 | 37.1 | 34.9 | 3 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 12-02 02Z | Tue 21:00 |  |  |  | 35.2 | 33.5 | 4 | 35.9 | 34.1 | 4 |  |  |  |  |  |  |  |  |  |  |  |  |
 | 12-02 03Z | Tue 22:00 |  |  |  | 36.5 | 34.6 | 4 | 36.2 | 34.2 | 3 | 39.7 | 34.9 | 5 | 41.5 | 30.9 | 6 | 39.0 | 31.0 | 5 | 34.0 | 29.0 | 5 |
