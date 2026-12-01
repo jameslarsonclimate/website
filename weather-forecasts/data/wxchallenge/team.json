@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-01T13:00:32+00:00",
- "generated_at_utc": "2026-12-01T23:48:26+00:00",
+ "generated_at_utc": "2026-12-01T23:50:56+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -743,6 +743,19 @@
       },
       "points": 3.5,
       "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
+     },
+     "next": {
+      "date": "2026-12-02",
+      "forecast": {
+       "tmax_f": 53,
+       "tmin_f": 30,
+       "wind_max_kt": 11,
+       "precip_in": 0.0
+      },
+      "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain.",
+      "issued_at_utc": "2026-12-01T23:50:35+00:00",
+      "slot": "2350Z",
+      "kind": "live"
      }
     }
    },
@@ -750,13 +763,13 @@
     "date": "2026-12-02",
     "forecast": {
      "tmax_f": 53,
-     "tmin_f": 29,
+     "tmin_f": 30,
      "wind_max_kt": 11,
      "precip_in": 0.0
     },
-    "summary": "Dry high-pressure day: clear, light-wind night with the low a bit below consensus (29), then a sunny SW-flow afternoon slightly above consensus (53), wind 11 kt and no rain.",
-    "issued_at_utc": "2026-12-01T21:32:15+00:00",
-    "slot": "21Z",
+    "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain.",
+    "issued_at_utc": "2026-12-01T23:50:35+00:00",
+    "slot": "2350Z",
     "kind": "live"
    }
   }
