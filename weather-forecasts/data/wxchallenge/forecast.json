@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T22:48:07+00:00",
+  "generated_at_utc": "2026-12-01T23:00:06+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -109,17 +109,17 @@
     },
     "GFS": {
       "tmax_f": 51.3,
-      "tmin_f": 38.0,
-      "wind_max_kt": 10.6,
+      "tmin_f": 38.1,
+      "wind_max_kt": 10.2,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-01T12",
+      "init_time_utc": "2026-12-01T18",
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 10.6,
+      "wind_max_kt_06z": 10.2,
       "wind_window_utc": [
         "2026-12-02T05",
         "2026-12-03T05"
@@ -188,7 +188,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-01T21",
+      "init_time_utc": "2026-12-01T22",
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
@@ -1049,7 +1049,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-01T22:48:07+00:00",
+    "checked_at_utc": "2026-12-01T23:00:06+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1110,6 +1110,13 @@
         "wind_max_kt": 10.6,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-01T12"
+      },
+      "18": {
+        "tmax_f": 51.3,
+        "tmin_f": 38.1,
+        "wind_max_kt": 10.2,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-01T18"
       }
     },
     "USL": {
