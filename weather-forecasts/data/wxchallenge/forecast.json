@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T20:30:12+00:00",
+  "generated_at_utc": "2026-12-01T21:00:49+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -192,7 +192,11 @@
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
-      ]
+      ],
+      "stale": {
+        "fetched_at_utc": "2026-12-01T20:30:12+00:00",
+        "error": "(\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, 'Connection reset by peer'))"
+      }
     },
     "USL": {
       "tmax_f": 53.0,
@@ -809,7 +813,7 @@
         "2026-12-02T06",
         "2026-12-03T06"
       ],
-      "note": "median of 9 members; missing: RRFS m001 18Z, RRFS m002 18Z, RRFS m003 18Z, RRFS m004 18Z, RRFS m005 18Z",
+      "note": "median of 14 members",
       "precip_only": true,
       "pop": {
         "p24": 0.0,
@@ -819,11 +823,11 @@
           "18-00": null,
           "00-06": null
         },
-        "n_members": 9,
+        "n_members": 14,
         "basis": "member fraction"
       },
       "ensemble": {
-        "n_members": 9,
+        "n_members": 14,
         "stats": {
           "precip_in": {
             "mean": 0.0,
@@ -845,6 +849,11 @@
         },
         "member_names": [
           "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
           "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
@@ -856,6 +865,11 @@
         ],
         "members": {
           "precip_in": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
             0.0,
             0.0,
             0.0,
@@ -1038,11 +1052,16 @@
     }
   },
   "run_status": {
-    "ok": true,
-    "checked_at_utc": "2026-12-01T20:30:12+00:00",
-    "connectivity": false,
-    "failed": [],
-    "carried_over": []
+    "ok": false,
+    "checked_at_utc": "2026-12-01T21:00:49+00:00",
+    "connectivity": true,
+    "failed": [
+      "NBM"
+    ],
+    "carried_over": [
+      "NBM"
+    ],
+    "message": "Connectivity issues: the update at 21:00Z couldn't reach some data sources; latest forecasts not pulled for NBM. Showing the last good forecasts for NBM."
   },
   "earlier_runs": {
     "NBM": {
