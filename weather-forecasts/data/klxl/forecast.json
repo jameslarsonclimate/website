@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T17:44:47+00:00",
+  "generated_at_utc": "2026-12-01T21:31:47+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -51,7 +51,7 @@
       "precip_in": null,
       "init_time_utc": null,
       "valid_range_utc": null,
-      "error": "Processing failed: HTTPSConnectionPool(host='noaa-rrfs-ops-pds.s3.amazonaws.com', port=443): Read timed out. (read timeout=30)"
+      "error": "25 of 25 forecast hours not posted yet (f018-f042)"
     },
     "IFS": {
       "tmax_f": 43.2,
@@ -78,7 +78,11 @@
       ],
       "n_steps": 25,
       "temp_source": "hourly 2 m T (Open-Meteo ecmwf_ifs, 9 km)",
-      "note": "not in the consensus"
+      "note": "not in the consensus",
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='single-runs-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ecmwf_ifs/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='single-runs-api.open-meteo.com', port=443): Failed to resolve 'single-runs-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      }
     },
     "GFS": {
       "tmax_f": 47.8,
@@ -119,7 +123,11 @@
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
-      ]
+      ],
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/mos.json?station=KLXL&model=GFS (Caused by NameResolutionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to resolve 'mesonet.agron.iastate.edu' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      }
     },
     "NBM": {
       "tmax_f": 48.0,
@@ -147,7 +155,11 @@
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
-      ]
+      ],
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "HTTPSConnectionPool(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Max retries exceeded with url: /blend.20261201/21/text/blend_nbstx.t21z (Caused by NameResolutionError(\"HTTPSConnection(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Failed to resolve 'noaa-nbm-grib2-pds.s3.amazonaws.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      }
     },
     "ENS": {
       "tmax_f": 43.3,
@@ -439,6 +451,10 @@
         },
         "n_members": 51,
         "basis": "member fraction"
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ecmwf_ifs025_ensemble/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='ensemble-api.open-meteo.com', port=443): Failed to resolve 'ensemble-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
       }
     },
     "GEFS": {
@@ -651,6 +667,10 @@
         },
         "n_members": 31,
         "basis": "member fraction"
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ncep_gefs025/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='ensemble-api.open-meteo.com', port=443): Failed to resolve 'ensemble-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
       }
     },
     "HRRRCAST": {
@@ -740,6 +760,10 @@
             0.0
           ]
         }
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "no complete 00/06/12/18Z HRRRCast cycle covering the day yet"
       }
     },
     "REFS": {
@@ -821,6 +845,10 @@
             0.0
           ]
         }
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "no RRFS ensemble cycle covering the day found on NOMADS (prod or para)"
       }
     },
     "NBM_QMD": {
@@ -852,6 +880,10 @@
           "75": 0.0,
           "90": 0.0
         }
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
+        "error": "no NBM QMD cycle covering the day is posted yet"
       }
     },
     "CONSENSUS": {
@@ -941,12 +973,29 @@
   },
   "run_status": {
     "ok": false,
-    "checked_at_utc": "2026-12-01T17:44:47+00:00",
+    "checked_at_utc": "2026-12-01T21:31:47+00:00",
     "connectivity": true,
     "failed": [
+      "ENS",
+      "GEFS",
+      "GFS_MOS",
+      "HRRRCAST",
+      "IFS_HRES",
+      "NBM",
+      "NBM_QMD",
+      "REFS",
       "RRFS"
     ],
-    "carried_over": [],
-    "message": "Connectivity issues: the update at 17:44Z couldn't reach some data sources; latest forecasts not pulled for RRFS."
+    "carried_over": [
+      "ENS",
+      "GEFS",
+      "GFS_MOS",
+      "HRRRCAST",
+      "IFS_HRES",
+      "NBM",
+      "NBM_QMD",
+      "REFS"
+    ],
+    "message": "Connectivity issues: the update at 21:31Z couldn't reach some data sources; latest forecasts not pulled for ENS, GEFS, GFS_MOS, HRRRCAST, IFS_HRES, NBM, NBM_QMD, REFS, RRFS. Showing the last good forecasts for ENS, GEFS, GFS_MOS, HRRRCAST, IFS_HRES, NBM, NBM_QMD, REFS."
   }
 }
