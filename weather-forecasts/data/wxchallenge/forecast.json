@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T21:00:49+00:00",
+  "generated_at_utc": "2026-12-01T21:32:19+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -161,7 +161,7 @@
       ]
     },
     "NBM": {
-      "tmax_f": 51.0,
+      "tmax_f": 52.0,
       "tmin_f": 29.0,
       "wind_max_kt": 8.0,
       "wind_max_kt_06z": 8.0,
@@ -171,32 +171,28 @@
         "2026-12-03T05"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 0,
+      "pop06_max_pct": 1,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.0,
-          "12-18": 0.0,
-          "18-00": 0.0,
-          "00-06": 0.0
+          "06-12": 0.01,
+          "12-18": 0.01,
+          "18-00": 0.01,
+          "00-06": 0.01
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.0,
-          0.0
+          0.01,
+          0.039
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-01T18",
+      "init_time_utc": "2026-12-01T20",
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
-      ],
-      "stale": {
-        "fetched_at_utc": "2026-12-01T20:30:12+00:00",
-        "error": "(\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, 'Connection reset by peer'))"
-      }
+      ]
     },
     "USL": {
       "tmax_f": 53.0,
@@ -915,7 +911,7 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 51.8,
+      "tmax_f": 51.9,
       "tmin_f": 31.1,
       "wind_max_kt": 11.6,
       "precip_in": 0.0,
@@ -1052,16 +1048,11 @@
     }
   },
   "run_status": {
-    "ok": false,
-    "checked_at_utc": "2026-12-01T21:00:49+00:00",
-    "connectivity": true,
-    "failed": [
-      "NBM"
-    ],
-    "carried_over": [
-      "NBM"
-    ],
-    "message": "Connectivity issues: the update at 21:00Z couldn't reach some data sources; latest forecasts not pulled for NBM. Showing the last good forecasts for NBM."
+    "ok": true,
+    "checked_at_utc": "2026-12-01T21:32:19+00:00",
+    "connectivity": false,
+    "failed": [],
+    "carried_over": []
   },
   "earlier_runs": {
     "NBM": {
