@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T23:51:11+00:00",
+  "generated_at_utc": "2026-12-01T13:00:32+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -7,10 +7,10 @@
     "wfo": "CLE",
     "afd_url": "https://forecast.weather.gov/product.php?site=cle&issuedby=cle&product=afd&format=ci&version=1&glossary=1",
     "tz": "America/New_York",
-    "target_date": "2026-12-01",
+    "target_date": "2026-12-02",
     "valid_range_utc": [
-      "2026-12-01T06",
-      "2026-12-02T06"
+      "2026-12-02T06",
+      "2026-12-03T06"
     ],
     "models": [
       "HRRR",
@@ -32,143 +32,123 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 37.6,
-      "tmin_f": 35.0,
-      "wind_max_kt": 5.6,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T18",
-      "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
-      ],
-      "n_steps": 25,
-      "temp_source": "instantaneous 2 m T",
-      "wind_max_kt_06z": 5.6,
-      "wind_window_utc": [
-        "2026-12-01T05",
-        "2026-12-02T05"
-      ],
-      "wind_window": "LST"
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "Processing failed: (\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, 'Connection reset by peer'))"
     },
     "RRFS": {
-      "tmax_f": 40.1,
-      "tmin_f": 33.8,
-      "wind_max_kt": 5.3,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T18",
-      "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
-      ],
-      "n_steps": 25,
-      "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 5.3,
-      "wind_window_utc": [
-        "2026-12-01T05",
-        "2026-12-02T05"
-      ],
-      "wind_window": "LST"
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "Processing failed: (\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, 'Connection reset by peer'))"
     },
     "IFS": {
-      "tmax_f": 43.2,
-      "tmin_f": 38.1,
-      "wind_max_kt": 8.2,
+      "tmax_f": 50.4,
+      "tmin_f": 36.1,
+      "wind_max_kt": 7.6,
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T12",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 8.2,
+      "wind_max_kt_06z": 8.3,
       "wind_window_utc": [
-        "2026-12-01T05",
-        "2026-12-02T05"
+        "2026-12-02T05",
+        "2026-12-03T05"
       ],
       "wind_window": "LST"
     },
     "IFS_HRES": {
-      "tmax_f": 42.6,
-      "tmin_f": 32.3,
-      "wind_max_kt": 5.6,
-      "wind_max_kt_06z": 5.6,
+      "tmax_f": 51.1,
+      "tmin_f": 31.6,
+      "wind_max_kt": 7.8,
+      "wind_max_kt_06z": 7.8,
       "wind_window": "LST",
       "wind_window_utc": [
-        "2026-12-01T05",
-        "2026-12-02T05"
+        "2026-12-02T05",
+        "2026-12-03T05"
       ],
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T12",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
       "n_steps": 25,
       "temp_source": "hourly 2 m T (Open-Meteo ecmwf_ifs, 9 km)"
     },
     "GFS": {
-      "tmax_f": 44.5,
-      "tmin_f": 36.1,
-      "wind_max_kt": 7.4,
+      "tmax_f": 51.6,
+      "tmin_f": 38.2,
+      "wind_max_kt": 10.6,
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T18",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 7.4,
+      "wind_max_kt_06z": 10.6,
       "wind_window_utc": [
-        "2026-12-01T05",
-        "2026-12-02T05"
+        "2026-12-02T05",
+        "2026-12-03T05"
       ],
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 46.0,
-      "tmin_f": 32.0,
-      "wind_max_kt": 6.0,
-      "wind_max_kt_06z": 6.0,
+      "tmax_f": 55.0,
+      "tmin_f": 34.0,
+      "wind_max_kt": 9.0,
+      "wind_max_kt_06z": 9.0,
       "wind_window": "LST",
       "wind_window_utc": [
-        "2026-12-01T05",
-        "2026-12-02T05"
+        "2026-12-02T05",
+        "2026-12-03T05"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 2,
+      "pop06_max_pct": 4,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.01,
+          "06-12": 0.0,
           "12-18": 0.01,
-          "18-00": 0.02,
-          "00-06": 0.0
+          "18-00": 0.01,
+          "00-06": 0.04
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.02,
-          0.04
+          0.04,
+          0.059
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-11-30T18",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ]
     },
     "NBM": {
-      "tmax_f": 41.0,
-      "tmin_f": 30.0,
-      "wind_max_kt": 5.0,
-      "wind_max_kt_06z": 6.0,
+      "tmax_f": 52.0,
+      "tmin_f": 29.0,
+      "wind_max_kt": 8.0,
+      "wind_max_kt_06z": 8.0,
       "wind_window": "LST",
       "wind_window_utc": [
-        "2026-12-01T05",
-        "2026-12-02T05"
+        "2026-12-02T05",
+        "2026-12-03T05"
       ],
       "precip_in": 0.0,
       "pop06_max_pct": 2,
@@ -176,86 +156,84 @@
         "p24": null,
         "blocks": {
           "06-12": 0.02,
-          "12-18": 0.01,
+          "12-18": 0.02,
           "18-00": 0.01,
-          "00-06": 0.02
+          "00-06": 0.0
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
           0.02,
-          0.059
+          0.049
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-11-30T22",
+      "init_time_utc": "2026-12-01T12",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ]
     },
     "USL": {
-      "tmax_f": 44.0,
-      "tmin_f": 30.0,
-      "wind_max_kt": 10.0,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T22",
-      "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
-      ]
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "no USL run for 2026-12-02 available at 2026-12-01 15Z"
     },
     "ENS": {
-      "tmax_f": 43.9,
-      "tmin_f": 31.9,
-      "wind_max_kt": 5.7,
-      "precip_in": -0.0,
-      "init_time_utc": "2026-11-30T12",
+      "tmax_f": 50.8,
+      "tmin_f": 31.0,
+      "wind_max_kt": 8.1,
+      "precip_in": 0.0,
+      "init_time_utc": "2026-12-01T00",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
       "note": "ensemble mean of 51 members",
       "ensemble": {
         "n_members": 51,
         "stats": {
           "tmax_f": {
-            "mean": 43.87,
-            "std": 0.51,
-            "p0": 42.4,
-            "p10": 43.2,
-            "p25": 43.5,
-            "p50": 44.0,
-            "p75": 44.25,
-            "p90": 44.5,
-            "p100": 44.7
+            "mean": 50.83,
+            "std": 0.46,
+            "p0": 49.6,
+            "p10": 50.3,
+            "p25": 50.45,
+            "p50": 50.9,
+            "p75": 51.1,
+            "p90": 51.3,
+            "p100": 52.0
           },
           "tmin_f": {
-            "mean": 31.93,
-            "std": 0.92,
-            "p0": 29.7,
-            "p10": 30.7,
-            "p25": 31.3,
-            "p50": 32.0,
-            "p75": 32.55,
-            "p90": 33.2,
-            "p100": 33.9
+            "mean": 31.0,
+            "std": 0.7,
+            "p0": 29.8,
+            "p10": 30.1,
+            "p25": 30.5,
+            "p50": 31.0,
+            "p75": 31.4,
+            "p90": 32.1,
+            "p100": 32.7
           },
           "wind_max_kt": {
-            "mean": 5.73,
-            "std": 0.77,
-            "p0": 4.3,
-            "p10": 4.7,
-            "p25": 5.15,
-            "p50": 5.7,
-            "p75": 6.15,
-            "p90": 6.9,
-            "p100": 7.4
+            "mean": 8.07,
+            "std": 1.0,
+            "p0": 6.0,
+            "p10": 7.0,
+            "p25": 7.35,
+            "p50": 7.9,
+            "p75": 8.7,
+            "p90": 9.3,
+            "p100": 10.6
           },
           "precip_in": {
-            "mean": -0.0,
+            "mean": 0.0,
             "std": 0.0,
-            "p0": -0.0,
+            "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.0,
@@ -272,163 +250,163 @@
         },
         "members": {
           "tmax_f": [
-            43.4,
-            44.0,
-            44.7,
-            44.1,
-            43.3,
-            43.9,
-            43.1,
-            44.2,
-            44.7,
-            44.0,
-            44.4,
-            44.3,
-            43.2,
-            44.0,
-            43.7,
-            43.3,
-            43.4,
-            43.9,
-            43.0,
-            44.1,
-            43.3,
-            42.4,
-            43.4,
-            43.7,
-            44.6,
-            44.5,
-            44.3,
-            44.4,
-            43.8,
-            43.2,
-            44.4,
-            43.9,
-            43.4,
-            43.7,
-            44.1,
-            43.6,
-            44.4,
-            44.0,
-            44.3,
-            44.0,
-            44.2,
-            44.0,
-            44.0,
-            43.9,
-            44.7,
-            44.0,
-            43.7,
-            44.7,
-            43.6,
-            43.1,
-            43.6
+            50.9,
+            50.6,
+            51.1,
+            51.1,
+            51.2,
+            50.4,
+            50.3,
+            50.4,
+            50.9,
+            51.1,
+            50.8,
+            51.3,
+            52.0,
+            50.4,
+            51.2,
+            50.9,
+            51.0,
+            51.2,
+            50.4,
+            51.6,
+            50.3,
+            51.6,
+            50.3,
+            50.6,
+            51.0,
+            50.9,
+            50.7,
+            50.9,
+            50.6,
+            50.8,
+            50.4,
+            50.2,
+            51.2,
+            50.2,
+            51.0,
+            49.6,
+            49.9,
+            51.0,
+            50.7,
+            51.0,
+            51.1,
+            51.2,
+            50.5,
+            51.3,
+            51.0,
+            50.7,
+            50.7,
+            50.3,
+            51.8,
+            50.9,
+            51.0
           ],
           "tmin_f": [
-            32.3,
-            32.8,
-            30.7,
-            31.4,
-            32.4,
             30.8,
-            33.2,
-            32.5,
-            31.6,
-            33.2,
-            32.7,
-            30.6,
-            32.8,
+            30.4,
+            29.8,
+            31.0,
+            30.9,
+            30.5,
+            30.1,
             31.4,
-            33.2,
+            31.5,
+            31.7,
+            30.8,
+            32.2,
+            32.7,
+            30.5,
             32.1,
             31.4,
-            31.8,
-            31.6,
-            30.6,
-            32.4,
-            32.3,
-            32.9,
-            30.1,
-            33.9,
-            32.5,
-            31.1,
-            32.6,
+            29.9,
+            31.0,
             31.3,
-            33.0,
-            30.7,
-            32.5,
-            31.1,
-            31.3,
-            30.5,
-            32.2,
-            33.2,
-            32.2,
-            32.0,
-            31.9,
-            32.0,
-            29.7,
-            32.0,
             31.2,
-            33.7,
-            31.4,
-            32.0,
+            30.5,
             31.3,
-            31.6,
-            32.6,
-            31.9
+            30.6,
+            31.0,
+            30.9,
+            31.4,
+            30.6,
+            31.1,
+            30.3,
+            30.7,
+            31.4,
+            30.5,
+            31.2,
+            30.1,
+            30.5,
+            30.5,
+            31.3,
+            31.3,
+            31.2,
+            32.5,
+            31.4,
+            31.5,
+            31.2,
+            30.5,
+            31.9,
+            30.1,
+            30.1,
+            29.8,
+            32.2,
+            30.2,
+            32.2
           ],
           "wind_max_kt": [
-            5.7,
-            7.4,
-            4.7,
-            7.0,
-            5.8,
-            6.9,
-            5.8,
-            6.2,
-            6.2,
-            5.5,
-            5.5,
-            5.2,
-            7.4,
-            5.1,
-            6.1,
-            5.5,
-            4.7,
-            4.7,
-            6.9,
-            5.8,
-            5.3,
-            5.9,
-            4.6,
-            6.9,
-            5.0,
-            6.8,
-            5.1,
-            4.3,
-            4.7,
-            5.3,
-            6.1,
-            4.7,
-            4.9,
-            6.1,
-            6.4,
-            5.1,
-            5.6,
-            5.5,
-            6.2,
-            5.2,
-            5.7,
-            5.5,
-            5.7,
-            5.8,
-            5.1,
-            5.2,
+            7.6,
+            7.9,
+            10.6,
             7.1,
+            8.4,
+            7.6,
+            7.7,
             6.0,
-            6.9,
-            5.4,
-            5.9
+            8.5,
+            7.4,
+            7.9,
+            8.7,
+            7.9,
+            7.7,
+            8.1,
+            7.9,
+            9.2,
+            7.0,
+            6.8,
+            8.6,
+            9.5,
+            7.9,
+            8.8,
+            7.3,
+            7.0,
+            6.6,
+            8.7,
+            8.4,
+            8.1,
+            7.6,
+            6.8,
+            8.9,
+            9.2,
+            9.2,
+            9.3,
+            6.6,
+            7.3,
+            7.8,
+            7.5,
+            8.2,
+            7.2,
+            7.3,
+            7.0,
+            10.5,
+            7.4,
+            9.9,
+            10.0,
+            8.3,
+            8.7,
+            8.4,
+            7.8
           ],
           "precip_in": [
             0.0,
@@ -449,7 +427,6 @@
             0.0,
             0.0,
             0.0,
-            -0.0,
             0.0,
             0.0,
             0.0,
@@ -458,14 +435,6 @@
             0.0,
             0.0,
             0.0,
-            -0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            -0.0,
-            0.0,
-            -0.0,
             0.0,
             0.0,
             0.0,
@@ -474,7 +443,16 @@
             0.0,
             0.0,
             0.0,
-            -0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
             0.0,
             0.0,
             0.0,
@@ -498,51 +476,51 @@
       }
     },
     "GEFS": {
-      "tmax_f": 42.5,
-      "tmin_f": 35.0,
-      "wind_max_kt": 7.0,
+      "tmax_f": 49.3,
+      "tmin_f": 35.9,
+      "wind_max_kt": 10.2,
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T18",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
       "note": "ensemble mean of 31 members; not in the consensus",
       "ensemble": {
         "n_members": 31,
         "stats": {
           "tmax_f": {
-            "mean": 42.45,
-            "std": 0.69,
-            "p0": 40.6,
-            "p10": 41.5,
-            "p25": 42.1,
-            "p50": 42.5,
-            "p75": 42.95,
-            "p90": 43.2,
-            "p100": 43.5
+            "mean": 49.28,
+            "std": 0.78,
+            "p0": 47.1,
+            "p10": 48.4,
+            "p25": 48.9,
+            "p50": 49.4,
+            "p75": 49.75,
+            "p90": 50.1,
+            "p100": 50.6
           },
           "tmin_f": {
-            "mean": 34.97,
-            "std": 0.52,
-            "p0": 34.2,
-            "p10": 34.4,
-            "p25": 34.65,
-            "p50": 34.9,
-            "p75": 35.3,
-            "p90": 35.7,
-            "p100": 36.4
+            "mean": 35.86,
+            "std": 0.6,
+            "p0": 34.6,
+            "p10": 35.2,
+            "p25": 35.5,
+            "p50": 35.8,
+            "p75": 36.2,
+            "p90": 36.7,
+            "p100": 37.4
           },
           "wind_max_kt": {
-            "mean": 6.96,
-            "std": 0.54,
-            "p0": 6.1,
-            "p10": 6.4,
-            "p25": 6.6,
-            "p50": 6.8,
-            "p75": 7.3,
-            "p90": 7.6,
-            "p100": 8.4
+            "mean": 10.18,
+            "std": 0.82,
+            "p0": 8.9,
+            "p10": 9.2,
+            "p25": 9.6,
+            "p50": 10.0,
+            "p75": 10.75,
+            "p90": 11.3,
+            "p100": 12.2
           },
           "precip_in": {
             "mean": 0.0,
@@ -564,103 +542,103 @@
         },
         "members": {
           "tmax_f": [
-            42.5,
-            43.0,
-            43.2,
-            42.6,
-            41.7,
-            42.1,
-            42.4,
-            41.0,
-            42.5,
-            43.2,
-            43.5,
-            43.5,
-            42.5,
-            42.1,
-            42.6,
-            43.0,
-            42.6,
-            42.0,
-            42.7,
-            43.5,
-            43.1,
-            42.9,
-            40.6,
-            42.7,
-            41.4,
-            42.0,
-            42.1,
-            42.3,
-            42.7,
-            42.4,
-            41.5
+            49.5,
+            49.3,
+            49.4,
+            48.4,
+            48.5,
+            49.8,
+            50.1,
+            49.3,
+            47.8,
+            49.2,
+            49.7,
+            49.6,
+            47.7,
+            47.1,
+            49.7,
+            49.7,
+            49.7,
+            50.1,
+            49.9,
+            49.7,
+            48.9,
+            49.4,
+            50.6,
+            50.2,
+            49.8,
+            49.1,
+            49.1,
+            50.2,
+            48.9,
+            48.8,
+            48.6
           ],
           "tmin_f": [
-            34.9,
-            35.3,
-            34.9,
-            35.7,
-            35.1,
-            34.4,
-            34.2,
-            34.9,
-            34.7,
-            35.4,
-            35.3,
-            35.2,
-            36.4,
-            34.2,
-            35.9,
-            34.7,
-            35.2,
-            35.6,
-            35.0,
-            34.7,
-            34.6,
-            34.9,
-            34.6,
-            34.7,
-            34.4,
             35.8,
-            34.7,
+            36.2,
+            37.0,
+            35.5,
+            35.1,
+            35.8,
+            36.7,
+            34.6,
+            35.7,
+            36.0,
+            36.1,
+            35.2,
+            35.8,
             35.3,
-            34.2,
-            34.5,
-            34.8
+            35.5,
+            36.2,
+            36.4,
+            36.3,
+            36.3,
+            36.0,
+            36.0,
+            34.8,
+            35.9,
+            36.7,
+            35.5,
+            35.8,
+            35.4,
+            37.4,
+            35.6,
+            35.9,
+            35.3
           ],
           "wind_max_kt": [
-            6.7,
-            6.8,
-            7.0,
-            7.7,
-            7.2,
-            6.2,
-            6.8,
-            8.4,
-            6.6,
-            7.5,
-            8.2,
-            6.4,
-            6.8,
-            7.4,
-            6.6,
-            6.8,
-            6.5,
-            7.6,
-            6.4,
-            6.7,
-            6.8,
-            7.6,
-            6.6,
-            6.6,
-            6.5,
-            6.1,
-            7.6,
-            6.8,
-            7.0,
-            7.1,
-            6.8
+            10.2,
+            12.2,
+            10.5,
+            10.2,
+            10.9,
+            10.3,
+            9.6,
+            10.8,
+            10.7,
+            8.9,
+            9.6,
+            11.0,
+            11.7,
+            11.3,
+            9.6,
+            11.4,
+            9.8,
+            10.4,
+            9.5,
+            9.7,
+            10.0,
+            9.7,
+            10.5,
+            9.5,
+            11.1,
+            9.0,
+            9.4,
+            9.2,
+            9.0,
+            10.0,
+            9.9
           ],
           "precip_in": [
             0.0,
@@ -715,10 +693,10 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-11-30T12",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
       "note": "median of 18 members",
       "precip_only": true,
@@ -738,14 +716,14 @@
         "stats": {
           "precip_in": {
             "mean": 0.003,
-            "std": 0.003,
+            "std": 0.005,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
-            "p50": 0.002,
-            "p75": 0.003,
-            "p90": 0.006,
-            "p100": 0.012
+            "p50": 0.001,
+            "p75": 0.006,
+            "p90": 0.008,
+            "p100": 0.019
           },
           "precip_prob": {
             "0.01": 0.056,
@@ -776,23 +754,23 @@
         ],
         "members": {
           "precip_in": [
-            0.002,
-            0.0,
-            0.0,
-            0.002,
-            0.007,
-            0.012,
-            0.003,
-            0.003,
-            0.0,
-            0.0,
-            0.004,
             0.006,
             0.0,
             0.0,
+            0.002,
+            0.009,
+            0.019,
+            0.002,
             0.005,
             0.0,
+            0.0,
+            0.002,
+            0.006,
             0.001,
+            0.0,
+            0.008,
+            0.0,
+            0.0,
             0.0
           ]
         }
@@ -804,12 +782,12 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-11-30T18",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
-      "note": "median of 14 members",
+      "note": "median of 13 members",
       "precip_only": true,
       "pop": {
         "p24": 0.0,
@@ -819,22 +797,22 @@
           "18-00": null,
           "00-06": null
         },
-        "n_members": 14,
+        "n_members": 13,
         "basis": "member fraction"
       },
       "ensemble": {
-        "n_members": 14,
+        "n_members": 13,
         "stats": {
           "precip_in": {
-            "mean": 0.001,
-            "std": 0.001,
+            "mean": 0.0,
+            "std": 0.0,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.0,
-            "p75": 0.002,
-            "p90": 0.002,
-            "p100": 0.003
+            "p75": 0.0,
+            "p90": 0.0,
+            "p100": 0.0
           },
           "precip_prob": {
             "0.01": 0.0,
@@ -844,20 +822,19 @@
           }
         },
         "member_names": [
-          "RRFS 18Z",
-          "RRFS m001 18Z",
-          "RRFS m002 18Z",
-          "RRFS m003 18Z",
-          "RRFS m004 18Z",
-          "RRFS m005 18Z",
-          "HRRR 18Z",
-          "RRFS 12Z",
-          "RRFS m001 12Z",
-          "RRFS m002 12Z",
-          "RRFS m003 12Z",
-          "RRFS m004 12Z",
-          "RRFS m005 12Z",
-          "HRRR 12Z"
+          "RRFS 06Z",
+          "RRFS m001 06Z",
+          "RRFS m002 06Z",
+          "RRFS m003 06Z",
+          "RRFS m004 06Z",
+          "RRFS m005 06Z",
+          "HRRR 06Z",
+          "RRFS 00Z",
+          "RRFS m001 00Z",
+          "RRFS m002 00Z",
+          "RRFS m003 00Z",
+          "RRFS m004 00Z",
+          "RRFS m005 00Z"
         ],
         "members": {
           "precip_in": [
@@ -867,14 +844,13 @@
             0.0,
             0.0,
             0.0,
-            0.002,
-            0.002,
             0.0,
             0.0,
             0.0,
-            0.002,
             0.0,
-            0.003
+            0.0,
+            0.0,
+            0.0
           ]
         }
       }
@@ -884,17 +860,17 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "init_time_utc": "2026-11-30T12",
+      "init_time_utc": "2026-12-01T06",
       "valid_range_utc": [
-        "2026-12-01T06",
-        "2026-12-02T06"
+        "2026-12-02T06",
+        "2026-12-03T06"
       ],
       "note": null,
       "precip_only": true,
       "pop": {
-        "p24": 0.007,
+        "p24": 0.0,
         "blocks": {
-          "06-12": 0.003,
+          "06-12": 0.0,
           "12-18": 0.0,
           "18-00": 0.0,
           "00-06": 0.0
@@ -911,321 +887,126 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 42.9,
-      "tmin_f": 31.4,
-      "wind_max_kt": 8.9,
+      "tmax_f": 52.5,
+      "tmin_f": 30.7,
+      "wind_max_kt": 11.1,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
-            "HRRR",
-            "RRFS",
             "IFS_HRES",
             "GFS",
             "GFS_MOS",
             "NBM",
-            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.131,
-            "RRFS": 0.139,
-            "IFS_HRES": 0.132,
-            "GFS": 0.116,
-            "GFS_MOS": 0.111,
-            "NBM": 0.136,
-            "USL": 0.131,
-            "ENS": 0.104
+            "IFS_HRES": 0.221,
+            "GFS": 0.196,
+            "GFS_MOS": 0.181,
+            "NBM": 0.227,
+            "ENS": 0.175
           },
           "excluded_same_model": [
             "IFS"
           ],
           "proxy_track_record": {
             "ENS": "IFS"
-          },
-          "not_yet_verified": [
-            "USL"
-          ]
+          }
         },
         "tmin_f": {
           "method": "bias-corrected (n_eff/(n_eff+1) of each model's decay-weighted mean error), 1/(MAE+0.5)^2 weighted",
           "members": [
-            "HRRR",
-            "RRFS",
             "IFS_HRES",
             "GFS",
             "GFS_MOS",
             "NBM",
-            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.157,
-            "RRFS": 0.176,
-            "IFS_HRES": 0.17,
-            "GFS": 0.038,
-            "GFS_MOS": 0.132,
-            "NBM": 0.139,
-            "USL": 0.139,
-            "ENS": 0.05
+            "IFS_HRES": 0.328,
+            "GFS": 0.082,
+            "GFS_MOS": 0.246,
+            "NBM": 0.245,
+            "ENS": 0.099
           },
           "excluded_same_model": [
             "IFS"
           ],
           "proxy_track_record": {
             "ENS": "IFS"
-          },
-          "not_yet_verified": [
-            "USL"
-          ]
+          }
         },
         "wind_max_kt": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
-            "HRRR",
-            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
             "NBM",
-            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.1,
-            "RRFS": 0.084,
-            "IFS": 0.144,
-            "GFS": 0.212,
-            "GFS_MOS": 0.107,
-            "NBM": 0.102,
-            "USL": 0.107,
-            "ENS": 0.144
+            "IFS": 0.21,
+            "GFS": 0.279,
+            "GFS_MOS": 0.154,
+            "NBM": 0.147,
+            "ENS": 0.21
           },
           "excluded_same_model": [
             "IFS_HRES"
           ],
           "proxy_track_record": {
             "ENS": "IFS"
-          },
-          "not_yet_verified": [
-            "USL"
-          ]
+          }
         },
         "precip_in": {
           "method": "not bias-corrected, 1/(MAE+0.01) weighted",
           "members": [
-            "HRRR",
-            "RRFS",
             "IFS_HRES",
             "GFS",
             "GFS_MOS",
             "NBM",
-            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.093,
-            "RRFS": 0.103,
-            "IFS_HRES": 0.144,
-            "GFS": 0.129,
-            "GFS_MOS": 0.12,
-            "NBM": 0.156,
-            "USL": 0.128,
-            "ENS": 0.128
+            "IFS_HRES": 0.212,
+            "GFS": 0.186,
+            "GFS_MOS": 0.181,
+            "NBM": 0.233,
+            "ENS": 0.188
           },
           "excluded_same_model": [
             "IFS"
           ],
           "proxy_track_record": {
             "ENS": "IFS"
-          },
-          "not_yet_verified": [
-            "USL"
-          ]
+          }
         }
       }
     }
   },
   "run_status": {
-    "ok": true,
-    "checked_at_utc": "2026-11-30T23:51:11+00:00",
-    "connectivity": false,
-    "failed": [],
-    "carried_over": []
+    "ok": false,
+    "checked_at_utc": "2026-12-01T13:00:32+00:00",
+    "connectivity": true,
+    "failed": [
+      "HRRR",
+      "RRFS",
+      "USL"
+    ],
+    "carried_over": [],
+    "message": "Connectivity issues: the update at 13:00Z couldn't reach some data sources; latest forecasts not pulled for HRRR, RRFS, USL."
   },
   "earlier_runs": {
     "NBM": {
       "12": {
-        "tmax_f": 44.0,
-        "tmin_f": 30.0,
-        "wind_max_kt": 6.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "18": {
-        "tmax_f": 42.0,
+        "tmax_f": 52.0,
         "tmin_f": 29.0,
-        "wind_max_kt": 6.0,
+        "wind_max_kt": 8.0,
         "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T18"
-      }
-    },
-    "HRRR": {
-      "12": {
-        "tmax_f": 38.4,
-        "tmin_f": 35.6,
-        "wind_max_kt": 7.4,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "18": {
-        "tmax_f": 37.6,
-        "tmin_f": 35.0,
-        "wind_max_kt": 5.6,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T18"
-      }
-    },
-    "RRFS": {
-      "12": {
-        "tmax_f": 39.4,
-        "tmin_f": 33.7,
-        "wind_max_kt": 6.6,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "18": {
-        "tmax_f": 40.1,
-        "tmin_f": 33.8,
-        "wind_max_kt": 5.3,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T18"
-      }
-    },
-    "REFS": {
-      "12": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "18": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T18"
-      }
-    },
-    "USL": {
-      "12": {
-        "tmax_f": 44.0,
-        "tmin_f": 30.0,
-        "wind_max_kt": 10.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "22": {
-        "tmax_f": 44.0,
-        "tmin_f": 30.0,
-        "wind_max_kt": 10.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T22"
-      }
-    },
-    "GFS_MOS": {
-      "12": {
-        "tmax_f": 47.0,
-        "tmin_f": 32.0,
-        "wind_max_kt": 6.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "18": {
-        "tmax_f": 46.0,
-        "tmin_f": 32.0,
-        "wind_max_kt": 6.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T18"
-      }
-    },
-    "GFS": {
-      "12": {
-        "tmax_f": 44.6,
-        "tmin_f": 35.9,
-        "wind_max_kt": 7.2,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "18": {
-        "tmax_f": 44.5,
-        "tmin_f": 36.1,
-        "wind_max_kt": 7.4,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T18"
-      }
-    },
-    "GEFS": {
-      "12": {
-        "tmax_f": 42.3,
-        "tmin_f": 34.9,
-        "wind_max_kt": 6.8,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      },
-      "18": {
-        "tmax_f": 42.5,
-        "tmin_f": 35.0,
-        "wind_max_kt": 7.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T18"
-      }
-    },
-    "HRRRCAST": {
-      "12": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      }
-    },
-    "IFS_HRES": {
-      "12": {
-        "tmax_f": 42.6,
-        "tmin_f": 32.3,
-        "wind_max_kt": 5.6,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      }
-    },
-    "NBM_QMD": {
-      "12": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      }
-    },
-    "IFS": {
-      "12": {
-        "tmax_f": 43.2,
-        "tmin_f": 38.1,
-        "wind_max_kt": 8.2,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-11-30T12"
-      }
-    },
-    "ENS": {
-      "12": {
-        "tmax_f": 43.9,
-        "tmin_f": 31.9,
-        "wind_max_kt": 5.7,
-        "precip_in": -0.0,
-        "init_time_utc": "2026-11-30T12"
+        "init_time_utc": "2026-12-01T12"
       }
     }
   }
