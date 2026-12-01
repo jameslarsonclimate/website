@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T21:31:47+00:00",
+  "generated_at_utc": "2026-12-01T22:18:17+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -32,11 +32,11 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 46.1,
-      "tmin_f": 31.9,
-      "wind_max_kt": 8.6,
+      "tmax_f": 47.3,
+      "tmin_f": 31.7,
+      "wind_max_kt": 8.4,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-01T12",
+      "init_time_utc": "2026-12-01T18",
       "valid_range_utc": [
         "2026-12-02 06:00:00",
         "2026-12-03 06:00:00"
@@ -45,20 +45,24 @@
       "temp_source": "instantaneous 2 m T"
     },
     "RRFS": {
-      "tmax_f": null,
-      "tmin_f": null,
-      "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
-      "error": "25 of 25 forecast hours not posted yet (f018-f042)"
+      "tmax_f": 48.3,
+      "tmin_f": 30.6,
+      "wind_max_kt": 7.2,
+      "precip_in": 0.0,
+      "init_time_utc": "2026-12-01T18",
+      "valid_range_utc": [
+        "2026-12-02 06:00:00",
+        "2026-12-03 06:00:00"
+      ],
+      "n_steps": 25,
+      "temp_source": "2 m T + interval max/min fields"
     },
     "IFS": {
-      "tmax_f": 43.2,
-      "tmin_f": 29.9,
-      "wind_max_kt": 6.9,
+      "tmax_f": 45.4,
+      "tmin_f": 30.2,
+      "wind_max_kt": 7.7,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-01T06",
+      "init_time_utc": "2026-12-01T12",
       "valid_range_utc": [
         "2026-12-02 06:00:00",
         "2026-12-03 06:00:00"
@@ -78,11 +82,7 @@
       ],
       "n_steps": 25,
       "temp_source": "hourly 2 m T (Open-Meteo ecmwf_ifs, 9 km)",
-      "note": "not in the consensus",
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='single-runs-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ecmwf_ifs/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='single-runs-api.open-meteo.com', port=443): Failed to resolve 'single-runs-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
-      }
+      "note": "not in the consensus"
     },
     "GFS": {
       "tmax_f": 47.8,
@@ -99,67 +99,59 @@
     },
     "GFS_MOS": {
       "tmax_f": 50.0,
-      "tmin_f": 33.0,
+      "tmin_f": 32.0,
       "wind_max_kt": 7.0,
       "precip_in": 0.0,
-      "pop06_max_pct": 2,
+      "pop06_max_pct": 1,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.02,
+          "06-12": 0.0,
           "12-18": 0.01,
-          "18-00": 0.02,
+          "18-00": 0.01,
           "00-06": 0.01
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.02,
-          0.059
+          0.01,
+          0.03
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-01T12",
-      "valid_range_utc": [
-        "2026-12-02T06",
-        "2026-12-03T06"
-      ],
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/mos.json?station=KLXL&model=GFS (Caused by NameResolutionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to resolve 'mesonet.agron.iastate.edu' ([Errno 8] nodename nor servname provided, or not known)\"))"
-      }
-    },
-    "NBM": {
-      "tmax_f": 48.0,
-      "tmin_f": 27.0,
-      "wind_max_kt": 6.0,
-      "precip_in": 0.0,
-      "pop06_max_pct": 0,
-      "pop": {
-        "p24": null,
-        "blocks": {
-          "06-12": 0.0,
-          "12-18": 0.0,
-          "18-00": 0.0,
-          "00-06": 0.0
-        },
-        "n_members": null,
-        "basis": "NBS P06",
-        "p24_range": [
-          0.0,
-          0.0
-        ]
-      },
-      "precip_note": "NBS Q06 amounts",
       "init_time_utc": "2026-12-01T18",
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
-      ],
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "HTTPSConnectionPool(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Max retries exceeded with url: /blend.20261201/21/text/blend_nbstx.t21z (Caused by NameResolutionError(\"HTTPSConnection(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Failed to resolve 'noaa-nbm-grib2-pds.s3.amazonaws.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
-      }
+      ]
+    },
+    "NBM": {
+      "tmax_f": 49.0,
+      "tmin_f": 27.0,
+      "wind_max_kt": 6.0,
+      "precip_in": 0.0,
+      "pop06_max_pct": 3,
+      "pop": {
+        "p24": null,
+        "blocks": {
+          "06-12": 0.0,
+          "12-18": 0.02,
+          "18-00": 0.03,
+          "00-06": 0.01
+        },
+        "n_members": null,
+        "basis": "NBS P06",
+        "p24_range": [
+          0.03,
+          0.059
+        ]
+      },
+      "precip_note": "NBS Q06 amounts",
+      "init_time_utc": "2026-12-01T21",
+      "valid_range_utc": [
+        "2026-12-02T06",
+        "2026-12-03T06"
+      ]
     },
     "ENS": {
       "tmax_f": 43.3,
@@ -451,10 +443,6 @@
         },
         "n_members": 51,
         "basis": "member fraction"
-      },
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ecmwf_ifs025_ensemble/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='ensemble-api.open-meteo.com', port=443): Failed to resolve 'ensemble-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
       }
     },
     "GEFS": {
@@ -667,10 +655,6 @@
         },
         "n_members": 31,
         "basis": "member fraction"
-      },
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ncep_gefs025/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='ensemble-api.open-meteo.com', port=443): Failed to resolve 'ensemble-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
       }
     },
     "HRRRCAST": {
@@ -760,10 +744,6 @@
             0.0
           ]
         }
-      },
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "no complete 00/06/12/18Z HRRRCast cycle covering the day yet"
       }
     },
     "REFS": {
@@ -772,7 +752,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-01T12",
+      "init_time_utc": "2026-12-01T18",
       "valid_range_utc": [
         "2026-12-02T06",
         "2026-12-03T06"
@@ -795,14 +775,14 @@
         "stats": {
           "precip_in": {
             "mean": 0.0,
-            "std": 0.0,
+            "std": 0.001,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.0,
             "p75": 0.0,
             "p90": 0.0,
-            "p100": 0.0
+            "p100": 0.002
           },
           "precip_prob": {
             "0.01": 0.0,
@@ -812,20 +792,20 @@
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
@@ -834,7 +814,7 @@
             0.0,
             0.0,
             0.0,
-            0.0,
+            0.002,
             0.0,
             0.0,
             0.0,
@@ -845,10 +825,6 @@
             0.0
           ]
         }
-      },
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "no RRFS ensemble cycle covering the day found on NOMADS (prod or para)"
       }
     },
     "NBM_QMD": {
@@ -880,22 +856,19 @@
           "75": 0.0,
           "90": 0.0
         }
-      },
-      "stale": {
-        "fetched_at_utc": "2026-12-01T17:44:47+00:00",
-        "error": "no NBM QMD cycle covering the day is posted yet"
       }
     },
     "CONSENSUS": {
-      "tmax_f": 46.7,
-      "tmin_f": 28.6,
-      "wind_max_kt": 7.9,
+      "tmax_f": 47.6,
+      "tmin_f": 28.5,
+      "wind_max_kt": 7.8,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -903,18 +876,20 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.129,
-            "IFS": 0.157,
-            "GFS": 0.182,
-            "GFS_MOS": 0.146,
-            "NBM": 0.155,
-            "ENS": 0.232
+            "HRRR": 0.111,
+            "RRFS": 0.135,
+            "IFS": 0.136,
+            "GFS": 0.157,
+            "GFS_MOS": 0.126,
+            "NBM": 0.134,
+            "ENS": 0.201
           }
         },
         "tmin_f": {
           "method": "bias-corrected (n_eff/(n_eff+1) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -922,18 +897,20 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.179,
-            "IFS": 0.153,
-            "GFS": 0.121,
-            "GFS_MOS": 0.197,
-            "NBM": 0.182,
-            "ENS": 0.168
+            "HRRR": 0.152,
+            "RRFS": 0.149,
+            "IFS": 0.13,
+            "GFS": 0.103,
+            "GFS_MOS": 0.168,
+            "NBM": 0.155,
+            "ENS": 0.143
           }
         },
         "wind_max_kt": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -941,18 +918,20 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.154,
-            "IFS": 0.184,
-            "GFS": 0.188,
-            "GFS_MOS": 0.149,
-            "NBM": 0.12,
-            "ENS": 0.205
+            "HRRR": 0.131,
+            "RRFS": 0.147,
+            "IFS": 0.157,
+            "GFS": 0.16,
+            "GFS_MOS": 0.127,
+            "NBM": 0.103,
+            "ENS": 0.175
           }
         },
         "precip_in": {
           "method": "not bias-corrected, 1/(MAE+0.01) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -960,42 +939,23 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.132,
-            "IFS": 0.154,
-            "GFS": 0.198,
-            "GFS_MOS": 0.158,
-            "NBM": 0.213,
-            "ENS": 0.146
+            "HRRR": 0.11,
+            "RRFS": 0.165,
+            "IFS": 0.128,
+            "GFS": 0.165,
+            "GFS_MOS": 0.132,
+            "NBM": 0.178,
+            "ENS": 0.122
           }
         }
       }
     }
   },
   "run_status": {
-    "ok": false,
-    "checked_at_utc": "2026-12-01T21:31:47+00:00",
-    "connectivity": true,
-    "failed": [
-      "ENS",
-      "GEFS",
-      "GFS_MOS",
-      "HRRRCAST",
-      "IFS_HRES",
-      "NBM",
-      "NBM_QMD",
-      "REFS",
-      "RRFS"
-    ],
-    "carried_over": [
-      "ENS",
-      "GEFS",
-      "GFS_MOS",
-      "HRRRCAST",
-      "IFS_HRES",
-      "NBM",
-      "NBM_QMD",
-      "REFS"
-    ],
-    "message": "Connectivity issues: the update at 21:31Z couldn't reach some data sources; latest forecasts not pulled for ENS, GEFS, GFS_MOS, HRRRCAST, IFS_HRES, NBM, NBM_QMD, REFS, RRFS. Showing the last good forecasts for ENS, GEFS, GFS_MOS, HRRRCAST, IFS_HRES, NBM, NBM_QMD, REFS."
+    "ok": true,
+    "checked_at_utc": "2026-12-01T22:18:17+00:00",
+    "connectivity": false,
+    "failed": [],
+    "carried_over": []
   }
 }
