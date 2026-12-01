@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-01T13:00:32+00:00",
- "generated_at_utc": "2026-12-01T20:16:50+00:00",
+ "generated_at_utc": "2026-12-01T20:32:18+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -359,12 +359,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 0,
-       "tmin_f": -2,
+       "tmax_f": -2,
+       "tmin_f": -1,
        "wind_max_kt": 1,
        "precip_in": 0.0
       },
-      "points": 2.5,
+      "points": 3.5,
       "summary": "Stratus under the high probably lingers, so I go a bit cooler than consensus for the high (42) and milder for the low (33), hedging between cloudy HRRR/RRFS and the clearing ECMWF/NBM runs. Light southerly wind of 9 kt and dry."
      },
      "next": {
@@ -391,12 +391,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": -1,
-       "tmin_f": -3,
+       "tmax_f": -3,
+       "tmin_f": -2,
        "wind_max_kt": 0,
        "precip_in": 0.0
       },
-      "points": 4.0,
+      "points": 5.0,
       "summary": "Dry, cloudy high-pressure day. High 41 (a bit under consensus because the stratocumulus persists), low 32 (slightly above consensus because cloud likely limits cooling), light southerly wind of 8 kt, no precip."
      }
     },
@@ -723,12 +723,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 0,
-       "tmin_f": -2,
+       "tmax_f": -2,
+       "tmin_f": -1,
        "wind_max_kt": 1,
        "precip_in": 0.0
       },
-      "points": 2.5,
+      "points": 3.5,
       "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
      }
     }
@@ -760,12 +760,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
-     "tmin_f": -1,
+     "tmax_f": -1,
+     "tmin_f": 0,
      "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 2.0,
+    "points": 1.0,
     "day": 1
    },
    "JerDvl": {
@@ -776,12 +776,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
-     "tmin_f": -3,
+     "tmax_f": -2,
+     "tmin_f": -2,
      "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 3.5,
+    "points": 4.5,
     "day": 1
    },
    "Hodags": {
@@ -792,12 +792,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
-     "tmin_f": -3,
+     "tmax_f": -1,
+     "tmin_f": -2,
      "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 4.5,
+    "points": 3.5,
     "day": 1
    },
    "Bigfut": {
@@ -808,12 +808,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
-     "tmin_f": -4,
+     "tmax_f": -2,
+     "tmin_f": -3,
      "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 4.5,
+    "points": 5.5,
     "day": 1
    },
    "Mothmn": {
@@ -824,12 +824,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
-     "tmin_f": -4,
+     "tmax_f": -1,
+     "tmin_f": -3,
      "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 5.5,
+    "points": 4.5,
     "day": 1
    },
    "Kraken": {
@@ -840,12 +840,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 4,
-     "tmin_f": -3,
+     "tmax_f": 2,
+     "tmin_f": -2,
      "wind_max_kt": -2,
      "precip_in": 0.0
     },
-    "points": 8.0,
+    "points": 5.0,
     "flag": "G",
     "day": 1
    },
@@ -857,12 +857,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
-     "tmin_f": -4,
+     "tmax_f": -1,
+     "tmin_f": -3,
      "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 6.0,
+    "points": 5.0,
     "day": 1
    },
    "Wndigo": {
@@ -873,12 +873,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 2,
-     "tmin_f": -4,
+     "tmax_f": 0,
+     "tmin_f": -3,
      "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 7.0,
+    "points": 4.0,
     "day": 1
    },
    "Claude": {
@@ -889,12 +889,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
-     "tmin_f": -2,
+     "tmax_f": -2,
+     "tmin_f": -1,
      "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 2.5,
+    "points": 3.5,
     "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
    }
   }
