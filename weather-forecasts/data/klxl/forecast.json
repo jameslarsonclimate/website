@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T16:15:12+00:00",
+  "generated_at_utc": "2026-12-02T17:15:35+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -85,11 +85,11 @@
       "note": "not in the consensus"
     },
     "GFS": {
-      "tmax_f": 44.4,
-      "tmin_f": 30.9,
+      "tmax_f": 44.5,
+      "tmin_f": 30.5,
       "wind_max_kt": 10.3,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-02T06",
+      "init_time_utc": "2026-12-02T12",
       "valid_range_utc": [
         "2026-12-03 06:00:00",
         "2026-12-04 06:00:00"
@@ -147,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-02T15",
+      "init_time_utc": "2026-12-02T16",
       "valid_range_utc": [
         "2026-12-03T06",
         "2026-12-04T06"
@@ -860,7 +860,7 @@
     },
     "CONSENSUS": {
       "tmax_f": 43.4,
-      "tmin_f": 27.8,
+      "tmin_f": 27.7,
       "wind_max_kt": 8.8,
       "precip_in": 0.0,
       "method": {
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-02T16:15:12+00:00",
+    "checked_at_utc": "2026-12-02T17:15:35+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
