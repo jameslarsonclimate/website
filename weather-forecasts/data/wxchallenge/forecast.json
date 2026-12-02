@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T21:07:59+00:00",
+  "generated_at_utc": "2026-12-02T21:30:37+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -796,6 +796,10 @@
             0.0
           ]
         }
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-02T21:07:59+00:00",
+        "error": "no complete 00/06/12/18Z HRRRCast cycle covering the day yet"
       }
     },
     "REFS": {
@@ -908,6 +912,10 @@
           "75": 0.0,
           "90": 0.0
         }
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-02T21:07:59+00:00",
+        "error": "no NBM QMD cycle covering the day is posted yet"
       }
     },
     "CONSENSUS": {
@@ -1048,11 +1056,18 @@
     }
   },
   "run_status": {
-    "ok": true,
-    "checked_at_utc": "2026-12-02T21:07:59+00:00",
+    "ok": false,
+    "checked_at_utc": "2026-12-02T21:30:37+00:00",
     "connectivity": false,
-    "failed": [],
-    "carried_over": []
+    "failed": [
+      "HRRRCAST",
+      "NBM_QMD"
+    ],
+    "carried_over": [
+      "HRRRCAST",
+      "NBM_QMD"
+    ],
+    "message": "The update at 21:30Z failed for some sources; latest forecasts not pulled for HRRRCAST, NBM_QMD. Showing the last good forecasts for HRRRCAST, NBM_QMD."
   },
   "earlier_runs": {
     "HRRR": {
