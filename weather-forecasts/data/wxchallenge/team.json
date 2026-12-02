@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-02T13:00:10+00:00",
- "generated_at_utc": "2026-12-02T23:12:27+00:00",
+ "generated_at_utc": "2026-12-02T23:25:23+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -759,16 +759,32 @@
        "precip_in": 1.0
       }
      },
-     "next": {
-      "date": "2026-12-02",
+     "today": {
       "forecast": {
        "tmax_f": 54,
        "tmin_f": 28,
        "wind_max_kt": 11,
        "precip_in": 0.0
       },
-      "summary": "Dry warm-front day under high pressure moving off to the east. Clear, light-wind early morning, so the low goes below consensus to 28. Sunny SW afternoon, so the high nudges up to 54. Wind at consensus 11 kt, no precip.",
-      "issued_at_utc": "2026-12-01T19:03:20+00:00",
+      "error": {
+       "tmax_f": 0,
+       "tmin_f": 0,
+       "wind_max_kt": 0,
+       "precip_in": 0.0
+      },
+      "points": 0.0,
+      "summary": "Dry warm-front day under high pressure moving off to the east. Clear, light-wind early morning, so the low goes below consensus to 28. Sunny SW afternoon, so the high nudges up to 54. Wind at consensus 11 kt, no precip."
+     },
+     "next": {
+      "date": "2026-12-03",
+      "forecast": {
+       "tmax_f": 59,
+       "tmin_f": 41,
+       "wind_max_kt": 14,
+       "precip_in": 0.0
+      },
+      "summary": "Dry, mild southwest warm-advection day. High 59, slightly above consensus because the models are running cold today, though overcast limits the bump. Low 41 at consensus with a breezy, cloudy night. Wind 14 kt with gusts near 20. No rain.",
+      "issued_at_utc": "2026-12-02T18:02:16+00:00",
       "slot": "18Z",
       "kind": "live"
      }
@@ -815,16 +831,32 @@
        "precip_in": 1.0
       }
      },
-     "next": {
-      "date": "2026-12-02",
+     "today": {
       "forecast": {
        "tmax_f": 53,
        "tmin_f": 29,
        "wind_max_kt": 11,
        "precip_in": 0.0
       },
-      "summary": "Dry high-pressure day: clear, light-wind night with the low a bit below consensus (29), then a sunny SW-flow afternoon slightly above consensus (53), wind 11 kt and no rain.",
-      "issued_at_utc": "2026-12-01T21:32:15+00:00",
+      "error": {
+       "tmax_f": -1,
+       "tmin_f": 1,
+       "wind_max_kt": 0,
+       "precip_in": 0.0
+      },
+      "points": 2.0,
+      "summary": "Dry high-pressure day: clear, light-wind night with the low a bit below consensus (29), then a sunny SW-flow afternoon slightly above consensus (53), wind 11 kt and no rain."
+     },
+     "next": {
+      "date": "2026-12-03",
+      "forecast": {
+       "tmax_f": 60,
+       "tmin_f": 42,
+       "wind_max_kt": 14,
+       "precip_in": 0.0
+      },
+      "summary": "Mild, dry southwest-flow day under thin high cloud. I put the high 2\u00b0F above consensus because the models are running cold, the low near the three-model mean on a breezy cloudy night, wind at consensus and no rain.",
+      "issued_at_utc": "2026-12-02T21:07:55+00:00",
       "slot": "21Z",
       "kind": "live"
      }
@@ -1183,35 +1215,187 @@
        "precip_in": 15.76
       }
      },
-     "next": {
-      "date": "2026-12-02",
+     "today": {
       "forecast": {
        "tmax_f": 53,
        "tmin_f": 30,
        "wind_max_kt": 11,
        "precip_in": 0.0
       },
-      "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain.",
-      "issued_at_utc": "2026-12-01T23:50:35+00:00",
-      "slot": "2350Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": -1,
+       "tmin_f": 2,
+       "wind_max_kt": 0,
+       "precip_in": 0.0
+      },
+      "points": 3.0,
+      "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain."
      }
     }
    },
    "next": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
+    "forecast": {
+     "tmax_f": 60,
+     "tmin_f": 42,
+     "wind_max_kt": 14,
+     "precip_in": 0.0
+    },
+    "summary": "Mild, dry southwest-flow day under thin high cloud. I put the high 2\u00b0F above consensus because the models are running cold, the low near the three-model mean on a breezy cloudy night, wind at consensus and no rain.",
+    "issued_at_utc": "2026-12-02T21:07:55+00:00",
+    "slot": "21Z",
+    "kind": "live"
+   }
+  }
+ },
+ "today": {
+  "date": "2026-12-02",
+  "status": "As of 12Z",
+  "forecasters": {
+   "Bigfut": {
+    "forecast": {
+     "tmax_f": 53,
+     "tmin_f": 29,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": 1,
+     "wind_max_kt": 0,
+     "precip_in": 0.0
+    },
+    "points": 2.0,
+    "day": 2
+   },
+   "Wndigo": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -2,
+     "tmin_f": 5,
+     "wind_max_kt": 1,
+     "precip_in": 0.0
+    },
+    "points": 7.5,
+    "day": 2
+   },
+   "Mothmn": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -2,
+     "tmin_f": 5,
+     "wind_max_kt": 1,
+     "precip_in": 0.0
+    },
+    "points": 7.5,
+    "day": 2
+   },
+   "Cyclop": {
+    "forecast": {
+     "tmax_f": 53,
+     "tmin_f": 33,
+     "wind_max_kt": 13,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": 5,
+     "wind_max_kt": 2,
+     "precip_in": 0.0
+    },
+    "points": 7.0,
+    "day": 2
+   },
+   "Hodags": {
+    "forecast": {
+     "tmax_f": 53,
+     "tmin_f": 32,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": 4,
+     "wind_max_kt": 1,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "day": 2
+   },
+   "Kraken": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 9,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -2,
+     "tmin_f": 5,
+     "wind_max_kt": -2,
+     "precip_in": 0.0
+    },
+    "points": 8.0,
+    "day": 2
+   },
+   "JerDvl": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -2,
+     "tmin_f": 5,
+     "wind_max_kt": 1,
+     "precip_in": 0.0
+    },
+    "points": 7.5,
+    "day": 2
+   },
+   "Nessie": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -2,
+     "tmin_f": 5,
+     "wind_max_kt": 0,
+     "precip_in": 0.0
+    },
+    "points": 7.0,
+    "day": 2
+   },
+   "Claude": {
     "forecast": {
      "tmax_f": 53,
      "tmin_f": 30,
      "wind_max_kt": 11,
      "precip_in": 0.0
     },
-    "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain.",
-    "issued_at_utc": "2026-12-01T23:50:35+00:00",
-    "slot": "2350Z",
-    "kind": "live"
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": 2,
+     "wind_max_kt": 0,
+     "precip_in": 0.0
+    },
+    "points": 3.0,
+    "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain."
    }
   }
- },
- "today": null
+ }
 }
