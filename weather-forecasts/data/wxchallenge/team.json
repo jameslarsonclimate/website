@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-02T13:00:10+00:00",
- "generated_at_utc": "2026-12-02T19:00:50+00:00",
+ "generated_at_utc": "2026-12-02T20:33:21+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -767,12 +767,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 2,
+       "tmax_f": 0,
        "tmin_f": 0,
-       "wind_max_kt": 2,
+       "wind_max_kt": 0,
        "precip_in": 0.0
       },
-      "points": 3.0,
+      "points": 0.0,
       "summary": "Dry warm-front day under high pressure moving off to the east. Clear, light-wind early morning, so the low goes below consensus to 28. Sunny SW afternoon, so the high nudges up to 54. Wind at consensus 11 kt, no precip."
      },
      "next": {
@@ -839,12 +839,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 1,
+       "tmax_f": -1,
        "tmin_f": 1,
-       "wind_max_kt": 2,
+       "wind_max_kt": 0,
        "precip_in": 0.0
       },
-      "points": 3.0,
+      "points": 2.0,
       "summary": "Dry high-pressure day: clear, light-wind night with the low a bit below consensus (29), then a sunny SW-flow afternoon slightly above consensus (53), wind 11 kt and no rain."
      }
     },
@@ -1210,12 +1210,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 1,
+       "tmax_f": -1,
        "tmin_f": 2,
-       "wind_max_kt": 2,
+       "wind_max_kt": 0,
        "precip_in": 0.0
       },
-      "points": 4.0,
+      "points": 3.0,
       "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain."
      }
     }
@@ -1247,12 +1247,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
+     "tmax_f": -1,
      "tmin_f": 1,
-     "wind_max_kt": 2,
+     "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 3.0,
+    "points": 2.0,
     "day": 2
    },
    "Wndigo": {
@@ -1263,12 +1263,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
+     "tmax_f": -2,
      "tmin_f": 5,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 6.5,
+    "points": 7.5,
     "day": 2
    },
    "Mothmn": {
@@ -1279,12 +1279,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
+     "tmax_f": -2,
      "tmin_f": 5,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 6.5,
+    "points": 7.5,
     "day": 2
    },
    "Cyclop": {
@@ -1295,12 +1295,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
+     "tmax_f": -1,
      "tmin_f": 5,
-     "wind_max_kt": 4,
+     "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 8.0,
+    "points": 7.0,
     "day": 2
    },
    "Hodags": {
@@ -1311,12 +1311,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
+     "tmax_f": -1,
      "tmin_f": 4,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 6.5,
+    "points": 5.5,
     "day": 2
    },
    "Kraken": {
@@ -1327,12 +1327,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
+     "tmax_f": -2,
      "tmin_f": 5,
-     "wind_max_kt": 0,
+     "wind_max_kt": -2,
      "precip_in": 0.0
     },
-    "points": 5.0,
+    "points": 8.0,
     "day": 2
    },
    "JerDvl": {
@@ -1343,12 +1343,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
+     "tmax_f": -2,
      "tmin_f": 5,
-     "wind_max_kt": 3,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 6.5,
+    "points": 7.5,
     "day": 2
    },
    "Nessie": {
@@ -1359,12 +1359,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 0,
+     "tmax_f": -2,
      "tmin_f": 5,
-     "wind_max_kt": 2,
+     "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 6.0,
+    "points": 7.0,
     "day": 2
    },
    "Claude": {
@@ -1375,12 +1375,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 1,
+     "tmax_f": -1,
      "tmin_f": 2,
-     "wind_max_kt": 2,
+     "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 4.0,
+    "points": 3.0,
     "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain."
    }
   }
