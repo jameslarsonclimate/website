@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T20:15:15+00:00",
+  "generated_at_utc": "2026-12-02T21:15:10+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -46,10 +46,10 @@
     },
     "RRFS": {
       "tmax_f": 43.9,
-      "tmin_f": 29.8,
-      "wind_max_kt": 9.7,
+      "tmin_f": 31.7,
+      "wind_max_kt": 9.2,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-02T12",
+      "init_time_utc": "2026-12-02T18",
       "valid_range_utc": [
         "2026-12-03 06:00:00",
         "2026-12-04 06:00:00"
@@ -130,24 +130,24 @@
       "tmin_f": 28.0,
       "wind_max_kt": 5.0,
       "precip_in": 0.0,
-      "pop06_max_pct": 3,
+      "pop06_max_pct": 6,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.0,
           "12-18": 0.0,
           "18-00": 0.0,
-          "00-06": 0.03
+          "00-06": 0.06
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.03,
-          0.03
+          0.06,
+          0.06
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-02T18",
+      "init_time_utc": "2026-12-02T20",
       "valid_range_utc": [
         "2026-12-03T06",
         "2026-12-04T06"
@@ -744,6 +744,10 @@
             0.0
           ]
         }
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-02T20:15:15+00:00",
+        "error": "no complete 00/06/12/18Z HRRRCast cycle covering the day yet"
       }
     },
     "REFS": {
@@ -752,12 +756,12 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-02T12",
+      "init_time_utc": "2026-12-02T18",
       "valid_range_utc": [
         "2026-12-03T06",
         "2026-12-04T06"
       ],
-      "note": "median of 14 members",
+      "note": "median of 13 members; missing: HRRR 12Z",
       "precip_only": true,
       "pop": {
         "p24": 0.0,
@@ -767,22 +771,22 @@
           "18-00": null,
           "00-06": null
         },
-        "n_members": 14,
+        "n_members": 13,
         "basis": "member fraction"
       },
       "ensemble": {
-        "n_members": 14,
+        "n_members": 13,
         "stats": {
           "precip_in": {
             "mean": 0.0,
-            "std": 0.0,
+            "std": 0.001,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.0,
             "p75": 0.0,
-            "p90": 0.0,
-            "p100": 0.0
+            "p90": 0.002,
+            "p100": 0.002
           },
           "precip_prob": {
             "0.01": 0.0,
@@ -792,30 +796,28 @@
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
-          "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "RRFS m005 12Z"
         ],
         "members": {
           "precip_in": [
             0.0,
             0.0,
             0.0,
+            0.002,
             0.0,
-            0.0,
-            0.0,
-            0.0,
+            0.002,
             0.0,
             0.0,
             0.0,
@@ -856,12 +858,16 @@
           "75": 0.0,
           "90": 0.0
         }
+      },
+      "stale": {
+        "fetched_at_utc": "2026-12-02T20:15:15+00:00",
+        "error": "no NBM QMD cycle covering the day is posted yet"
       }
     },
     "CONSENSUS": {
       "tmax_f": 43.3,
-      "tmin_f": 27.7,
-      "wind_max_kt": 8.8,
+      "tmin_f": 28.0,
+      "wind_max_kt": 8.7,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -952,10 +958,17 @@
     }
   },
   "run_status": {
-    "ok": true,
-    "checked_at_utc": "2026-12-02T20:15:15+00:00",
+    "ok": false,
+    "checked_at_utc": "2026-12-02T21:15:10+00:00",
     "connectivity": false,
-    "failed": [],
-    "carried_over": []
+    "failed": [
+      "HRRRCAST",
+      "NBM_QMD"
+    ],
+    "carried_over": [
+      "HRRRCAST",
+      "NBM_QMD"
+    ],
+    "message": "The update at 21:15Z failed for some sources; latest forecasts not pulled for HRRRCAST, NBM_QMD. Showing the last good forecasts for HRRRCAST, NBM_QMD."
   }
 }
