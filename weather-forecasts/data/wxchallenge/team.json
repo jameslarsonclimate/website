@@ -3,33 +3,362 @@
  "school": "csu",
  "school_label": "Colorado State Univ.",
  "season": "26-27",
- "fetched_at_utc": "2026-12-01T13:00:32+00:00",
- "generated_at_utc": "2026-12-01T23:50:56+00:00",
+ "fetched_at_utc": "2026-12-02T13:00:10+00:00",
+ "generated_at_utc": "2026-12-02T13:43:07+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 43,
+      "tmin_f": 34,
+      "wind_max_kt": 8,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": 3,
+      "wind_max_kt": -2,
+      "precip_in": 0.0
+     },
+     "points": 5.0,
+     "rank": 478,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 5.0,
+    "mean_points": 5.0,
+    "bias": {
+     "tmax_f": -1.0,
+     "tmin_f": 3.0,
+     "wind_max_kt": -2.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 1.0,
+     "tmin_f": 3.0,
+     "wind_max_kt": 2.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "JerDvl": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 42,
+      "tmin_f": 32,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -2,
+      "tmin_f": 1,
+      "wind_max_kt": -1,
+      "precip_in": 0.0
+     },
+     "points": 3.5,
+     "rank": 307,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 3.5,
+    "mean_points": 3.5,
+    "bias": {
+     "tmax_f": -2.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": -1.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 2.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "Hodags": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 43,
+      "tmin_f": 32,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": 1,
+      "wind_max_kt": -1,
+      "precip_in": 0.0
+     },
+     "points": 2.5,
+     "rank": 162,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 2.5,
+    "mean_points": 2.5,
+    "bias": {
+     "tmax_f": -1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": -1.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "Bigfut": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 42,
+      "tmin_f": 31,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -2,
+      "tmin_f": 0,
+      "wind_max_kt": -1,
+      "precip_in": 0.0
+     },
+     "points": 2.5,
+     "rank": 162,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 2.5,
+    "mean_points": 2.5,
+    "bias": {
+     "tmax_f": -2.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": -1.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 2.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "Mothmn": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 43,
+      "tmin_f": 31,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": 0,
+      "wind_max_kt": -1,
+      "precip_in": 0.0
+     },
+     "points": 1.5,
+     "rank": 74,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 1.5,
+    "mean_points": 1.5,
+    "bias": {
+     "tmax_f": -1.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": -1.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 1.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "Kraken": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 46,
+      "tmin_f": 32,
+      "wind_max_kt": 6,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": 2,
+      "tmin_f": 1,
+      "wind_max_kt": -4,
+      "precip_in": 0.0
+     },
+     "points": 5.0,
+     "flag": "G",
+     "rank": 478,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 5.0,
+    "mean_points": 5.0,
+    "bias": {
+     "tmax_f": 2.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": -4.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 2.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 4.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "Cyclop": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 43,
+      "tmin_f": 31,
+      "wind_max_kt": 10,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -1,
+      "tmin_f": 0,
+      "wind_max_kt": 0,
+      "precip_in": 0.0
+     },
+     "points": 1.0,
+     "rank": 14,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 1.0,
+    "mean_points": 1.0,
+    "bias": {
+     "tmax_f": -1.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": 0.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 1.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": 0.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "Wndigo": {
-   "days": {}
+   "days": {
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 44,
+      "tmin_f": 31,
+      "wind_max_kt": 10,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": 0,
+      "tmin_f": 0,
+      "wind_max_kt": 0,
+      "precip_in": 0.0
+     },
+     "points": 0.0,
+     "rank": 1,
+     "day": 1
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 0.0,
+    "mean_points": 0.0,
+    "bias": {
+     "tmax_f": 0.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": 0.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 0.0,
+     "tmin_f": 0.0,
+     "wind_max_kt": 0.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
+    }
+   }
   },
   "Claude": {
    "ai": true,
@@ -323,6 +652,45 @@
      "points": 5.4,
      "summary": "The high comes at 06Z ahead of a 07Z cold front, followed by windy NW cold advection. High, low and precip are at consensus. Wind is raised to 20 kt because post-frontal mixing on onshore NW flow usually beats the guidance here.",
      "hindcast": true
+    },
+    "2026-12-01": {
+     "forecast": {
+      "tmax_f": 42,
+      "tmin_f": 33,
+      "wind_max_kt": 9,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -2,
+      "tmin_f": 2,
+      "wind_max_kt": -1,
+      "precip_in": 0.0
+     },
+     "points": 4.5,
+     "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
+    }
+   },
+   "summary": {
+    "n_days": 1,
+    "total_points": 4.5,
+    "mean_points": 4.5,
+    "bias": {
+     "tmax_f": -2.0,
+     "tmin_f": 2.0,
+     "wind_max_kt": -1.0,
+     "precip_in": 0.0
+    },
+    "mae": {
+     "tmax_f": 2.0,
+     "tmin_f": 2.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 0.0
+    },
+    "n_eff": {
+     "tmax_f": 1.0,
+     "tmin_f": 1.0,
+     "wind_max_kt": 1.0,
+     "precip_in": 1.0
     }
    },
    "summary_hindcast": {
@@ -350,67 +718,121 @@
    },
    "runs": {
     "18Z": {
-     "days": {},
-     "today": {
-      "forecast": {
-       "tmax_f": 42,
-       "tmin_f": 33,
-       "wind_max_kt": 9,
-       "precip_in": 0.0
-      },
-      "error": {
-       "tmax_f": -2,
-       "tmin_f": -1,
-       "wind_max_kt": 1,
-       "precip_in": 0.0
-      },
-      "points": 3.5,
-      "summary": "Stratus under the high probably lingers, so I go a bit cooler than consensus for the high (42) and milder for the low (33), hedging between cloudy HRRR/RRFS and the clearing ECMWF/NBM runs. Light southerly wind of 9 kt and dry."
+     "days": {
+      "2026-12-01": {
+       "forecast": {
+        "tmax_f": 42,
+        "tmin_f": 33,
+        "wind_max_kt": 9,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -2,
+        "tmin_f": 2,
+        "wind_max_kt": -1,
+        "precip_in": 0.0
+       },
+       "points": 4.5,
+       "summary": "Stratus under the high probably lingers, so I go a bit cooler than consensus for the high (42) and milder for the low (33), hedging between cloudy HRRR/RRFS and the clearing ECMWF/NBM runs. Light southerly wind of 9 kt and dry."
+      }
      },
-     "next": {
-      "date": "2026-12-02",
+     "summary": {
+      "n_days": 1,
+      "total_points": 4.5,
+      "mean_points": 4.5,
+      "bias": {
+       "tmax_f": -2.0,
+       "tmin_f": 2.0,
+       "wind_max_kt": -1.0,
+       "precip_in": 0.0
+      },
+      "mae": {
+       "tmax_f": 2.0,
+       "tmin_f": 2.0,
+       "wind_max_kt": 1.0,
+       "precip_in": 0.0
+      },
+      "n_eff": {
+       "tmax_f": 1.0,
+       "tmin_f": 1.0,
+       "wind_max_kt": 1.0,
+       "precip_in": 1.0
+      }
+     },
+     "today": {
       "forecast": {
        "tmax_f": 54,
        "tmin_f": 28,
        "wind_max_kt": 11,
        "precip_in": 0.0
       },
-      "summary": "Dry warm-front day under high pressure moving off to the east. Clear, light-wind early morning, so the low goes below consensus to 28. Sunny SW afternoon, so the high nudges up to 54. Wind at consensus 11 kt, no precip.",
-      "issued_at_utc": "2026-12-01T19:03:20+00:00",
-      "slot": "18Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 20,
+       "tmin_f": 0,
+       "wind_max_kt": 4,
+       "precip_in": 0.0
+      },
+      "points": 22.0,
+      "summary": "Dry warm-front day under high pressure moving off to the east. Clear, light-wind early morning, so the low goes below consensus to 28. Sunny SW afternoon, so the high nudges up to 54. Wind at consensus 11 kt, no precip."
      }
     },
     "21Z": {
-     "days": {},
-     "today": {
-      "forecast": {
-       "tmax_f": 41,
-       "tmin_f": 32,
-       "wind_max_kt": 8,
-       "precip_in": 0.0
-      },
-      "error": {
-       "tmax_f": -3,
-       "tmin_f": -2,
-       "wind_max_kt": 0,
-       "precip_in": 0.0
-      },
-      "points": 5.0,
-      "summary": "Dry, cloudy high-pressure day. High 41 (a bit under consensus because the stratocumulus persists), low 32 (slightly above consensus because cloud likely limits cooling), light southerly wind of 8 kt, no precip."
+     "days": {
+      "2026-12-01": {
+       "forecast": {
+        "tmax_f": 41,
+        "tmin_f": 32,
+        "wind_max_kt": 8,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -3,
+        "tmin_f": 1,
+        "wind_max_kt": -2,
+        "precip_in": 0.0
+       },
+       "points": 5.0,
+       "summary": "Dry, cloudy high-pressure day. High 41 (a bit under consensus because the stratocumulus persists), low 32 (slightly above consensus because cloud likely limits cooling), light southerly wind of 8 kt, no precip."
+      }
      },
-     "next": {
-      "date": "2026-12-02",
+     "summary": {
+      "n_days": 1,
+      "total_points": 5.0,
+      "mean_points": 5.0,
+      "bias": {
+       "tmax_f": -3.0,
+       "tmin_f": 1.0,
+       "wind_max_kt": -2.0,
+       "precip_in": 0.0
+      },
+      "mae": {
+       "tmax_f": 3.0,
+       "tmin_f": 1.0,
+       "wind_max_kt": 2.0,
+       "precip_in": 0.0
+      },
+      "n_eff": {
+       "tmax_f": 1.0,
+       "tmin_f": 1.0,
+       "wind_max_kt": 1.0,
+       "precip_in": 1.0
+      }
+     },
+     "today": {
       "forecast": {
        "tmax_f": 53,
        "tmin_f": 29,
        "wind_max_kt": 11,
        "precip_in": 0.0
       },
-      "summary": "Dry high-pressure day: clear, light-wind night with the low a bit below consensus (29), then a sunny SW-flow afternoon slightly above consensus (53), wind 11 kt and no rain.",
-      "issued_at_utc": "2026-12-01T21:32:15+00:00",
-      "slot": "21Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 19,
+       "tmin_f": 1,
+       "wind_max_kt": 4,
+       "precip_in": 0.0
+      },
+      "points": 22.0,
+      "summary": "Dry high-pressure day: clear, light-wind night with the low a bit below consensus (29), then a sunny SW-flow afternoon slightly above consensus (53), wind 11 kt and no rain."
      }
     },
     "2350Z": {
@@ -703,6 +1125,45 @@
        "points": 5.4,
        "summary": "The high comes at 06Z ahead of a 07Z cold front, followed by windy NW cold advection. High, low and precip are at consensus. Wind is raised to 20 kt because post-frontal mixing on onshore NW flow usually beats the guidance here.",
        "hindcast": true
+      },
+      "2026-12-01": {
+       "forecast": {
+        "tmax_f": 42,
+        "tmin_f": 33,
+        "wind_max_kt": 9,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -2,
+        "tmin_f": 2,
+        "wind_max_kt": -1,
+        "precip_in": 0.0
+       },
+       "points": 4.5,
+       "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
+      }
+     },
+     "summary": {
+      "n_days": 1,
+      "total_points": 4.5,
+      "mean_points": 4.5,
+      "bias": {
+       "tmax_f": -2.0,
+       "tmin_f": 2.0,
+       "wind_max_kt": -1.0,
+       "precip_in": 0.0
+      },
+      "mae": {
+       "tmax_f": 2.0,
+       "tmin_f": 2.0,
+       "wind_max_kt": 1.0,
+       "precip_in": 0.0
+      },
+      "n_eff": {
+       "tmax_f": 1.0,
+       "tmin_f": 1.0,
+       "wind_max_kt": 1.0,
+       "precip_in": 1.0
       }
      },
      "summary_hindcast": {
@@ -730,198 +1191,171 @@
      },
      "today": {
       "forecast": {
-       "tmax_f": 42,
-       "tmin_f": 33,
-       "wind_max_kt": 9,
-       "precip_in": 0.0
-      },
-      "error": {
-       "tmax_f": -2,
-       "tmin_f": -1,
-       "wind_max_kt": 1,
-       "precip_in": 0.0
-      },
-      "points": 3.5,
-      "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
-     },
-     "next": {
-      "date": "2026-12-02",
-      "forecast": {
        "tmax_f": 53,
        "tmin_f": 30,
        "wind_max_kt": 11,
        "precip_in": 0.0
       },
-      "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain.",
-      "issued_at_utc": "2026-12-01T23:50:35+00:00",
-      "slot": "2350Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 19,
+       "tmin_f": 2,
+       "wind_max_kt": 4,
+       "precip_in": 0.0
+      },
+      "points": 23.0,
+      "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain."
      }
     }
+   }
+  }
+ },
+ "today": {
+  "date": "2026-12-02",
+  "status": "As of 12Z",
+  "forecasters": {
+   "Bigfut": {
+    "forecast": {
+     "tmax_f": 53,
+     "tmin_f": 29,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 19,
+     "tmin_f": 1,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 22.0,
+    "day": 2
    },
-   "next": {
-    "date": "2026-12-02",
+   "Wndigo": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 18,
+     "tmin_f": 5,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 25.5,
+    "day": 2
+   },
+   "Mothmn": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 18,
+     "tmin_f": 5,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 25.5,
+    "day": 2
+   },
+   "Cyclop": {
+    "forecast": {
+     "tmax_f": 53,
+     "tmin_f": 33,
+     "wind_max_kt": 13,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 19,
+     "tmin_f": 5,
+     "wind_max_kt": 6,
+     "precip_in": 0.0
+    },
+    "points": 27.0,
+    "day": 2
+   },
+   "Hodags": {
+    "forecast": {
+     "tmax_f": 53,
+     "tmin_f": 32,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 19,
+     "tmin_f": 4,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 25.5,
+    "day": 2
+   },
+   "Kraken": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 9,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 18,
+     "tmin_f": 5,
+     "wind_max_kt": 2,
+     "precip_in": 0.0
+    },
+    "points": 24.0,
+    "day": 2
+   },
+   "JerDvl": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 18,
+     "tmin_f": 5,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 25.5,
+    "day": 2
+   },
+   "Nessie": {
+    "forecast": {
+     "tmax_f": 52,
+     "tmin_f": 33,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 18,
+     "tmin_f": 5,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 25.0,
+    "day": 2
+   },
+   "Claude": {
     "forecast": {
      "tmax_f": 53,
      "tmin_f": 30,
      "wind_max_kt": 11,
      "precip_in": 0.0
     },
-    "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain.",
-    "issued_at_utc": "2026-12-01T23:50:35+00:00",
-    "slot": "2350Z",
-    "kind": "live"
-   }
-  }
- },
- "today": {
-  "date": "2026-12-01",
-  "status": "As of 12Z",
-  "forecasters": {
-   "Nessie": {
-    "forecast": {
-     "tmax_f": 43,
-     "tmin_f": 34,
-     "wind_max_kt": 8,
-     "precip_in": 0.0
-    },
     "error": {
-     "tmax_f": -1,
-     "tmin_f": 0,
-     "wind_max_kt": 0,
+     "tmax_f": 19,
+     "tmin_f": 2,
+     "wind_max_kt": 4,
      "precip_in": 0.0
     },
-    "points": 1.0,
-    "day": 1
-   },
-   "JerDvl": {
-    "forecast": {
-     "tmax_f": 42,
-     "tmin_f": 32,
-     "wind_max_kt": 9,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": -2,
-     "tmin_f": -2,
-     "wind_max_kt": 1,
-     "precip_in": 0.0
-    },
-    "points": 4.5,
-    "day": 1
-   },
-   "Hodags": {
-    "forecast": {
-     "tmax_f": 43,
-     "tmin_f": 32,
-     "wind_max_kt": 9,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": -1,
-     "tmin_f": -2,
-     "wind_max_kt": 1,
-     "precip_in": 0.0
-    },
-    "points": 3.5,
-    "day": 1
-   },
-   "Bigfut": {
-    "forecast": {
-     "tmax_f": 42,
-     "tmin_f": 31,
-     "wind_max_kt": 9,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": -2,
-     "tmin_f": -3,
-     "wind_max_kt": 1,
-     "precip_in": 0.0
-    },
-    "points": 5.5,
-    "day": 1
-   },
-   "Mothmn": {
-    "forecast": {
-     "tmax_f": 43,
-     "tmin_f": 31,
-     "wind_max_kt": 9,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": -1,
-     "tmin_f": -3,
-     "wind_max_kt": 1,
-     "precip_in": 0.0
-    },
-    "points": 4.5,
-    "day": 1
-   },
-   "Kraken": {
-    "forecast": {
-     "tmax_f": 46,
-     "tmin_f": 32,
-     "wind_max_kt": 6,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": 2,
-     "tmin_f": -2,
-     "wind_max_kt": -2,
-     "precip_in": 0.0
-    },
-    "points": 5.0,
-    "flag": "G",
-    "day": 1
-   },
-   "Cyclop": {
-    "forecast": {
-     "tmax_f": 43,
-     "tmin_f": 31,
-     "wind_max_kt": 10,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": -1,
-     "tmin_f": -3,
-     "wind_max_kt": 2,
-     "precip_in": 0.0
-    },
-    "points": 5.0,
-    "day": 1
-   },
-   "Wndigo": {
-    "forecast": {
-     "tmax_f": 44,
-     "tmin_f": 31,
-     "wind_max_kt": 10,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": 0,
-     "tmin_f": -3,
-     "wind_max_kt": 2,
-     "precip_in": 0.0
-    },
-    "points": 4.0,
-    "day": 1
-   },
-   "Claude": {
-    "forecast": {
-     "tmax_f": 42,
-     "tmin_f": 33,
-     "wind_max_kt": 9,
-     "precip_in": 0.0
-    },
-    "error": {
-     "tmax_f": -2,
-     "tmin_f": -1,
-     "wind_max_kt": 1,
-     "precip_in": 0.0
-    },
-    "points": 3.5,
-    "summary": "Quiet, overcast day under high pressure: high 42 (just below the 42.9 consensus for clouds), low 33 (above the cold consensus because the stratus holds; dry air allows some evening drop), wind 9, no rain."
+    "points": 23.0,
+    "summary": "High pressure gives a dry, sunny, mild day after a cold, clear night: low 30\u00b0F (a bit below consensus for radiational cooling in dry air), high 53\u00b0F (a bit above consensus for sun and SW flow), wind 11 kt as the southerly flow increases in the evening, no rain."
    }
   }
  }

@@ -1,6 +1,6 @@
 {
  "checks": [
-  "2026-12-01T13:00:32+00:00"
+  "2026-12-02T13:00:10+00:00"
  ],
  "stations": {
   "KMSP": {
@@ -3206,7 +3206,7 @@
         "penalty": 0,
         "points": 6.0,
         "cum_points": 6.0,
-        "rank": 117,
+        "rank": 478,
         "prev_rank": null
        }
       },
@@ -3230,7 +3230,7 @@
         "penalty": 0,
         "points": 7.5,
         "cum_points": 7.5,
-        "rank": 256,
+        "rank": 307,
         "prev_rank": null
        }
       },
@@ -3254,7 +3254,7 @@
         "penalty": 0,
         "points": 8.5,
         "cum_points": 8.5,
-        "rank": 376,
+        "rank": 162,
         "prev_rank": null
        }
       },
@@ -3278,7 +3278,7 @@
         "penalty": 0,
         "points": 8.5,
         "cum_points": 8.5,
-        "rank": 376,
+        "rank": 162,
         "prev_rank": null
        }
       },
@@ -3302,7 +3302,7 @@
         "penalty": 0,
         "points": 9.5,
         "cum_points": 9.5,
-        "rank": 486,
+        "rank": 74,
         "prev_rank": null
        }
       },
@@ -3326,7 +3326,7 @@
         "penalty": 0,
         "points": 10.0,
         "cum_points": 10.0,
-        "rank": 524,
+        "rank": 478,
         "prev_rank": null
        }
       },
@@ -3350,7 +3350,7 @@
         "penalty": 0,
         "points": 10.0,
         "cum_points": 10.0,
-        "rank": 524,
+        "rank": 14,
         "prev_rank": null
        }
       },
@@ -3374,8 +3374,209 @@
         "penalty": 0,
         "points": 11.0,
         "cum_points": 11.0,
-        "rank": 672,
+        "rank": 1,
         "prev_rank": null
+       }
+      }
+     }
+    },
+    "2026-12-02": {
+     "day": 2,
+     "year": "26-27",
+     "status": "As of 12Z",
+     "final": false,
+     "fetched_at_utc": "2026-12-02T13:00:10+00:00",
+     "forecasters": {
+      "Bigfut": {
+       "forecast": {
+        "tmax_f": 53,
+        "tmin_f": 29,
+        "wind_max_kt": 11,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 19,
+         "tmin_f": 1,
+         "wind_max_kt": 3.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 23.0,
+        "cum_points": 25.5,
+        "rank": 64,
+        "prev_rank": 162
+       }
+      },
+      "Wndigo": {
+       "forecast": {
+        "tmax_f": 52,
+        "tmin_f": 33,
+        "wind_max_kt": 12,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 18,
+         "tmin_f": 5,
+         "wind_max_kt": 3.5,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 26.5,
+        "cum_points": 26.5,
+        "rank": 112,
+        "prev_rank": 1
+       }
+      },
+      "Mothmn": {
+       "forecast": {
+        "tmax_f": 52,
+        "tmin_f": 33,
+        "wind_max_kt": 12,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 18,
+         "tmin_f": 5,
+         "wind_max_kt": 3.5,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 26.5,
+        "cum_points": 28.0,
+        "rank": 235,
+        "prev_rank": 74
+       }
+      },
+      "Cyclop": {
+       "forecast": {
+        "tmax_f": 53,
+        "tmin_f": 33,
+        "wind_max_kt": 13,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 19,
+         "tmin_f": 5,
+         "wind_max_kt": 4.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 28.0,
+        "cum_points": 29.0,
+        "rank": 348,
+        "prev_rank": 14
+       }
+      },
+      "Hodags": {
+       "forecast": {
+        "tmax_f": 53,
+        "tmin_f": 32,
+        "wind_max_kt": 12,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 19,
+         "tmin_f": 4,
+         "wind_max_kt": 3.5,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 26.5,
+        "cum_points": 29.0,
+        "rank": 348,
+        "prev_rank": 162
+       }
+      },
+      "Kraken": {
+       "forecast": {
+        "tmax_f": 52,
+        "tmin_f": 33,
+        "wind_max_kt": 9,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 1,
+       "official": {
+        "error": {
+         "tmax_f": 18,
+         "tmin_f": 5,
+         "wind_max_kt": 2.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 25.0,
+        "cum_points": 30.0,
+        "rank": 458,
+        "prev_rank": 478
+       }
+      },
+      "JerDvl": {
+       "forecast": {
+        "tmax_f": 52,
+        "tmin_f": 33,
+        "wind_max_kt": 12,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 18,
+         "tmin_f": 5,
+         "wind_max_kt": 3.5,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 26.5,
+        "cum_points": 30.0,
+        "rank": 458,
+        "prev_rank": 307
+       }
+      },
+      "Nessie": {
+       "forecast": {
+        "tmax_f": 52,
+        "tmin_f": 33,
+        "wind_max_kt": 11,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 18,
+         "tmin_f": 5,
+         "wind_max_kt": 3.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 26.0,
+        "cum_points": 31.0,
+        "rank": 537,
+        "prev_rank": 478
        }
       }
      }
@@ -3383,8 +3584,8 @@
    },
    "year": "26-27",
    "school": "csu",
-   "done_for": "2026-12-01"
+   "done_for": "2026-12-02"
   }
  },
- "generated_at_utc": "2026-12-01T13:00:32+00:00"
+ "generated_at_utc": "2026-12-02T13:00:10+00:00"
 }
