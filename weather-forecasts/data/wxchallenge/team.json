@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-03T17:00:09+00:00",
- "generated_at_utc": "2026-12-03T21:02:25+00:00",
+ "generated_at_utc": "2026-12-03T21:03:51+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1030,6 +1030,19 @@
       },
       "points": 5.0,
       "summary": "Mild, dry southwest-flow day under thin high cloud. I put the high 2\u00b0F above consensus because the models are running cold, the low near the three-model mean on a breezy cloudy night, wind at consensus and no rain."
+     },
+     "next": {
+      "date": "2026-12-04",
+      "forecast": {
+       "tmax_f": 59,
+       "tmin_f": 43,
+       "wind_max_kt": 20,
+       "precip_in": 0.2
+      },
+      "summary": "Warm, breezy, rainy day: low 43\u00b0F around 08Z before the warm air arrives, high 59\u00b0F late in the evening, southeast wind about 20 kt, and 0.20\" of rain, near the median of the guidance.",
+      "issued_at_utc": "2026-12-03T21:03:19+00:00",
+      "slot": "21Z",
+      "kind": "live"
      }
     },
     "2350Z": {
@@ -1423,14 +1436,14 @@
    "next": {
     "date": "2026-12-04",
     "forecast": {
-     "tmax_f": 48,
-     "tmin_f": 38,
-     "wind_max_kt": 10,
-     "precip_in": 0.0
+     "tmax_f": 59,
+     "tmin_f": 43,
+     "wind_max_kt": 20,
+     "precip_in": 0.2
     },
-    "summary": "The brief covers 12-03, not my day, so this is an estimate from its last hour (about 44\u00b0F, near-saturated, light wind at 06Z Dec 4) plus climatology: a mild, cloudy, quiet day. High 48, low 38, wind 10 kt, no precip. Low confidence.",
-    "issued_at_utc": "2026-12-03T20:18:53+00:00",
-    "slot": "18Z",
+    "summary": "Warm, breezy, rainy day: low 43\u00b0F around 08Z before the warm air arrives, high 59\u00b0F late in the evening, southeast wind about 20 kt, and 0.20\" of rain, near the median of the guidance.",
+    "issued_at_utc": "2026-12-03T21:03:19+00:00",
+    "slot": "21Z",
     "kind": "live"
    }
   }
