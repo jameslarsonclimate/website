@@ -10210,8 +10210,101 @@
     "missing": {},
     "attempts": 1,
     "complete": true
+   },
+   "2026-12-02": {
+    "date": "2026-12-02",
+    "day_hours_utc": [
+     "2026-12-02T13:00",
+     "2026-12-02T21:00"
+    ],
+    "night_hours_utc": [
+     "2026-12-02T06:00",
+     "2026-12-02T12:00"
+    ],
+    "obs": {
+     "day_pct": null,
+     "night_pct": null,
+     "metar_night_pct": null,
+     "goes_day_pct": 3.5,
+     "goes_night_pct": 30.2
+    },
+    "models": {
+     "IFS": {
+      "init_time_utc": "2026-12-01T12",
+      "day_pct": 16.7,
+      "night_pct": 12.5,
+      "day_err": null,
+      "night_err": null
+     },
+     "IFS_HRES": {
+      "init_time_utc": "2026-12-01T12",
+      "day_pct": 11.2,
+      "night_pct": 4.4,
+      "day_err": null,
+      "night_err": null
+     },
+     "GFS": {
+      "init_time_utc": "2026-12-01T18",
+      "day_pct": 8.9,
+      "night_pct": 1.4,
+      "day_err": null,
+      "night_err": null
+     },
+     "GFS_MOS": {
+      "init_time_utc": "2026-12-01T18",
+      "day_pct": 0.0,
+      "night_pct": 0.0,
+      "day_err": null,
+      "night_err": null
+     },
+     "NBM": {
+      "init_time_utc": "2026-12-01T22",
+      "day_pct": 13.7,
+      "night_pct": 11.0,
+      "day_err": null,
+      "night_err": null
+     },
+     "ENS": {
+      "init_time_utc": "2026-12-01T12",
+      "day_pct": 17.6,
+      "night_pct": 9.0,
+      "day_err": null,
+      "night_err": null
+     },
+     "GEFS": {
+      "init_time_utc": "2026-12-01T12",
+      "day_pct": 5.5,
+      "night_pct": 19.5,
+      "day_err": null,
+      "night_err": null
+     },
+     "HRRR": {
+      "init_time_utc": "2026-12-01T18",
+      "day_pct": 17.7,
+      "night_pct": 1.9,
+      "day_err": null,
+      "night_err": null
+     },
+     "RRFS": {
+      "init_time_utc": "2026-12-01T18",
+      "day_pct": 6.2,
+      "night_pct": 3.1,
+      "day_err": null,
+      "night_err": null
+     },
+     "USL": {
+      "init_time_utc": "2026-12-01T22",
+      "day_pct": 3.6,
+      "night_pct": 22.4,
+      "day_err": null,
+      "night_err": null
+     }
+    },
+    "missing": {},
+    "attempts": 1,
+    "complete": false
    }
   }
  },
- "generated_at_utc": "2026-12-02T13:43:08+00:00"
+ "generated_at_utc": "2026-12-03T20:17:14+00:00"
 }
