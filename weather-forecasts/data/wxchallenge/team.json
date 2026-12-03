@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-03T17:00:09+00:00",
- "generated_at_utc": "2026-12-03T20:16:43+00:00",
+ "generated_at_utc": "2026-12-03T20:25:59+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -927,16 +927,32 @@
        "precip_in": 2.0
       }
      },
-     "next": {
-      "date": "2026-12-03",
+     "today": {
       "forecast": {
        "tmax_f": 59,
        "tmin_f": 41,
        "wind_max_kt": 14,
        "precip_in": 0.0
       },
-      "summary": "Dry, mild southwest warm-advection day. High 59, slightly above consensus because the models are running cold today, though overcast limits the bump. Low 41 at consensus with a breezy, cloudy night. Wind 14 kt with gusts near 20. No rain.",
-      "issued_at_utc": "2026-12-02T18:02:16+00:00",
+      "error": {
+       "tmax_f": 0,
+       "tmin_f": -4,
+       "wind_max_kt": 2,
+       "precip_in": 0.0
+      },
+      "points": 5.0,
+      "summary": "Dry, mild southwest warm-advection day. High 59, slightly above consensus because the models are running cold today, though overcast limits the bump. Low 41 at consensus with a breezy, cloudy night. Wind 14 kt with gusts near 20. No rain."
+     },
+     "next": {
+      "date": "2026-12-04",
+      "forecast": {
+       "tmax_f": 48,
+       "tmin_f": 38,
+       "wind_max_kt": 10,
+       "precip_in": 0.0
+      },
+      "summary": "The brief covers 12-03, not my day, so this is an estimate from its last hour (about 44\u00b0F, near-saturated, light wind at 06Z Dec 4) plus climatology: a mild, cloudy, quiet day. High 48, low 38, wind 10 kt, no precip. Low confidence.",
+      "issued_at_utc": "2026-12-03T20:18:53+00:00",
       "slot": "18Z",
       "kind": "live"
      }
@@ -999,18 +1015,21 @@
        "precip_in": 2.0
       }
      },
-     "next": {
-      "date": "2026-12-03",
+     "today": {
       "forecast": {
        "tmax_f": 60,
        "tmin_f": 42,
        "wind_max_kt": 14,
        "precip_in": 0.0
       },
-      "summary": "Mild, dry southwest-flow day under thin high cloud. I put the high 2\u00b0F above consensus because the models are running cold, the low near the three-model mean on a breezy cloudy night, wind at consensus and no rain.",
-      "issued_at_utc": "2026-12-02T21:07:55+00:00",
-      "slot": "21Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 1,
+       "tmin_f": -3,
+       "wind_max_kt": 2,
+       "precip_in": 0.0
+      },
+      "points": 5.0,
+      "summary": "Mild, dry southwest-flow day under thin high cloud. I put the high 2\u00b0F above consensus because the models are running cold, the low near the three-model mean on a breezy cloudy night, wind at consensus and no rain."
      }
     },
     "2350Z": {
@@ -1383,35 +1402,190 @@
        "precip_in": 15.76
       }
      },
-     "next": {
-      "date": "2026-12-03",
+     "today": {
       "forecast": {
        "tmax_f": 60,
        "tmin_f": 43,
        "wind_max_kt": 14,
        "precip_in": 0.0
       },
-      "summary": "Dry, mild southwest-flow day under thin cirrus. I nudge the high (60\u00b0F) and low (43\u00b0F) above consensus because the guidance ran cold today and is cooling too fast this evening. Wind stays at consensus (14 kt) and precip is 0.00\".",
-      "issued_at_utc": "2026-12-02T23:50:36+00:00",
-      "slot": "2350Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 1,
+       "tmin_f": -2,
+       "wind_max_kt": 2,
+       "precip_in": 0.0
+      },
+      "points": 4.0,
+      "summary": "Dry, mild southwest-flow day under thin cirrus. I nudge the high (60\u00b0F) and low (43\u00b0F) above consensus because the guidance ran cold today and is cooling too fast this evening. Wind stays at consensus (14 kt) and precip is 0.00\"."
      }
     }
    },
    "next": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
+    "forecast": {
+     "tmax_f": 48,
+     "tmin_f": 38,
+     "wind_max_kt": 10,
+     "precip_in": 0.0
+    },
+    "summary": "The brief covers 12-03, not my day, so this is an estimate from its last hour (about 44\u00b0F, near-saturated, light wind at 06Z Dec 4) plus climatology: a mild, cloudy, quiet day. High 48, low 38, wind 10 kt, no precip. Low confidence.",
+    "issued_at_utc": "2026-12-03T20:18:53+00:00",
+    "slot": "18Z",
+    "kind": "live"
+   }
+  }
+ },
+ "today": {
+  "date": "2026-12-03",
+  "status": "As of 16Z",
+  "forecasters": {
+   "Bigfut": {
+    "forecast": {
+     "tmax_f": 58,
+     "tmin_f": 41,
+     "wind_max_kt": 16,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": -4,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 7.0,
+    "day": 3
+   },
+   "Hodags": {
+    "forecast": {
+     "tmax_f": 59,
+     "tmin_f": 43,
+     "wind_max_kt": 14,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 0,
+     "tmin_f": -2,
+     "wind_max_kt": 2,
+     "precip_in": 0.0
+    },
+    "points": 3.0,
+    "day": 3
+   },
+   "Wndigo": {
+    "forecast": {
+     "tmax_f": 59,
+     "tmin_f": 42,
+     "wind_max_kt": 15,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 0,
+     "tmin_f": -3,
+     "wind_max_kt": 3,
+     "precip_in": 0.0
+    },
+    "points": 4.5,
+    "day": 3
+   },
+   "Cyclop": {
+    "forecast": {
+     "tmax_f": 61,
+     "tmin_f": 42,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 2,
+     "tmin_f": -3,
+     "wind_max_kt": -1,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "flag": "G",
+    "day": 3
+   },
+   "Mothmn": {
+    "forecast": {
+     "tmax_f": 58,
+     "tmin_f": 41,
+     "wind_max_kt": 14,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": -4,
+     "wind_max_kt": 2,
+     "precip_in": 0.0
+    },
+    "points": 6.0,
+    "day": 3
+   },
+   "JerDvl": {
+    "forecast": {
+     "tmax_f": 58,
+     "tmin_f": 42,
+     "wind_max_kt": 15,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": -3,
+     "wind_max_kt": 3,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "day": 3
+   },
+   "Nessie": {
+    "forecast": {
+     "tmax_f": 58,
+     "tmin_f": 42,
+     "wind_max_kt": 17,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -1,
+     "tmin_f": -3,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 6.5,
+    "day": 3
+   },
+   "Kraken": {
+    "forecast": {
+     "tmax_f": 61,
+     "tmin_f": 42,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 2,
+     "tmin_f": -3,
+     "wind_max_kt": -1,
+     "precip_in": 0.0
+    },
+    "points": 10.5,
+    "penalty": 5,
+    "flag": "G",
+    "day": 3
+   },
+   "Claude": {
     "forecast": {
      "tmax_f": 60,
      "tmin_f": 43,
      "wind_max_kt": 14,
      "precip_in": 0.0
     },
-    "summary": "Dry, mild southwest-flow day under thin cirrus. I nudge the high (60\u00b0F) and low (43\u00b0F) above consensus because the guidance ran cold today and is cooling too fast this evening. Wind stays at consensus (14 kt) and precip is 0.00\".",
-    "issued_at_utc": "2026-12-02T23:50:36+00:00",
-    "slot": "2350Z",
-    "kind": "live"
+    "error": {
+     "tmax_f": 1,
+     "tmin_f": -2,
+     "wind_max_kt": 2,
+     "precip_in": 0.0
+    },
+    "points": 4.0,
+    "summary": "Dry, mild southwest-flow day under thin cirrus. I nudge the high (60\u00b0F) and low (43\u00b0F) above consensus because the guidance ran cold today and is cooling too fast this evening. Wind stays at consensus (14 kt) and precip is 0.00\"."
    }
   }
- },
- "today": null
+ }
 }
