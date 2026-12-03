@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-03T20:18:56+00:00",
+  "generated_at_utc": "2026-12-03T20:58:14+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -51,18 +51,18 @@
       "wind_window": "LST"
     },
     "RRFS": {
-      "tmax_f": 55.4,
-      "tmin_f": 43.9,
-      "wind_max_kt": 17.8,
-      "precip_in": 0.14,
-      "init_time_utc": "2026-12-03T12",
+      "tmax_f": 57.0,
+      "tmin_f": 44.5,
+      "wind_max_kt": 13.4,
+      "precip_in": 0.04,
+      "init_time_utc": "2026-12-03T18",
       "valid_range_utc": [
         "2026-12-04T06",
         "2026-12-05T06"
       ],
       "n_steps": 25,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 17.8,
+      "wind_max_kt_06z": 13.4,
       "wind_window_utc": [
         "2026-12-04T05",
         "2026-12-05T05"
@@ -161,7 +161,7 @@
       ]
     },
     "NBM": {
-      "tmax_f": 58.0,
+      "tmax_f": 59.0,
       "tmin_f": 43.0,
       "wind_max_kt": 17.0,
       "wind_max_kt_06z": 17.0,
@@ -170,25 +170,25 @@
         "2026-12-04T05",
         "2026-12-05T05"
       ],
-      "precip_in": 0.07,
-      "pop06_max_pct": 87,
+      "precip_in": 0.06,
+      "pop06_max_pct": 89,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.04,
-          "12-18": 0.87,
-          "18-00": 0.71,
-          "00-06": 0.27
+          "06-12": 0.1,
+          "12-18": 0.89,
+          "18-00": 0.72,
+          "00-06": 0.21
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.87,
-          0.974
+          0.89,
+          0.978
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-03T18",
+      "init_time_utc": "2026-12-03T20",
       "valid_range_utc": [
         "2026-12-04T06",
         "2026-12-05T06"
@@ -802,9 +802,9 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.14,
-      "precip_mean_in": 0.14,
-      "init_time_utc": "2026-12-03T12",
+      "precip_in": 0.12,
+      "precip_mean_in": 0.12,
+      "init_time_utc": "2026-12-03T18",
       "valid_range_utc": [
         "2026-12-04T06",
         "2026-12-05T06"
@@ -826,55 +826,55 @@
         "n_members": 14,
         "stats": {
           "precip_in": {
-            "mean": 0.142,
-            "std": 0.066,
-            "p0": 0.017,
-            "p10": 0.073,
-            "p25": 0.108,
-            "p50": 0.144,
+            "mean": 0.122,
+            "std": 0.055,
+            "p0": 0.039,
+            "p10": 0.047,
+            "p25": 0.092,
+            "p50": 0.125,
             "p75": 0.153,
-            "p90": 0.247,
-            "p100": 0.258
+            "p90": 0.165,
+            "p100": 0.251
           },
           "precip_prob": {
             "0.01": 1.0,
-            "0.10": 0.786,
-            "0.25": 0.143,
+            "0.10": 0.714,
+            "0.25": 0.071,
             "0.50": 0.0
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
+            0.039,
+            0.044,
+            0.101,
+            0.089,
+            0.054,
+            0.162,
+            0.166,
             0.143,
             0.108,
             0.145,
             0.155,
             0.108,
             0.251,
-            0.147,
-            0.148,
-            0.017,
-            0.066,
-            0.089,
-            0.121,
-            0.258,
-            0.237
+            0.147
           ]
         }
       }
@@ -911,9 +911,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 57.8,
-      "tmin_f": 42.6,
-      "wind_max_kt": 21.9,
+      "tmax_f": 58.1,
+      "tmin_f": 42.7,
+      "wind_max_kt": 21.7,
       "precip_in": 0.24,
       "method": {
         "tmax_f": {
@@ -1025,7 +1025,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-03T20:18:56+00:00",
+    "checked_at_utc": "2026-12-03T20:58:14+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1054,6 +1054,13 @@
         "wind_max_kt": 17.8,
         "precip_in": 0.14,
         "init_time_utc": "2026-12-03T12"
+      },
+      "18": {
+        "tmax_f": 57.0,
+        "tmin_f": 44.5,
+        "wind_max_kt": 13.4,
+        "precip_in": 0.04,
+        "init_time_utc": "2026-12-03T18"
       }
     },
     "GFS": {
@@ -1090,6 +1097,13 @@
         "wind_max_kt": null,
         "precip_in": 0.14,
         "init_time_utc": "2026-12-03T12"
+      },
+      "18": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
+        "precip_in": 0.12,
+        "init_time_utc": "2026-12-03T18"
       }
     },
     "IFS": {
