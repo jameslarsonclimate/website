@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-04T13:03:51+00:00",
- "generated_at_utc": "2026-12-04T21:36:00+00:00",
+ "generated_at_utc": "2026-12-05T03:04:14+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1106,12 +1106,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": -3,
+       "tmax_f": -7,
        "tmin_f": -4,
-       "wind_max_kt": 0,
-       "precip_in": 0.0
+       "wind_max_kt": -5,
+       "precip_in": -0.06
       },
-      "points": 7.0,
+      "points": 15.9,
       "summary": "The brief covers 12-03, not my day, so this is an estimate from its last hour (about 44\u00b0F, near-saturated, light wind at 06Z Dec 4) plus climatology: a mild, cloudy, quiet day. High 48, low 38, wind 10 kt, no precip. Low confidence."
      },
      "next": {
@@ -1210,12 +1210,12 @@
        "precip_in": 0.2
       },
       "error": {
-       "tmax_f": 8,
+       "tmax_f": 4,
        "tmin_f": 1,
-       "wind_max_kt": 10,
-       "precip_in": 0.2
+       "wind_max_kt": 5,
+       "precip_in": 0.14
       },
-      "points": 21.0,
+      "points": 12.1,
       "summary": "Warm, breezy, rainy day: low 43\u00b0F around 08Z before the warm air arrives, high 59\u00b0F late in the evening, southeast wind about 20 kt, and 0.20\" of rain, near the median of the guidance."
      },
      "next": {
@@ -1647,12 +1647,12 @@
      "precip_in": 0.18
     },
     "error": {
-     "tmax_f": 8,
+     "tmax_f": 4,
      "tmin_f": 1,
-     "wind_max_kt": 12,
-     "precip_in": 0.18
+     "wind_max_kt": 7,
+     "precip_in": 0.12
     },
-    "points": 21.4,
+    "points": 12.5,
     "day": 4
    },
    "Wndigo": {
@@ -1663,12 +1663,12 @@
      "precip_in": 0.2
     },
     "error": {
-     "tmax_f": 8,
+     "tmax_f": 4,
      "tmin_f": 2,
-     "wind_max_kt": 13,
-     "precip_in": 0.2
+     "wind_max_kt": 8,
+     "precip_in": 0.14
     },
-    "points": 23.5,
+    "points": 14.6,
     "day": 4
    },
    "Hodags": {
@@ -1679,12 +1679,12 @@
      "precip_in": 0.22
     },
     "error": {
-     "tmax_f": 7,
+     "tmax_f": 3,
      "tmin_f": 2,
-     "wind_max_kt": 15,
-     "precip_in": 0.22
+     "wind_max_kt": 10,
+     "precip_in": 0.16
     },
-    "points": 24.1,
+    "points": 15.2,
     "day": 4
    },
    "JerDvl": {
@@ -1695,12 +1695,12 @@
      "precip_in": 0.21
     },
     "error": {
-     "tmax_f": 8,
+     "tmax_f": 4,
      "tmin_f": 1,
-     "wind_max_kt": 12,
-     "precip_in": 0.21
+     "wind_max_kt": 7,
+     "precip_in": 0.15
     },
-    "points": 22.3,
+    "points": 13.4,
     "day": 4
    },
    "Mothmn": {
@@ -1711,12 +1711,12 @@
      "precip_in": 0.24
     },
     "error": {
-     "tmax_f": 7,
+     "tmax_f": 3,
      "tmin_f": 3,
-     "wind_max_kt": 11,
-     "precip_in": 0.24
+     "wind_max_kt": 6,
+     "precip_in": 0.18
     },
-    "points": 23.7,
+    "points": 14.8,
     "day": 4
    },
    "Cyclop": {
@@ -1727,12 +1727,12 @@
      "precip_in": 0.24
     },
     "error": {
-     "tmax_f": 8,
+     "tmax_f": 4,
      "tmin_f": 3,
-     "wind_max_kt": 15,
-     "precip_in": 0.24
+     "wind_max_kt": 10,
+     "precip_in": 0.18
     },
-    "points": 26.7,
+    "points": 17.8,
     "day": 4
    },
    "Nessie": {
@@ -1743,12 +1743,12 @@
      "precip_in": 0.11
     },
     "error": {
-     "tmax_f": 8,
+     "tmax_f": 4,
      "tmin_f": 3,
-     "wind_max_kt": 15,
-     "precip_in": 0.11
+     "wind_max_kt": 10,
+     "precip_in": 0.05
     },
-    "points": 22.8,
+    "points": 13.9,
     "day": 4
    },
    "Kraken": {
@@ -1759,12 +1759,12 @@
      "precip_in": 0.22
     },
     "error": {
-     "tmax_f": 7,
+     "tmax_f": 3,
      "tmin_f": 0,
-     "wind_max_kt": 8,
-     "precip_in": 0.22
+     "wind_max_kt": 3,
+     "precip_in": 0.16
     },
-    "points": 23.6,
+    "points": 14.7,
     "penalty": 5,
     "flag": "G",
     "day": 4
@@ -1777,12 +1777,12 @@
      "precip_in": 0.2
     },
     "error": {
-     "tmax_f": 8,
+     "tmax_f": 4,
      "tmin_f": 1,
-     "wind_max_kt": 10,
-     "precip_in": 0.2
+     "wind_max_kt": 5,
+     "precip_in": 0.14
     },
-    "points": 21.0,
+    "points": 12.1,
     "summary": "Warm, breezy, rainy day: low 43\u00b0F around 08Z before the warm air arrives, high 59\u00b0F late in the evening, southeast wind about 20 kt, and 0.20\" of rain, near the median of the guidance."
    }
   }
