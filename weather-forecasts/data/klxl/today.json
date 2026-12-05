@@ -1,19 +1,19 @@
 {
   "date": "2026-12-04",
-  "through_utc": "2026-12-04T12:15",
+  "through_utc": "2026-12-04T14:15",
   "obs": {
     "high": 41.0,
     "low": 37.4,
     "wind": 7,
-    "precip": 0.0,
-    "n_obs": 6
+    "precip": 0.01,
+    "n_obs": 8
   },
   "models": {
     "HRRR": {
       "init_time_utc": "2026-12-03T18",
-      "n": 6,
-      "temp_bias": -3.2,
-      "temp_mae": 3.2,
+      "n": 8,
+      "temp_bias": -2.2,
+      "temp_mae": 2.6,
       "high_fcst": 39.5,
       "high_at": "2026-12-04T18:00",
       "high_source": "daily",
@@ -24,15 +24,15 @@
       "low_source": "daily",
       "low_err": -3.2,
       "low_pending": false,
-      "wind_bias": 4.5,
-      "precip_so_far": 0.08,
-      "precip_err": 0.08
+      "wind_bias": 5.1,
+      "precip_so_far": 0.1,
+      "precip_err": 0.09
     },
     "RRFS": {
       "init_time_utc": "2026-12-03T18",
-      "n": 6,
-      "temp_bias": -1.4,
-      "temp_mae": 1.4,
+      "n": 8,
+      "temp_bias": -0.6,
+      "temp_mae": 1.5,
       "high_fcst": 41.9,
       "high_at": "2026-12-04T19:00",
       "high_source": "daily",
@@ -43,15 +43,15 @@
       "low_source": "daily",
       "low_err": 0.8,
       "low_pending": false,
-      "wind_bias": 4.8,
-      "precip_so_far": 0.02,
-      "precip_err": 0.02
+      "wind_bias": 5.6,
+      "precip_so_far": 0.04,
+      "precip_err": 0.03
     },
     "IFS": {
       "init_time_utc": "2026-12-03T12",
-      "n": 6,
-      "temp_bias": -4.1,
-      "temp_mae": 4.1,
+      "n": 8,
+      "temp_bias": -3.3,
+      "temp_mae": 3.3,
       "high_fcst": 37.8,
       "high_at": "2026-12-04T06:00",
       "high_source": "daily",
@@ -62,15 +62,15 @@
       "low_source": "daily",
       "low_err": -5.9,
       "low_pending": true,
-      "wind_bias": 3.6,
-      "precip_so_far": 0.03,
-      "precip_err": 0.03
+      "wind_bias": 4.3,
+      "precip_so_far": 0.07,
+      "precip_err": 0.06
     },
     "IFS_HRES": {
       "init_time_utc": "2026-12-03T12",
-      "n": 6,
-      "temp_bias": -4.0,
-      "temp_mae": 4.0,
+      "n": 8,
+      "temp_bias": -3.3,
+      "temp_mae": 3.3,
       "high_fcst": 37.9,
       "high_at": "2026-12-04T19:00",
       "high_source": "daily",
@@ -81,15 +81,15 @@
       "low_source": "daily",
       "low_err": -5.8,
       "low_pending": true,
-      "wind_bias": 3.5,
-      "precip_so_far": 0.04,
-      "precip_err": 0.04
+      "wind_bias": 4.1,
+      "precip_so_far": 0.08,
+      "precip_err": 0.07
     },
     "GFS": {
       "init_time_utc": "2026-12-03T12",
-      "n": 6,
-      "temp_bias": -2.0,
-      "temp_mae": 2.0,
+      "n": 8,
+      "temp_bias": -1.4,
+      "temp_mae": 1.6,
       "high_fcst": 39.3,
       "high_at": "2026-12-04T06:00",
       "high_source": "daily",
@@ -100,15 +100,15 @@
       "low_source": "daily",
       "low_err": -4.5,
       "low_pending": true,
-      "wind_bias": 4.9,
-      "precip_so_far": 0.08,
-      "precip_err": 0.08
+      "wind_bias": 5.8,
+      "precip_so_far": 0.18,
+      "precip_err": 0.17
     },
     "GFS_MOS": {
       "init_time_utc": "2026-12-03T12",
-      "n": 6,
-      "temp_bias": -5.9,
-      "temp_mae": 5.9,
+      "n": 8,
+      "temp_bias": -4.8,
+      "temp_mae": 4.8,
       "high_fcst": 40.0,
       "high_at": "2026-12-04T21:00",
       "high_source": "daily",
@@ -119,13 +119,13 @@
       "low_source": "daily",
       "low_err": -6.4,
       "low_pending": false,
-      "wind_bias": 1.0
+      "wind_bias": 1.6
     },
     "NBM": {
       "init_time_utc": "2026-12-03T20",
-      "n": 6,
-      "temp_bias": -3.1,
-      "temp_mae": 3.1,
+      "n": 8,
+      "temp_bias": -2.2,
+      "temp_mae": 2.5,
       "high_fcst": 40.0,
       "high_at": "2026-12-04T21:00",
       "high_source": "daily",
@@ -136,13 +136,13 @@
       "low_source": "daily",
       "low_err": -4.4,
       "low_pending": true,
-      "wind_bias": 2.0
+      "wind_bias": 2.9
     },
     "ENS": {
       "init_time_utc": "2026-12-03T06",
-      "n": 6,
-      "temp_bias": -4.3,
-      "temp_mae": 4.3,
+      "n": 8,
+      "temp_bias": -3.5,
+      "temp_mae": 3.5,
       "high_fcst": 37.8,
       "high_at": "2026-12-04T19:00",
       "high_source": "daily",
@@ -153,15 +153,15 @@
       "low_source": "daily",
       "low_err": -5.2,
       "low_pending": true,
-      "wind_bias": 4.2,
-      "precip_so_far": 0.03,
-      "precip_err": 0.03
+      "wind_bias": 4.9,
+      "precip_so_far": 0.06,
+      "precip_err": 0.05
     },
     "GEFS": {
       "init_time_utc": "2026-12-03T12",
-      "n": 6,
-      "temp_bias": -2.8,
-      "temp_mae": 2.8,
+      "n": 8,
+      "temp_bias": -2.0,
+      "temp_mae": 2.1,
       "high_fcst": 39.1,
       "high_at": "2026-12-04T21:00",
       "high_source": "daily",
@@ -172,11 +172,11 @@
       "low_source": "daily",
       "low_err": -4.3,
       "low_pending": true,
-      "wind_bias": 6.0,
-      "precip_so_far": 0.04,
-      "precip_err": 0.04
+      "wind_bias": 6.7,
+      "precip_so_far": 0.08,
+      "precip_err": 0.07
     }
   },
   "station": "KLXL",
-  "generated_at_utc": "2026-12-04T12:15:59+00:00"
+  "generated_at_utc": "2026-12-04T14:26:44+00:00"
 }

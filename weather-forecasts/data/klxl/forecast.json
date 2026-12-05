@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-04T12:15:59+00:00",
+  "generated_at_utc": "2026-12-04T14:26:44+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -32,35 +32,37 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 38.1,
-      "tmin_f": 32.0,
-      "wind_max_kt": 9.7,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-04T00",
+      "tmax_f": 40.9,
+      "tmin_f": 37.5,
+      "wind_max_kt": 8.4,
+      "precip_in": 0.02,
+      "init_time_utc": "2026-12-04T12",
       "valid_range_utc": [
         "2026-12-05 06:00:00",
-        "2026-12-06 00:00:00"
+        "2026-12-06 06:00:00"
       ],
-      "n_steps": 19,
-      "temp_source": "instantaneous 2 m T",
-      "partial_window": true,
-      "note": "00Z HRRR stops at f48: window truncated; newest cycle unavailable, used previous"
+      "n_steps": 25,
+      "temp_source": "instantaneous 2 m T"
     },
     "RRFS": {
-      "tmax_f": null,
-      "tmin_f": null,
-      "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
-      "error": "Processing failed: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
+      "tmax_f": 39.7,
+      "tmin_f": 35.8,
+      "wind_max_kt": 8.2,
+      "precip_in": 0.06,
+      "init_time_utc": "2026-12-04T06",
+      "valid_range_utc": [
+        "2026-12-05 06:00:00",
+        "2026-12-06 06:00:00"
+      ],
+      "n_steps": 25,
+      "temp_source": "2 m T + interval max/min fields"
     },
     "IFS": {
-      "tmax_f": 39.5,
-      "tmin_f": 30.4,
-      "wind_max_kt": 6.4,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-04T00",
+      "tmax_f": 38.7,
+      "tmin_f": 30.2,
+      "wind_max_kt": 6.2,
+      "precip_in": 0.01,
+      "init_time_utc": "2026-12-04T06",
       "valid_range_utc": [
         "2026-12-05 06:00:00",
         "2026-12-06 06:00:00"
@@ -84,7 +86,7 @@
     },
     "GFS": {
       "tmax_f": 41.7,
-      "tmin_f": 32.9,
+      "tmin_f": 32.4,
       "wind_max_kt": 8.3,
       "precip_in": 0.0,
       "init_time_utc": "2026-12-04T06",
@@ -93,8 +95,7 @@
         "2026-12-06 06:00:00"
       ],
       "n_steps": 9,
-      "temp_source": "instantaneous 2 m T",
-      "note": "TMAX/TMIN unavailable (RuntimeError: Processing failed: (\"Connection broken: ConnectionResetError(54, 'Connection reset by peer')\", ConnectionResetError(54, )"
+      "temp_source": "2 m T + interval max/min fields"
     },
     "GFS_MOS": {
       "tmax_f": 42.0,
@@ -146,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-04T11",
+      "init_time_utc": "2026-12-04T12",
       "valid_range_utc": [
         "2026-12-05T06",
         "2026-12-06T06"
@@ -660,11 +661,90 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
+      "precip_in": 0.0,
+      "precip_mean_in": 0.0,
+      "init_time_utc": "2026-12-04T06",
+      "valid_range_utc": [
+        "2026-12-05T06",
+        "2026-12-06T06"
+      ],
+      "note": "median of 18 members",
       "precip_only": true,
-      "error": "no complete 00/06/12/18Z HRRRCast cycle covering the day yet"
+      "pop": {
+        "p24": 0.056,
+        "blocks": {
+          "06-12": null,
+          "12-18": null,
+          "18-00": null,
+          "00-06": null
+        },
+        "n_members": 18,
+        "basis": "member fraction"
+      },
+      "ensemble": {
+        "n_members": 18,
+        "stats": {
+          "precip_in": {
+            "mean": 0.004,
+            "std": 0.004,
+            "p0": 0.0,
+            "p10": 0.0,
+            "p25": 0.0,
+            "p50": 0.002,
+            "p75": 0.008,
+            "p90": 0.009,
+            "p100": 0.011
+          },
+          "precip_prob": {
+            "0.01": 0.056,
+            "0.10": 0.0,
+            "0.25": 0.0,
+            "0.50": 0.0
+          }
+        },
+        "member_names": [
+          "m00",
+          "m01",
+          "m02",
+          "m03",
+          "m04",
+          "m05",
+          "m06",
+          "m07",
+          "m08",
+          "m09",
+          "m10",
+          "m11",
+          "m12",
+          "m13",
+          "m14",
+          "m15",
+          "m16",
+          "m17"
+        ],
+        "members": {
+          "precip_in": [
+            0.0,
+            0.001,
+            0.002,
+            0.001,
+            0.011,
+            0.007,
+            0.0,
+            0.009,
+            0.008,
+            0.002,
+            0.0,
+            0.006,
+            0.008,
+            0.007,
+            0.0,
+            0.0,
+            0.009,
+            0.0
+          ]
+        }
+      }
     },
     "REFS": {
       "tmax_f": null,
@@ -749,8 +829,8 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.03,
-      "init_time_utc": "2026-12-04T00",
+      "precip_in": 0.0,
+      "init_time_utc": "2026-12-04T06",
       "valid_range_utc": [
         "2026-12-05T06",
         "2026-12-06T06"
@@ -758,34 +838,35 @@
       "note": null,
       "precip_only": true,
       "pop": {
-        "p24": 0.643,
+        "p24": 0.436,
         "blocks": {
           "06-12": 0.0,
           "12-18": 0.014,
-          "18-00": 0.289,
-          "00-06": 0.208
+          "18-00": 0.167,
+          "00-06": 0.226
         },
         "n_members": null,
         "basis": "NBM QMD",
         "q24_in": {
           "10": 0.0,
           "25": 0.0,
-          "50": 0.027,
-          "75": 0.086,
-          "90": 0.136
+          "50": 0.0,
+          "75": 0.037,
+          "90": 0.093
         }
       }
     },
     "CONSENSUS": {
-      "tmax_f": 41.0,
-      "tmin_f": 29.2,
-      "wind_max_kt": 7.5,
-      "precip_in": 0.01,
+      "tmax_f": 41.2,
+      "tmin_f": 30.6,
+      "wind_max_kt": 7.4,
+      "precip_in": 0.02,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -793,18 +874,20 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.14,
-            "IFS": 0.151,
-            "GFS": 0.202,
-            "GFS_MOS": 0.171,
-            "NBM": 0.174,
-            "ENS": 0.161
+            "HRRR": 0.119,
+            "RRFS": 0.155,
+            "IFS": 0.127,
+            "GFS": 0.171,
+            "GFS_MOS": 0.145,
+            "NBM": 0.147,
+            "ENS": 0.136
           }
         },
         "tmin_f": {
           "method": "bias-corrected (n_eff/(n_eff+1) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -812,18 +895,20 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.169,
-            "IFS": 0.156,
-            "GFS": 0.122,
-            "GFS_MOS": 0.186,
-            "NBM": 0.193,
-            "ENS": 0.174
+            "HRRR": 0.144,
+            "RRFS": 0.146,
+            "IFS": 0.134,
+            "GFS": 0.104,
+            "GFS_MOS": 0.159,
+            "NBM": 0.165,
+            "ENS": 0.148
           }
         },
         "wind_max_kt": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -831,18 +916,20 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.152,
-            "IFS": 0.19,
-            "GFS": 0.186,
-            "GFS_MOS": 0.148,
-            "NBM": 0.117,
-            "ENS": 0.208
+            "HRRR": 0.13,
+            "RRFS": 0.144,
+            "IFS": 0.163,
+            "GFS": 0.159,
+            "GFS_MOS": 0.126,
+            "NBM": 0.1,
+            "ENS": 0.178
           }
         },
         "precip_in": {
           "method": "not bias-corrected, 1/(MAE+0.01) weighted",
           "members": [
             "HRRR",
+            "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
@@ -850,26 +937,23 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.132,
-            "IFS": 0.161,
-            "GFS": 0.207,
-            "GFS_MOS": 0.161,
-            "NBM": 0.207,
-            "ENS": 0.132
+            "HRRR": 0.109,
+            "RRFS": 0.172,
+            "IFS": 0.133,
+            "GFS": 0.172,
+            "GFS_MOS": 0.133,
+            "NBM": 0.172,
+            "ENS": 0.109
           }
         }
       }
     }
   },
   "run_status": {
-    "ok": false,
-    "checked_at_utc": "2026-12-04T12:15:59+00:00",
-    "connectivity": true,
-    "failed": [
-      "HRRRCAST",
-      "RRFS"
-    ],
-    "carried_over": [],
-    "message": "Connectivity issues: the update at 12:15Z couldn't reach some data sources; latest forecasts not pulled for HRRRCAST, RRFS."
+    "ok": true,
+    "checked_at_utc": "2026-12-04T14:26:44+00:00",
+    "connectivity": false,
+    "failed": [],
+    "carried_over": []
   }
 }
