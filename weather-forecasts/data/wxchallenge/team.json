@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-07T16:13:15+00:00",
- "generated_at_utc": "2026-12-07T18:19:28+00:00",
+ "generated_at_utc": "2026-12-07T18:28:48+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1331,6 +1331,19 @@
        "wind_max_kt": 5.97,
        "precip_in": 5.94
       }
+     },
+     "next": {
+      "date": "2026-12-08",
+      "forecast": {
+       "tmax_f": 46,
+       "tmin_f": 28,
+       "wind_max_kt": 17,
+       "precip_in": 0.0
+      },
+      "summary": "High pressure gives a clear night with drier air than the HRRR and RRFS show, so I go a degree under consensus for the low. The afternoon is dry and breezy from the SW with clouds from midday, so the high stays at consensus and the wind is a touch above.",
+      "issued_at_utc": "2026-12-07T18:27:14+00:00",
+      "slot": "18Z",
+      "kind": "live"
      }
     },
     "21Z": {
@@ -1825,10 +1838,61 @@
        "wind_max_kt": 16.42,
        "precip_in": 15.76
       }
+     },
+     "today": {
+      "forecast": {
+       "tmax_f": 55,
+       "tmin_f": 32,
+       "wind_max_kt": 24,
+       "precip_in": 0.07
+      },
+      "error": {
+       "tmax_f": 3,
+       "tmin_f": -6,
+       "wind_max_kt": 1,
+       "precip_in": 0.04
+      },
+      "points": 11.1,
+      "summary": "The cold front passes near 06Z, so the high is set at the very start of the window (55\u00b0F). Strong west-northwest post-frontal winds give 24 kt. Evening clearing takes the low to 32\u00b0F by 06Z, and wraparound and lake showers give 0.07\"."
      }
     }
+   },
+   "next": {
+    "date": "2026-12-08",
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 28,
+     "wind_max_kt": 17,
+     "precip_in": 0.0
+    },
+    "summary": "High pressure gives a clear night with drier air than the HRRR and RRFS show, so I go a degree under consensus for the low. The afternoon is dry and breezy from the SW with clouds from midday, so the high stays at consensus and the wind is a touch above.",
+    "issued_at_utc": "2026-12-07T18:27:14+00:00",
+    "slot": "18Z",
+    "kind": "live"
    }
   }
  },
- "today": null
+ "today": {
+  "date": "2026-12-07",
+  "status": null,
+  "forecasters": {
+   "Claude": {
+    "forecast": {
+     "tmax_f": 55,
+     "tmin_f": 32,
+     "wind_max_kt": 24,
+     "precip_in": 0.07
+    },
+    "error": {
+     "tmax_f": 3,
+     "tmin_f": -6,
+     "wind_max_kt": 1,
+     "precip_in": 0.04
+    },
+    "points": 11.1,
+    "summary": "The cold front passes near 06Z, so the high is set at the very start of the window (55\u00b0F). Strong west-northwest post-frontal winds give 24 kt. Evening clearing takes the low to 32\u00b0F by 06Z, and wraparound and lake showers give 0.07\".",
+    "hindcast": true
+   }
+  }
+ }
 }
