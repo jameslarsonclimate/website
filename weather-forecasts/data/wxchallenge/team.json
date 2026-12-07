@@ -3,8 +3,8 @@
  "school": "csu",
  "school_label": "Colorado State Univ.",
  "season": "26-27",
- "fetched_at_utc": "2026-12-04T13:03:51+00:00",
- "generated_at_utc": "2026-12-07T01:43:16+00:00",
+ "fetched_at_utc": "2026-12-07T16:13:15+00:00",
+ "generated_at_utc": "2026-12-07T16:21:23+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -74,7 +74,7 @@
       "precip_in": 0.05
      },
      "points": 7.9,
-     "rank": 481,
+     "rank": 363,
      "day": 4
     }
    },
@@ -169,7 +169,7 @@
       "precip_in": 0.15
      },
      "points": 7.4,
-     "rank": 374,
+     "rank": 267,
      "day": 4
     }
    },
@@ -264,7 +264,7 @@
       "precip_in": 0.16
      },
      "points": 9.2,
-     "rank": 270,
+     "rank": 160,
      "day": 4
     }
    },
@@ -359,7 +359,7 @@
       "precip_in": 0.12
      },
      "points": 6.5,
-     "rank": 143,
+     "rank": 82,
      "day": 4
     }
    },
@@ -454,7 +454,7 @@
       "precip_in": 0.18
      },
      "points": 8.8,
-     "rank": 404,
+     "rank": 291,
      "day": 4
     }
    },
@@ -554,7 +554,7 @@
      "points": 11.7,
      "penalty": 5,
      "flag": "G",
-     "rank": 645,
+     "rank": 559,
      "day": 4
     }
    },
@@ -650,7 +650,7 @@
       "precip_in": 0.18
      },
      "points": 11.8,
-     "rank": 426,
+     "rank": 316,
      "day": 4
     }
    },
@@ -745,7 +745,7 @@
       "precip_in": 0.14
      },
      "points": 8.6,
-     "rank": 226,
+     "rank": 135,
      "day": 4
     }
    },
@@ -1129,29 +1129,61 @@
      },
      "points": 7.1,
      "summary": "Warm, breezy, rainy day: low 43\u00b0F around 08Z before the warm air arrives, high 59\u00b0F late in the evening, southeast wind about 20 kt, and 0.20\" of rain, near the median of the guidance."
+    },
+    "2026-12-05": {
+     "forecast": {
+      "tmax_f": 58,
+      "tmin_f": 46,
+      "wind_max_kt": 13,
+      "precip_in": 0.01
+     },
+     "error": {
+      "tmax_f": 0,
+      "tmin_f": -2,
+      "wind_max_kt": 1,
+      "precip_in": 0.01
+     },
+     "points": 2.9,
+     "summary": "Mild, overcast start, then a weak front midday and light winds behind it. High a bit above consensus because models run cold in warm sectors here; low near consensus under cloud; wind bumped up for the models' low bias; spotty-shower precip at the calibrated median of 0.01."
+    },
+    "2026-12-06": {
+     "forecast": {
+      "tmax_f": 62,
+      "tmin_f": 44,
+      "wind_max_kt": 23,
+      "precip_in": 0.4
+     },
+     "error": {
+      "tmax_f": 1,
+      "tmin_f": -5,
+      "wind_max_kt": -3,
+      "precip_in": -0.03
+     },
+     "points": 8.1,
+     "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day."
     }
    },
    "summary": {
-    "n_days": 4,
-    "total_points": 17.1,
-    "mean_points": 4.28,
+    "n_days": 6,
+    "total_points": 28.1,
+    "mean_points": 4.68,
     "bias": {
-     "tmax_f": -0.404,
-     "tmin_f": 0.944,
-     "wind_max_kt": -1.245,
-     "precip_in": 0.038
+     "tmax_f": -0.048,
+     "tmin_f": -0.793,
+     "wind_max_kt": -1.171,
+     "precip_in": 0.02
     },
     "mae": {
-     "tmax_f": 0.963,
-     "tmin_f": 1.462,
-     "wind_max_kt": 1.245,
-     "precip_in": 0.038
+     "tmax_f": 0.792,
+     "tmin_f": 2.27,
+     "wind_max_kt": 1.523,
+     "precip_in": 0.031
     },
     "n_eff": {
-     "tmax_f": 3.97,
-     "tmin_f": 3.97,
-     "wind_max_kt": 3.99,
-     "precip_in": 3.98
+     "tmax_f": 5.9,
+     "tmin_f": 5.9,
+     "wind_max_kt": 5.97,
+     "precip_in": 5.94
     }
    },
    "summary_hindcast": {
@@ -1243,46 +1275,62 @@
        },
        "points": 21.9,
        "summary": "The brief covers 12-03, not my day, so this is an estimate from its last hour (about 44\u00b0F, near-saturated, light wind at 06Z Dec 4) plus climatology: a mild, cloudy, quiet day. High 48, low 38, wind 10 kt, no precip. Low confidence."
+      },
+      "2026-12-05": {
+       "forecast": {
+        "tmax_f": 57,
+        "tmin_f": 46,
+        "wind_max_kt": 13,
+        "precip_in": 0.01
+       },
+       "error": {
+        "tmax_f": -1,
+        "tmin_f": -2,
+        "wind_max_kt": 1,
+        "precip_in": 0.01
+       },
+       "points": 3.9,
+       "summary": "Mild start with the high early near 57F, ahead of a weak Saturday cold front. Then cloudy northerly flow cools slowly to about 46F by 06Z, with near-consensus wind bumped for the models' low bias and only a token shower."
+      },
+      "2026-12-06": {
+       "forecast": {
+        "tmax_f": 62,
+        "tmin_f": 44,
+        "wind_max_kt": 23,
+        "precip_in": 0.4
+       },
+       "error": {
+        "tmax_f": 1,
+        "tmin_f": -5,
+        "wind_max_kt": -3,
+        "precip_in": -0.03
+       },
+       "points": 8.1,
+       "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day."
       }
      },
      "summary": {
-      "n_days": 4,
-      "total_points": 31.9,
-      "mean_points": 7.97,
+      "n_days": 6,
+      "total_points": 43.9,
+      "mean_points": 7.32,
       "bias": {
-       "tmax_f": -3.498,
-       "tmin_f": -1.451,
-       "wind_max_kt": -3.891,
-       "precip_in": -0.016
+       "tmax_f": -2.134,
+       "tmin_f": -2.264,
+       "wind_max_kt": -2.866,
+       "precip_in": -0.014
       },
       "mae": {
-       "tmax_f": 3.498,
-       "tmin_f": 2.339,
-       "wind_max_kt": 3.891,
-       "precip_in": 0.016
+       "tmax_f": 2.535,
+       "tmin_f": 2.809,
+       "wind_max_kt": 3.219,
+       "precip_in": 0.018
       },
       "n_eff": {
-       "tmax_f": 3.97,
-       "tmin_f": 3.97,
-       "wind_max_kt": 3.99,
-       "precip_in": 3.98
+       "tmax_f": 5.9,
+       "tmin_f": 5.9,
+       "wind_max_kt": 5.97,
+       "precip_in": 5.94
       }
-     },
-     "today": {
-      "forecast": {
-       "tmax_f": 62,
-       "tmin_f": 44,
-       "wind_max_kt": 23,
-       "precip_in": 0.4
-      },
-      "error": {
-       "tmax_f": 7,
-       "tmin_f": -5,
-       "wind_max_kt": 11,
-       "precip_in": 0.4
-      },
-      "points": 29.0,
-      "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day."
      }
     },
     "21Z": {
@@ -1350,29 +1398,45 @@
        },
        "points": 7.1,
        "summary": "Warm, breezy, rainy day: low 43\u00b0F around 08Z before the warm air arrives, high 59\u00b0F late in the evening, southeast wind about 20 kt, and 0.20\" of rain, near the median of the guidance."
+      },
+      "2026-12-05": {
+       "forecast": {
+        "tmax_f": 58,
+        "tmin_f": 46,
+        "wind_max_kt": 13,
+        "precip_in": 0.01
+       },
+       "error": {
+        "tmax_f": 0,
+        "tmin_f": -2,
+        "wind_max_kt": 1,
+        "precip_in": 0.01
+       },
+       "points": 2.9,
+       "summary": "Mild, overcast start, then a weak front midday and light winds behind it. High a bit above consensus because models run cold in warm sectors here; low near consensus under cloud; wind bumped up for the models' low bias; spotty-shower precip at the calibrated median of 0.01."
       }
      },
      "summary": {
-      "n_days": 4,
-      "total_points": 17.6,
-      "mean_points": 4.4,
+      "n_days": 5,
+      "total_points": 20.5,
+      "mean_points": 4.1,
       "bias": {
-       "tmax_f": -0.626,
-       "tmin_f": 0.223,
-       "wind_max_kt": -1.481,
-       "precip_in": 0.038
+       "tmax_f": -0.481,
+       "tmin_f": -0.292,
+       "wind_max_kt": -0.946,
+       "precip_in": 0.032
       },
       "mae": {
-       "tmax_f": 1.185,
-       "tmin_f": 1.259,
-       "wind_max_kt": 1.481,
-       "precip_in": 0.038
+       "tmax_f": 0.91,
+       "tmin_f": 1.431,
+       "wind_max_kt": 1.377,
+       "precip_in": 0.032
       },
       "n_eff": {
-       "tmax_f": 3.97,
-       "tmin_f": 3.97,
-       "wind_max_kt": 3.99,
-       "precip_in": 3.98
+       "tmax_f": 4.94,
+       "tmin_f": 4.94,
+       "wind_max_kt": 4.99,
+       "precip_in": 4.97
       }
      }
     },
@@ -1766,26 +1830,5 @@
    }
   }
  },
- "today": {
-  "date": "2026-12-06",
-  "status": null,
-  "forecasters": {
-   "Claude": {
-    "forecast": {
-     "tmax_f": 62,
-     "tmin_f": 44,
-     "wind_max_kt": 23,
-     "precip_in": 0.4
-    },
-    "error": {
-     "tmax_f": 7,
-     "tmin_f": -5,
-     "wind_max_kt": 11,
-     "precip_in": 0.4
-    },
-    "points": 29.0,
-    "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day."
-   }
-  }
- }
+ "today": null
 }
