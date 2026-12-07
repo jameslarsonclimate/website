@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-04T13:03:51+00:00",
- "generated_at_utc": "2026-12-06T00:36:01+00:00",
+ "generated_at_utc": "2026-12-07T01:43:16+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1270,32 +1270,19 @@
      },
      "today": {
       "forecast": {
-       "tmax_f": 57,
-       "tmin_f": 46,
-       "wind_max_kt": 13,
-       "precip_in": 0.01
-      },
-      "error": {
-       "tmax_f": -1,
-       "tmin_f": -3,
-       "wind_max_kt": 3,
-       "precip_in": 0.01
-      },
-      "points": 5.9,
-      "summary": "Mild start with the high early near 57F, ahead of a weak Saturday cold front. Then cloudy northerly flow cools slowly to about 46F by 06Z, with near-consensus wind bumped for the models' low bias and only a token shower."
-     },
-     "next": {
-      "date": "2026-12-06",
-      "forecast": {
        "tmax_f": 62,
        "tmin_f": 44,
        "wind_max_kt": 23,
        "precip_in": 0.4
       },
-      "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day.",
-      "issued_at_utc": "2026-12-05T21:47:30+00:00",
-      "slot": "18Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 7,
+       "tmin_f": -5,
+       "wind_max_kt": 11,
+       "precip_in": 0.4
+      },
+      "points": 29.0,
+      "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day."
      }
     },
     "21Z": {
@@ -1387,22 +1374,6 @@
        "wind_max_kt": 3.99,
        "precip_in": 3.98
       }
-     },
-     "today": {
-      "forecast": {
-       "tmax_f": 58,
-       "tmin_f": 46,
-       "wind_max_kt": 13,
-       "precip_in": 0.01
-      },
-      "error": {
-       "tmax_f": 0,
-       "tmin_f": -3,
-       "wind_max_kt": 3,
-       "precip_in": 0.01
-      },
-      "points": 4.9,
-      "summary": "Mild, overcast start, then a weak front midday and light winds behind it. High a bit above consensus because models run cold in warm sectors here; low near consensus under cloud; wind bumped up for the models' low bias; spotty-shower precip at the calibrated median of 0.01."
      }
     },
     "2350Z": {
@@ -1792,41 +1763,28 @@
       }
      }
     }
-   },
-   "next": {
-    "date": "2026-12-06",
+   }
+  }
+ },
+ "today": {
+  "date": "2026-12-06",
+  "status": null,
+  "forecasters": {
+   "Claude": {
     "forecast": {
      "tmax_f": 62,
      "tmin_f": 44,
      "wind_max_kt": 23,
      "precip_in": 0.4
     },
-    "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day.",
-    "issued_at_utc": "2026-12-05T21:47:30+00:00",
-    "slot": "18Z",
-    "kind": "live"
-   }
-  }
- },
- "today": {
-  "date": "2026-12-05",
-  "status": null,
-  "forecasters": {
-   "Claude": {
-    "forecast": {
-     "tmax_f": 58,
-     "tmin_f": 46,
-     "wind_max_kt": 13,
-     "precip_in": 0.01
-    },
     "error": {
-     "tmax_f": 0,
-     "tmin_f": -3,
-     "wind_max_kt": 3,
-     "precip_in": 0.01
+     "tmax_f": 7,
+     "tmin_f": -5,
+     "wind_max_kt": 11,
+     "precip_in": 0.4
     },
-    "points": 4.9,
-    "summary": "Mild, overcast start, then a weak front midday and light winds behind it. High a bit above consensus because models run cold in warm sectors here; low near consensus under cloud; wind bumped up for the models' low bias; spotty-shower precip at the calibrated median of 0.01."
+    "points": 29.0,
+    "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day."
    }
   }
  }
