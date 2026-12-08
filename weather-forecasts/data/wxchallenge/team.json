@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-08T14:32:36+00:00",
- "generated_at_utc": "2026-12-08T16:00:29+00:00",
+ "generated_at_utc": "2026-12-08T22:50:35+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1357,12 +1357,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 11,
+       "tmax_f": 0,
        "tmin_f": -2,
-       "wind_max_kt": 3,
+       "wind_max_kt": 0,
        "precip_in": 0.0
       },
-      "points": 14.5,
+      "points": 2.0,
       "summary": "High pressure gives a clear night with drier air than the HRRR and RRFS show, so I go a degree under consensus for the low. The afternoon is dry and breezy from the SW with clouds from midday, so the high stays at consensus and the wind is a touch above."
      }
     },
@@ -1884,12 +1884,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 12,
+       "tmax_f": 1,
        "tmin_f": 0,
-       "wind_max_kt": 3,
+       "wind_max_kt": 0,
        "precip_in": 0.0
       },
-      "points": 13.5,
+      "points": 1.0,
       "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00."
      }
     }
@@ -1908,12 +1908,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 11,
+     "tmax_f": 0,
      "tmin_f": -1,
-     "wind_max_kt": 2,
+     "wind_max_kt": -1,
      "precip_in": 0.0
     },
-    "points": 13.0,
+    "points": 1.5,
     "day": 5
    },
    "Wndigo": {
@@ -1924,12 +1924,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 11,
+     "tmax_f": 0,
      "tmin_f": -2,
-     "wind_max_kt": 2,
+     "wind_max_kt": -1,
      "precip_in": 0.0
     },
-    "points": 14.0,
+    "points": 2.5,
     "day": 5
    },
    "Mothmn": {
@@ -1940,12 +1940,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 11,
+     "tmax_f": 0,
      "tmin_f": -1,
-     "wind_max_kt": 2,
+     "wind_max_kt": -1,
      "precip_in": 0.0
     },
-    "points": 13.0,
+    "points": 1.5,
     "day": 5
    },
    "Cyclop": {
@@ -1956,12 +1956,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 10,
+     "tmax_f": -1,
      "tmin_f": -1,
-     "wind_max_kt": 4,
+     "wind_max_kt": 1,
      "precip_in": 0.0
     },
-    "points": 13.0,
+    "points": 2.5,
     "day": 5
    },
    "JerDvl": {
@@ -1972,12 +1972,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 11,
+     "tmax_f": 0,
      "tmin_f": -2,
-     "wind_max_kt": 3,
+     "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 14.5,
+    "points": 2.0,
     "day": 5
    },
    "Nessie": {
@@ -1988,12 +1988,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 12,
+     "tmax_f": 1,
      "tmin_f": -2,
-     "wind_max_kt": 2,
+     "wind_max_kt": -1,
      "precip_in": 0.0
     },
-    "points": 15.0,
+    "points": 3.5,
     "day": 5
    },
    "Claude": {
@@ -2004,12 +2004,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 12,
+     "tmax_f": 1,
      "tmin_f": 0,
-     "wind_max_kt": 3,
+     "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 13.5,
+    "points": 1.0,
     "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00."
    }
   }

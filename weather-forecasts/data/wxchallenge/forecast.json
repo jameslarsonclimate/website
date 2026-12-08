@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T16:00:09+00:00",
+  "generated_at_utc": "2026-12-08T22:46:24+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -32,36 +32,17 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 40.5,
-      "tmin_f": 31.9,
-      "wind_max_kt": 7.2,
+      "tmax_f": 44.5,
+      "tmin_f": 31.0,
+      "wind_max_kt": 6.4,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-08T12",
+      "init_time_utc": "2026-12-08T18",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
       ],
       "n_steps": 25,
       "temp_source": "instantaneous 2 m T",
-      "wind_max_kt_06z": 7.2,
-      "wind_window_utc": [
-        "2026-12-09T05",
-        "2026-12-10T05"
-      ],
-      "wind_window": "LST"
-    },
-    "RRFS": {
-      "tmax_f": 38.1,
-      "tmin_f": 31.8,
-      "wind_max_kt": 6.6,
-      "precip_in": 0.02,
-      "init_time_utc": "2026-12-08T12",
-      "valid_range_utc": [
-        "2026-12-09T06",
-        "2026-12-10T06"
-      ],
-      "n_steps": 25,
-      "temp_source": "2 m T + interval max/min fields",
       "wind_max_kt_06z": 6.3,
       "wind_window_utc": [
         "2026-12-09T05",
@@ -69,19 +50,38 @@
       ],
       "wind_window": "LST"
     },
-    "IFS": {
-      "tmax_f": 46.5,
-      "tmin_f": 35.1,
-      "wind_max_kt": 10.3,
+    "RRFS": {
+      "tmax_f": 39.5,
+      "tmin_f": 31.5,
+      "wind_max_kt": 6.6,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-08T06",
+      "init_time_utc": "2026-12-08T18",
+      "valid_range_utc": [
+        "2026-12-09T06",
+        "2026-12-10T06"
+      ],
+      "n_steps": 25,
+      "temp_source": "2 m T + interval max/min fields",
+      "wind_max_kt_06z": 6.6,
+      "wind_window_utc": [
+        "2026-12-09T05",
+        "2026-12-10T05"
+      ],
+      "wind_window": "LST"
+    },
+    "IFS": {
+      "tmax_f": 46.8,
+      "tmin_f": 35.4,
+      "wind_max_kt": 10.7,
+      "precip_in": 0.0,
+      "init_time_utc": "2026-12-08T12",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 10.3,
+      "wind_max_kt_06z": 10.7,
       "wind_window_utc": [
         "2026-12-09T05",
         "2026-12-10T05"
@@ -89,17 +89,17 @@
       "wind_window": "LST"
     },
     "IFS_HRES": {
-      "tmax_f": 46.1,
-      "tmin_f": 29.2,
-      "wind_max_kt": 7.3,
+      "tmax_f": 46.5,
+      "tmin_f": 30.0,
+      "wind_max_kt": 7.6,
       "wind_max_kt_06z": 7.0,
       "wind_window": "LST",
       "wind_window_utc": [
         "2026-12-09T05",
         "2026-12-10T05"
       ],
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-08T06",
+      "precip_in": 0.01,
+      "init_time_utc": "2026-12-08T12",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
@@ -108,18 +108,18 @@
       "temp_source": "hourly 2 m T (Open-Meteo ecmwf_ifs, 9 km)"
     },
     "GFS": {
-      "tmax_f": 47.0,
-      "tmin_f": 35.7,
-      "wind_max_kt": 11.3,
+      "tmax_f": 47.1,
+      "tmin_f": 35.6,
+      "wind_max_kt": 11.9,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-08T06",
+      "init_time_utc": "2026-12-08T12",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 11.3,
+      "wind_max_kt_06z": 11.9,
       "wind_window_utc": [
         "2026-12-09T05",
         "2026-12-10T05"
@@ -127,44 +127,10 @@
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 48.0,
+      "tmax_f": 49.0,
       "tmin_f": 32.0,
       "wind_max_kt": 9.0,
       "wind_max_kt_06z": 9.0,
-      "wind_window": "LST",
-      "wind_window_utc": [
-        "2026-12-09T05",
-        "2026-12-10T05"
-      ],
-      "precip_in": 0.0,
-      "pop06_max_pct": 3,
-      "pop": {
-        "p24": null,
-        "blocks": {
-          "06-12": 0.01,
-          "12-18": 0.0,
-          "18-00": 0.03,
-          "00-06": 0.0
-        },
-        "n_members": null,
-        "basis": "GFS MOS P06",
-        "p24_range": [
-          0.03,
-          0.04
-        ]
-      },
-      "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-08T06",
-      "valid_range_utc": [
-        "2026-12-09T06",
-        "2026-12-10T06"
-      ]
-    },
-    "NBM": {
-      "tmax_f": 46.0,
-      "tmin_f": 29.0,
-      "wind_max_kt": 8.0,
-      "wind_max_kt_06z": 8.0,
       "wind_window": "LST",
       "wind_window_utc": [
         "2026-12-09T05",
@@ -175,33 +141,69 @@
       "pop": {
         "p24": null,
         "blocks": {
+          "06-12": 0.01,
+          "12-18": 0.01,
+          "18-00": 0.0,
+          "00-06": 0.0
+        },
+        "n_members": null,
+        "basis": "GFS MOS P06",
+        "p24_range": [
+          0.01,
+          0.02
+        ]
+      },
+      "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
+      "init_time_utc": "2026-12-08T18",
+      "valid_range_utc": [
+        "2026-12-09T06",
+        "2026-12-10T06"
+      ]
+    },
+    "NBM": {
+      "tmax_f": 47.0,
+      "tmin_f": 29.0,
+      "wind_max_kt": 8.0,
+      "wind_max_kt_06z": 8.0,
+      "wind_window": "LST",
+      "wind_window_utc": [
+        "2026-12-09T05",
+        "2026-12-10T05"
+      ],
+      "precip_in": 0.0,
+      "pop06_max_pct": 22,
+      "pop": {
+        "p24": null,
+        "blocks": {
           "06-12": 0.0,
           "12-18": 0.0,
           "18-00": 0.01,
-          "00-06": 0.0
+          "00-06": 0.22
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.01,
-          0.01
+          0.22,
+          0.228
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-08T15",
+      "init_time_utc": "2026-12-08T21",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
       ]
     },
     "USL": {
-      "tmax_f": null,
-      "tmin_f": null,
-      "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
-      "error": "no USL run for 2026-12-09 available at 2026-12-08 16Z"
+      "tmax_f": 47.0,
+      "tmin_f": 29.0,
+      "wind_max_kt": 12.0,
+      "precip_in": 0.0,
+      "init_time_utc": "2026-12-08T22",
+      "valid_range_utc": [
+        "2026-12-09T06",
+        "2026-12-10T06"
+      ]
     },
     "ENS": {
       "tmax_f": 45.7,
@@ -496,11 +498,11 @@
       }
     },
     "GEFS": {
-      "tmax_f": 44.5,
-      "tmin_f": 34.2,
-      "wind_max_kt": 11.5,
+      "tmax_f": 45.0,
+      "tmin_f": 34.8,
+      "wind_max_kt": 11.8,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-08T06",
+      "init_time_utc": "2026-12-08T12",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
@@ -510,37 +512,37 @@
         "n_members": 31,
         "stats": {
           "tmax_f": {
-            "mean": 44.48,
-            "std": 0.83,
-            "p0": 42.7,
-            "p10": 43.5,
-            "p25": 43.85,
-            "p50": 44.5,
-            "p75": 45.05,
-            "p90": 45.4,
-            "p100": 46.3
+            "mean": 45.0,
+            "std": 0.62,
+            "p0": 43.7,
+            "p10": 44.2,
+            "p25": 44.6,
+            "p50": 45.0,
+            "p75": 45.4,
+            "p90": 45.9,
+            "p100": 46.1
           },
           "tmin_f": {
-            "mean": 34.22,
-            "std": 0.81,
-            "p0": 32.6,
-            "p10": 33.3,
-            "p25": 33.55,
-            "p50": 34.0,
-            "p75": 34.9,
-            "p90": 35.2,
-            "p100": 35.8
+            "mean": 34.79,
+            "std": 0.71,
+            "p0": 33.7,
+            "p10": 33.9,
+            "p25": 34.25,
+            "p50": 34.8,
+            "p75": 35.1,
+            "p90": 35.7,
+            "p100": 36.5
           },
           "wind_max_kt": {
-            "mean": 11.51,
-            "std": 1.21,
-            "p0": 9.5,
-            "p10": 10.3,
-            "p25": 10.6,
-            "p50": 11.1,
-            "p75": 12.15,
+            "mean": 11.84,
+            "std": 0.91,
+            "p0": 10.4,
+            "p10": 10.8,
+            "p25": 11.2,
+            "p50": 11.8,
+            "p75": 12.35,
             "p90": 13.2,
-            "p100": 14.8
+            "p100": 14.0
           },
           "precip_in": {
             "mean": 0.0,
@@ -562,103 +564,103 @@
         },
         "members": {
           "tmax_f": [
-            44.5,
-            45.6,
-            45.5,
-            44.8,
-            43.1,
-            44.0,
-            45.4,
-            44.4,
-            44.2,
-            43.6,
-            43.6,
-            44.8,
-            43.9,
-            44.7,
-            42.7,
-            45.3,
-            44.5,
-            45.4,
-            43.9,
-            43.8,
-            43.5,
+            45.0,
             45.1,
-            43.3,
-            45.2,
-            46.3,
-            44.8,
-            45.0,
-            43.6,
-            45.0,
+            45.4,
+            44.1,
+            46.1,
+            44.2,
+            45.3,
+            43.9,
+            44.9,
+            45.3,
+            43.7,
+            44.5,
             44.4,
-            45.0
+            46.1,
+            45.1,
+            44.8,
+            44.8,
+            44.6,
+            44.6,
+            44.8,
+            45.5,
+            45.1,
+            44.3,
+            44.6,
+            45.4,
+            44.8,
+            45.5,
+            45.8,
+            45.4,
+            45.9,
+            45.9
           ],
           "tmin_f": [
-            34.0,
-            33.2,
-            34.0,
-            33.7,
             34.9,
+            33.9,
+            36.5,
             35.2,
-            33.4,
-            33.3,
-            35.2,
-            34.8,
-            34.8,
-            33.6,
-            33.4,
-            34.7,
+            36.2,
             33.8,
-            34.8,
+            34.4,
+            34.3,
             33.7,
-            35.8,
-            33.7,
+            35.7,
+            34.0,
+            33.8,
             34.5,
-            34.0,
-            35.3,
-            35.1,
-            33.2,
+            35.7,
             34.9,
-            34.0,
-            35.3,
-            33.5,
-            32.6,
+            34.4,
+            34.2,
+            34.8,
+            34.5,
             35.0,
-            33.3
+            35.6,
+            34.6,
+            34.9,
+            35.0,
+            34.2,
+            34.7,
+            34.9,
+            34.9,
+            35.5,
+            35.8,
+            34.1
           ],
           "wind_max_kt": [
-            11.6,
-            10.4,
-            10.1,
-            10.3,
-            12.0,
-            12.3,
-            10.6,
-            10.7,
+            11.8,
+            10.9,
             13.2,
-            10.6,
-            13.0,
-            10.9,
-            10.7,
-            11.8,
-            11.9,
-            12.2,
-            11.8,
-            14.8,
-            10.3,
-            13.7,
-            10.9,
-            12.1,
-            13.8,
-            10.5,
-            11.1,
-            10.6,
-            12.2,
-            10.9,
-            10.6,
             11.7,
-            9.5
+            13.3,
+            11.7,
+            11.3,
+            11.2,
+            10.8,
+            11.9,
+            10.4,
+            10.4,
+            12.7,
+            11.3,
+            12.6,
+            11.8,
+            10.5,
+            11.2,
+            11.5,
+            12.3,
+            11.7,
+            12.0,
+            11.9,
+            12.4,
+            11.9,
+            12.0,
+            14.0,
+            11.2,
+            13.7,
+            12.7,
+            10.9
           ],
           "precip_in": [
             0.0,
@@ -711,11 +713,90 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
+      "precip_in": 0.0,
+      "precip_mean_in": 0.01,
+      "init_time_utc": "2026-12-08T06",
+      "valid_range_utc": [
+        "2026-12-09T06",
+        "2026-12-10T06"
+      ],
+      "note": "median of 18 members",
       "precip_only": true,
-      "error": "no complete 00/06/12/18Z HRRRCast cycle covering the day yet"
+      "pop": {
+        "p24": 0.0,
+        "blocks": {
+          "06-12": null,
+          "12-18": null,
+          "18-00": null,
+          "00-06": null
+        },
+        "n_members": 18,
+        "basis": "member fraction"
+      },
+      "ensemble": {
+        "n_members": 18,
+        "stats": {
+          "precip_in": {
+            "mean": 0.005,
+            "std": 0.003,
+            "p0": 0.0,
+            "p10": 0.002,
+            "p25": 0.002,
+            "p50": 0.004,
+            "p75": 0.007,
+            "p90": 0.008,
+            "p100": 0.009
+          },
+          "precip_prob": {
+            "0.01": 0.0,
+            "0.10": 0.0,
+            "0.25": 0.0,
+            "0.50": 0.0
+          }
+        },
+        "member_names": [
+          "m00",
+          "m01",
+          "m02",
+          "m03",
+          "m04",
+          "m05",
+          "m06",
+          "m07",
+          "m08",
+          "m09",
+          "m10",
+          "m11",
+          "m12",
+          "m13",
+          "m14",
+          "m15",
+          "m16",
+          "m17"
+        ],
+        "members": {
+          "precip_in": [
+            0.002,
+            0.004,
+            0.004,
+            0.006,
+            0.005,
+            0.004,
+            0.007,
+            0.009,
+            0.002,
+            0.0,
+            0.006,
+            0.007,
+            0.009,
+            0.007,
+            0.003,
+            0.002,
+            0.002,
+            0.002
+          ]
+        }
+      }
     },
     "REFS": {
       "tmax_f": null,
@@ -723,7 +804,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-08T12",
+      "init_time_utc": "2026-12-08T18",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
@@ -763,36 +844,36 @@
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
+            0.002,
+            0.0,
+            0.0,
+            0.01,
+            0.0,
+            0.0,
+            0.0,
             0.02,
             0.0,
             0.01,
             0.002,
             0.0,
             0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.01,
-            0.0,
-            0.002,
             0.0
           ]
         }
@@ -803,7 +884,7 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-08T06",
+      "init_time_utc": "2026-12-08T12",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
@@ -811,12 +892,12 @@
       "note": null,
       "precip_only": true,
       "pop": {
-        "p24": 0.008,
+        "p24": 0.043,
         "blocks": {
           "06-12": 0.0,
           "12-18": 0.0,
           "18-00": 0.0,
-          "00-06": 0.0
+          "00-06": 0.005
         },
         "n_members": null,
         "basis": "NBM QMD",
@@ -830,9 +911,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 45.2,
-      "tmin_f": 29.8,
-      "wind_max_kt": 12.4,
+      "tmax_f": 46.2,
+      "tmin_f": 29.4,
+      "wind_max_kt": 12.1,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -844,16 +925,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.107,
-            "RRFS": 0.152,
-            "IFS_HRES": 0.167,
-            "GFS": 0.136,
-            "GFS_MOS": 0.124,
-            "NBM": 0.151,
-            "ENS": 0.163
+            "HRRR": 0.091,
+            "RRFS": 0.13,
+            "IFS_HRES": 0.143,
+            "GFS": 0.116,
+            "GFS_MOS": 0.106,
+            "NBM": 0.129,
+            "USL": 0.145,
+            "ENS": 0.139
           },
           "excluded_same_model": [
             "IFS"
@@ -868,16 +951,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.098,
-            "RRFS": 0.134,
-            "IFS_HRES": 0.163,
-            "GFS": 0.032,
-            "GFS_MOS": 0.106,
-            "NBM": 0.119,
-            "ENS": 0.348
+            "HRRR": 0.077,
+            "RRFS": 0.105,
+            "IFS_HRES": 0.127,
+            "GFS": 0.025,
+            "GFS_MOS": 0.082,
+            "NBM": 0.093,
+            "USL": 0.22,
+            "ENS": 0.272
           },
           "excluded_same_model": [
             "IFS"
@@ -892,16 +977,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.125,
-            "RRFS": 0.107,
-            "IFS": 0.169,
-            "GFS": 0.233,
-            "GFS_MOS": 0.14,
-            "NBM": 0.128,
-            "ENS": 0.098
+            "HRRR": 0.105,
+            "RRFS": 0.09,
+            "IFS": 0.142,
+            "GFS": 0.196,
+            "GFS_MOS": 0.118,
+            "NBM": 0.107,
+            "USL": 0.159,
+            "ENS": 0.083
           },
           "excluded_same_model": [
             "IFS_HRES"
@@ -916,16 +1003,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.088,
-            "RRFS": 0.151,
-            "IFS_HRES": 0.132,
-            "GFS": 0.17,
-            "GFS_MOS": 0.122,
-            "NBM": 0.229,
-            "ENS": 0.108
+            "HRRR": 0.073,
+            "RRFS": 0.126,
+            "IFS_HRES": 0.111,
+            "GFS": 0.142,
+            "GFS_MOS": 0.102,
+            "NBM": 0.192,
+            "USL": 0.164,
+            "ENS": 0.09
           },
           "excluded_same_model": [
             "IFS"
@@ -936,12 +1025,9 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-08T16:00:09+00:00",
+    "checked_at_utc": "2026-12-08T22:46:24+00:00",
     "connectivity": false,
-    "failed": [
-      "HRRRCAST",
-      "USL"
-    ],
+    "failed": [],
     "carried_over": []
   },
   "earlier_runs": {
@@ -952,6 +1038,13 @@
         "wind_max_kt": 7.2,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-08T12"
+      },
+      "18": {
+        "tmax_f": 44.5,
+        "tmin_f": 31.0,
+        "wind_max_kt": 6.4,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T18"
       }
     },
     "NBM": {
@@ -961,6 +1054,13 @@
         "wind_max_kt": 8.0,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-08T12"
+      },
+      "18": {
+        "tmax_f": 46.0,
+        "tmin_f": 29.0,
+        "wind_max_kt": 8.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T18"
       }
     },
     "RRFS": {
@@ -970,9 +1070,100 @@
         "wind_max_kt": 6.6,
         "precip_in": 0.02,
         "init_time_utc": "2026-12-08T12"
+      },
+      "18": {
+        "tmax_f": 39.5,
+        "tmin_f": 31.5,
+        "wind_max_kt": 6.6,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T18"
       }
     },
     "REFS": {
+      "12": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T12"
+      },
+      "18": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T18"
+      }
+    },
+    "IFS": {
+      "12": {
+        "tmax_f": 46.8,
+        "tmin_f": 35.4,
+        "wind_max_kt": 10.7,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "IFS_HRES": {
+      "12": {
+        "tmax_f": 46.5,
+        "tmin_f": 30.0,
+        "wind_max_kt": 7.6,
+        "precip_in": 0.01,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "GFS": {
+      "12": {
+        "tmax_f": 47.1,
+        "tmin_f": 35.6,
+        "wind_max_kt": 11.9,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "GFS_MOS": {
+      "18": {
+        "tmax_f": 49.0,
+        "tmin_f": 32.0,
+        "wind_max_kt": 9.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T18"
+      },
+      "12": {
+        "tmax_f": 48.0,
+        "tmin_f": 32.0,
+        "wind_max_kt": 9.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "USL": {
+      "22": {
+        "tmax_f": 47.0,
+        "tmin_f": 29.0,
+        "wind_max_kt": 12.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T22"
+      },
+      "12": {
+        "tmax_f": 47.0,
+        "tmin_f": 29.0,
+        "wind_max_kt": 12.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "GEFS": {
+      "12": {
+        "tmax_f": 45.0,
+        "tmin_f": 34.8,
+        "wind_max_kt": 11.8,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "NBM_QMD": {
       "12": {
         "tmax_f": null,
         "tmin_f": null,
