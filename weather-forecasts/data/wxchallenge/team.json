@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-08T14:32:36+00:00",
- "generated_at_utc": "2026-12-08T23:24:29+00:00",
+ "generated_at_utc": "2026-12-08T23:33:22+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1471,6 +1471,19 @@
        "wind_max_kt": 4.99,
        "precip_in": 4.97
       }
+     },
+     "next": {
+      "date": "2026-12-09",
+      "forecast": {
+       "tmax_f": 47,
+       "tmin_f": 29,
+       "wind_max_kt": 11,
+       "precip_in": 0.0
+      },
+      "summary": "Dry high-pressure day in SW flow. Near consensus: high 47 (sun but light wind), low 29 (dry air and calm before dawn, offset by possible trough clouds), wind 11 kt, no precip.",
+      "issued_at_utc": "2026-12-08T23:33:00+00:00",
+      "slot": "21Z",
+      "kind": "live"
      }
     },
     "2350Z": {
@@ -1893,6 +1906,19 @@
       "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00."
      }
     }
+   },
+   "next": {
+    "date": "2026-12-09",
+    "forecast": {
+     "tmax_f": 47,
+     "tmin_f": 29,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "summary": "Dry high-pressure day in SW flow. Near consensus: high 47 (sun but light wind), low 29 (dry air and calm before dawn, offset by possible trough clouds), wind 11 kt, no precip.",
+    "issued_at_utc": "2026-12-08T23:33:00+00:00",
+    "slot": "21Z",
+    "kind": "live"
    }
   }
  },
