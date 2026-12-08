@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T14:32:36+00:00",
+  "generated_at_utc": "2026-12-08T15:00:06+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -51,24 +51,23 @@
       "wind_window": "LST"
     },
     "RRFS": {
-      "tmax_f": 37.8,
-      "tmin_f": 31.5,
-      "wind_max_kt": 6.8,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-08T06",
+      "tmax_f": 38.1,
+      "tmin_f": 31.8,
+      "wind_max_kt": 6.6,
+      "precip_in": 0.02,
+      "init_time_utc": "2026-12-08T12",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
       ],
       "n_steps": 25,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 6.8,
+      "wind_max_kt_06z": 6.3,
       "wind_window_utc": [
         "2026-12-09T05",
         "2026-12-10T05"
       ],
-      "wind_window": "LST",
-      "note": "newest cycle unavailable, used previous"
+      "wind_window": "LST"
     },
     "IFS": {
       "tmax_f": 46.5,
@@ -162,7 +161,7 @@
       ]
     },
     "NBM": {
-      "tmax_f": 45.0,
+      "tmax_f": 46.0,
       "tmin_f": 29.0,
       "wind_max_kt": 8.0,
       "wind_max_kt_06z": 8.0,
@@ -189,7 +188,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-08T12",
+      "init_time_utc": "2026-12-08T14",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
@@ -202,7 +201,7 @@
       "precip_in": null,
       "init_time_utc": null,
       "valid_range_utc": null,
-      "error": "no USL run for 2026-12-09 available at 2026-12-08 14Z"
+      "error": "no USL run for 2026-12-09 available at 2026-12-08 15Z"
     },
     "ENS": {
       "tmax_f": 45.7,
@@ -724,62 +723,76 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-08T06",
+      "init_time_utc": "2026-12-08T12",
       "valid_range_utc": [
         "2026-12-09T06",
         "2026-12-10T06"
       ],
-      "note": "median of 7 members; missing: RRFS m001 06Z, RRFS m003 00Z, RRFS m004 00Z, RRFS m004 06Z, RRFS m005 00Z, RRFS m005 06Z",
+      "note": "median of 14 members",
       "precip_only": true,
       "pop": {
-        "p24": 0.0,
+        "p24": 0.071,
         "blocks": {
           "06-12": null,
           "12-18": null,
           "18-00": null,
           "00-06": null
         },
-        "n_members": 7,
+        "n_members": 14,
         "basis": "member fraction"
       },
       "ensemble": {
-        "n_members": 7,
+        "n_members": 14,
         "stats": {
           "precip_in": {
-            "mean": 0.001,
-            "std": 0.003,
+            "mean": 0.003,
+            "std": 0.006,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.0,
-            "p75": 0.0,
-            "p90": 0.004,
-            "p100": 0.01
+            "p75": 0.002,
+            "p90": 0.01,
+            "p100": 0.02
           },
           "precip_prob": {
-            "0.01": 0.0,
+            "0.01": 0.071,
             "0.10": 0.0,
             "0.25": 0.0,
             "0.50": 0.0
           }
         },
         "member_names": [
+          "RRFS 12Z",
+          "RRFS m001 12Z",
+          "RRFS m002 12Z",
+          "RRFS m003 12Z",
+          "RRFS m004 12Z",
+          "RRFS m005 12Z",
+          "HRRR 12Z",
           "RRFS 06Z",
+          "RRFS m001 06Z",
           "RRFS m002 06Z",
           "RRFS m003 06Z",
-          "HRRR 06Z",
-          "RRFS 00Z",
-          "RRFS m001 00Z",
-          "RRFS m002 00Z"
+          "RRFS m004 06Z",
+          "RRFS m005 06Z",
+          "HRRR 06Z"
         ],
         "members": {
           "precip_in": [
+            0.02,
+            0.0,
+            0.01,
+            0.002,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
             0.0,
             0.0,
             0.01,
             0.0,
-            0.0,
-            0.0,
+            0.002,
             0.0
           ]
         }
@@ -817,9 +830,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 45.0,
+      "tmax_f": 45.2,
       "tmin_f": 29.8,
-      "wind_max_kt": 12.5,
+      "wind_max_kt": 12.4,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -923,7 +936,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-08T14:32:36+00:00",
+    "checked_at_utc": "2026-12-08T15:00:06+00:00",
     "connectivity": false,
     "failed": [
       "HRRRCAST",
@@ -946,6 +959,24 @@
         "tmax_f": 45.0,
         "tmin_f": 29.0,
         "wind_max_kt": 8.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "RRFS": {
+      "12": {
+        "tmax_f": 38.1,
+        "tmin_f": 31.8,
+        "wind_max_kt": 6.6,
+        "precip_in": 0.02,
+        "init_time_utc": "2026-12-08T12"
+      }
+    },
+    "REFS": {
+      "12": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-08T12"
       }
