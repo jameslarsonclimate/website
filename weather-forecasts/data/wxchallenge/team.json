@@ -3,8 +3,8 @@
  "school": "csu",
  "school_label": "Colorado State Univ.",
  "season": "26-27",
- "fetched_at_utc": "2026-12-07T16:13:15+00:00",
- "generated_at_utc": "2026-12-07T23:51:14+00:00",
+ "fetched_at_utc": "2026-12-08T14:32:36+00:00",
+ "generated_at_utc": "2026-12-08T14:39:48+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1161,6 +1161,23 @@
      },
      "points": 8.1,
      "summary": "Warm-sector storm Sunday: low 60s ahead of an evening cold front, strong south then northwest winds, and about 0.4\" of rain. The low comes early Sunday in northeast flow or late at night after the front. I had no model numbers for this day."
+    },
+    "2026-12-07": {
+     "forecast": {
+      "tmax_f": 55,
+      "tmin_f": 32,
+      "wind_max_kt": 24,
+      "precip_in": 0.07
+     },
+     "error": {
+      "tmax_f": 3,
+      "tmin_f": 1,
+      "wind_max_kt": -3,
+      "precip_in": 0.04
+     },
+     "points": 7.1,
+     "summary": "The cold front passes near 06Z, so the high is set at the very start of the window (55\u00b0F). Strong west-northwest post-frontal winds give 24 kt. Evening clearing takes the low to 32\u00b0F by 06Z, and wraparound and lake showers give 0.07\".",
+     "hindcast": true
     }
    },
    "summary": {
@@ -1187,26 +1204,26 @@
     }
    },
    "summary_hindcast": {
-    "n_days": 17,
-    "total_points": 97.7,
-    "mean_points": 5.75,
+    "n_days": 18,
+    "total_points": 104.8,
+    "mean_points": 5.82,
     "bias": {
-     "tmax_f": -0.264,
-     "tmin_f": 0.089,
-     "wind_max_kt": -0.948,
-     "precip_in": 0.023
+     "tmax_f": 0.22,
+     "tmin_f": 0.224,
+     "wind_max_kt": -1.14,
+     "precip_in": 0.025
     },
     "mae": {
-     "tmax_f": 1.274,
-     "tmin_f": 2.162,
-     "wind_max_kt": 2.155,
-     "precip_in": 0.049
+     "tmax_f": 1.53,
+     "tmin_f": 1.99,
+     "wind_max_kt": 2.234,
+     "precip_in": 0.048
     },
     "n_eff": {
-     "tmax_f": 14.93,
-     "tmin_f": 14.93,
-     "wind_max_kt": 16.42,
-     "precip_in": 15.76
+     "tmax_f": 14.17,
+     "tmin_f": 14.17,
+     "wind_max_kt": 17.01,
+     "precip_in": 15.78
     }
    },
    "runs": {
@@ -1332,18 +1349,21 @@
        "precip_in": 5.94
       }
      },
-     "next": {
-      "date": "2026-12-08",
+     "today": {
       "forecast": {
        "tmax_f": 46,
        "tmin_f": 28,
        "wind_max_kt": 17,
        "precip_in": 0.0
       },
-      "summary": "High pressure gives a clear night with drier air than the HRRR and RRFS show, so I go a degree under consensus for the low. The afternoon is dry and breezy from the SW with clouds from midday, so the high stays at consensus and the wind is a touch above.",
-      "issued_at_utc": "2026-12-07T18:27:14+00:00",
-      "slot": "18Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 14,
+       "tmin_f": -2,
+       "wind_max_kt": 5,
+       "precip_in": 0.0
+      },
+      "points": 18.5,
+      "summary": "High pressure gives a clear night with drier air than the HRRR and RRFS show, so I go a degree under consensus for the low. The afternoon is dry and breezy from the SW with clouds from midday, so the high stays at consensus and the wind is a touch above."
      }
     },
     "21Z": {
@@ -1791,6 +1811,23 @@
        },
        "points": 1.5,
        "summary": "Dry, mild southwest-flow day under thin cirrus. I nudge the high (60\u00b0F) and low (43\u00b0F) above consensus because the guidance ran cold today and is cooling too fast this evening. Wind stays at consensus (14 kt) and precip is 0.00\"."
+      },
+      "2026-12-07": {
+       "forecast": {
+        "tmax_f": 55,
+        "tmin_f": 32,
+        "wind_max_kt": 24,
+        "precip_in": 0.07
+       },
+       "error": {
+        "tmax_f": 3,
+        "tmin_f": 1,
+        "wind_max_kt": -3,
+        "precip_in": 0.04
+       },
+       "points": 7.1,
+       "summary": "The cold front passes near 06Z, so the high is set at the very start of the window (55\u00b0F). Strong west-northwest post-frontal winds give 24 kt. Evening clearing takes the low to 32\u00b0F by 06Z, and wraparound and lake showers give 0.07\".",
+       "hindcast": true
       }
      },
      "summary": {
@@ -1817,94 +1854,163 @@
       }
      },
      "summary_hindcast": {
-      "n_days": 17,
-      "total_points": 97.7,
-      "mean_points": 5.75,
+      "n_days": 18,
+      "total_points": 104.8,
+      "mean_points": 5.82,
       "bias": {
-       "tmax_f": -0.264,
-       "tmin_f": 0.089,
-       "wind_max_kt": -0.948,
-       "precip_in": 0.023
+       "tmax_f": 0.22,
+       "tmin_f": 0.224,
+       "wind_max_kt": -1.14,
+       "precip_in": 0.025
       },
       "mae": {
-       "tmax_f": 1.274,
-       "tmin_f": 2.162,
-       "wind_max_kt": 2.155,
-       "precip_in": 0.049
+       "tmax_f": 1.53,
+       "tmin_f": 1.99,
+       "wind_max_kt": 2.234,
+       "precip_in": 0.048
       },
       "n_eff": {
-       "tmax_f": 14.93,
-       "tmin_f": 14.93,
-       "wind_max_kt": 16.42,
-       "precip_in": 15.76
+       "tmax_f": 14.17,
+       "tmin_f": 14.17,
+       "wind_max_kt": 17.01,
+       "precip_in": 15.78
       }
      },
      "today": {
-      "forecast": {
-       "tmax_f": 55,
-       "tmin_f": 32,
-       "wind_max_kt": 24,
-       "precip_in": 0.07
-      },
-      "error": {
-       "tmax_f": 3,
-       "tmin_f": -6,
-       "wind_max_kt": 1,
-       "precip_in": 0.04
-      },
-      "points": 11.1,
-      "summary": "The cold front passes near 06Z, so the high is set at the very start of the window (55\u00b0F). Strong west-northwest post-frontal winds give 24 kt. Evening clearing takes the low to 32\u00b0F by 06Z, and wraparound and lake showers give 0.07\"."
-     },
-     "next": {
-      "date": "2026-12-08",
       "forecast": {
        "tmax_f": 47,
        "tmin_f": 30,
        "wind_max_kt": 17,
        "precip_in": 0.0
       },
-      "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00.",
-      "issued_at_utc": "2026-12-07T23:50:48+00:00",
-      "slot": "2350Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 15,
+       "tmin_f": 0,
+       "wind_max_kt": 5,
+       "precip_in": 0.0
+      },
+      "points": 17.5,
+      "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00."
      }
     }
+   }
+  }
+ },
+ "today": {
+  "date": "2026-12-08",
+  "status": "As of 14Z",
+  "forecasters": {
+   "Bigfut": {
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 29,
+     "wind_max_kt": 16,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 14,
+     "tmin_f": -1,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 17.0,
+    "day": 5
    },
-   "next": {
-    "date": "2026-12-08",
+   "Wndigo": {
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 28,
+     "wind_max_kt": 16,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 14,
+     "tmin_f": -2,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 18.0,
+    "day": 5
+   },
+   "Mothmn": {
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 29,
+     "wind_max_kt": 16,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 14,
+     "tmin_f": -1,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 17.0,
+    "day": 5
+   },
+   "Cyclop": {
+    "forecast": {
+     "tmax_f": 45,
+     "tmin_f": 29,
+     "wind_max_kt": 18,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 13,
+     "tmin_f": -1,
+     "wind_max_kt": 6,
+     "precip_in": 0.0
+    },
+    "points": 17.0,
+    "day": 5
+   },
+   "JerDvl": {
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 28,
+     "wind_max_kt": 17,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 14,
+     "tmin_f": -2,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 18.5,
+    "day": 5
+   },
+   "Nessie": {
+    "forecast": {
+     "tmax_f": 47,
+     "tmin_f": 28,
+     "wind_max_kt": 16,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 15,
+     "tmin_f": -2,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 19.0,
+    "day": 5
+   },
+   "Claude": {
     "forecast": {
      "tmax_f": 47,
      "tmin_f": 30,
      "wind_max_kt": 17,
      "precip_in": 0.0
     },
-    "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00.",
-    "issued_at_utc": "2026-12-07T23:50:48+00:00",
-    "slot": "2350Z",
-    "kind": "live"
-   }
-  }
- },
- "today": {
-  "date": "2026-12-07",
-  "status": null,
-  "forecasters": {
-   "Claude": {
-    "forecast": {
-     "tmax_f": 55,
-     "tmin_f": 32,
-     "wind_max_kt": 24,
-     "precip_in": 0.07
-    },
     "error": {
-     "tmax_f": 3,
-     "tmin_f": -6,
-     "wind_max_kt": 1,
-     "precip_in": 0.04
+     "tmax_f": 15,
+     "tmin_f": 0,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
     },
-    "points": 11.1,
-    "summary": "The cold front passes near 06Z, so the high is set at the very start of the window (55\u00b0F). Strong west-northwest post-frontal winds give 24 kt. Evening clearing takes the low to 32\u00b0F by 06Z, and wraparound and lake showers give 0.07\".",
-    "hindcast": true
+    "points": 17.5,
+    "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00."
    }
   }
  }

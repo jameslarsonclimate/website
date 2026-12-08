@@ -1,6 +1,6 @@
 {
  "checks": [
-  "2026-12-07T16:13:15+00:00"
+  "2026-12-08T14:32:36+00:00"
  ],
  "stations": {
   "KMSP": {
@@ -3982,12 +3982,165 @@
        }
       }
      }
+    },
+    "2026-12-08": {
+     "day": 5,
+     "year": "26-27",
+     "status": "As of 14Z",
+     "final": false,
+     "fetched_at_utc": "2026-12-08T14:32:36+00:00",
+     "forecasters": {
+      "Bigfut": {
+       "forecast": {
+        "tmax_f": 46,
+        "tmin_f": 29,
+        "wind_max_kt": 16,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 14,
+         "tmin_f": 1,
+         "wind_max_kt": 2.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 17.0,
+        "cum_points": 34.5,
+        "rank": 29,
+        "prev_rank": 82
+       }
+      },
+      "Wndigo": {
+       "forecast": {
+        "tmax_f": 46,
+        "tmin_f": 28,
+        "wind_max_kt": 16,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 14,
+         "tmin_f": 2,
+         "wind_max_kt": 2.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 18.0,
+        "cum_points": 37.1,
+        "rank": 102,
+        "prev_rank": 135
+       }
+      },
+      "Mothmn": {
+       "forecast": {
+        "tmax_f": 46,
+        "tmin_f": 29,
+        "wind_max_kt": 16,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 14,
+         "tmin_f": 1,
+         "wind_max_kt": 2.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 17.0,
+        "cum_points": 40.3,
+        "rank": 226,
+        "prev_rank": 291
+       }
+      },
+      "Cyclop": {
+       "forecast": {
+        "tmax_f": 45,
+        "tmin_f": 29,
+        "wind_max_kt": 18,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 1,
+       "official": {
+        "error": {
+         "tmax_f": 13,
+         "tmin_f": 1,
+         "wind_max_kt": 3.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 17.0,
+        "cum_points": 40.8,
+        "rank": 243,
+        "prev_rank": 316
+       }
+      },
+      "JerDvl": {
+       "forecast": {
+        "tmax_f": 46,
+        "tmin_f": 28,
+        "wind_max_kt": 17,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 14,
+         "tmin_f": 2,
+         "wind_max_kt": 2.5,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 18.5,
+        "cum_points": 40.9,
+        "rank": 246,
+        "prev_rank": 267
+       }
+      },
+      "Nessie": {
+       "forecast": {
+        "tmax_f": 47,
+        "tmin_f": 28,
+        "wind_max_kt": 16,
+        "precip_in": 0.0
+       },
+       "flag": null,
+       "cat": 2,
+       "absences": 0,
+       "official": {
+        "error": {
+         "tmax_f": 15,
+         "tmin_f": 2,
+         "wind_max_kt": 2.0,
+         "precip_in": 0.0
+        },
+        "penalty": 0,
+        "points": 19.0,
+        "cum_points": 44.9,
+        "rank": 352,
+        "prev_rank": 363
+       }
+      }
+     }
     }
    },
    "year": "26-27",
    "school": "csu",
-   "done_for": "2026-12-07"
+   "done_for": "2026-12-08"
   }
  },
- "generated_at_utc": "2026-12-07T16:13:15+00:00"
+ "generated_at_utc": "2026-12-08T14:32:36+00:00"
 }
