@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-08T14:32:36+00:00",
- "generated_at_utc": "2026-12-08T23:48:29+00:00",
+ "generated_at_utc": "2026-12-08T23:51:14+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1904,6 +1904,19 @@
       },
       "points": 1.0,
       "summary": "Dry day under high pressure with backing southwest winds. The low is 1\u00b0F above consensus because the cloud deck is lasting longer than modeled and winds stay up. The high is 1\u00b0F above for southwest warm advection, the wind is near the bias-corrected 17 kt, and precip is 0.00."
+     },
+     "next": {
+      "date": "2026-12-09",
+      "forecast": {
+       "tmax_f": 47,
+       "tmin_f": 29,
+       "wind_max_kt": 10,
+       "precip_in": 0.0
+      },
+      "summary": "Quiet, dry day under high pressure: sunny SW-flow high of 47 (just above consensus), low of 29 at consensus because the dewpoint (about 27) and possible trough clouds limit cooling, 10 kt wind with the high overhead, and no precip.",
+      "issued_at_utc": "2026-12-08T23:50:47+00:00",
+      "slot": "2350Z",
+      "kind": "live"
      }
     }
    },
@@ -1912,12 +1925,12 @@
     "forecast": {
      "tmax_f": 47,
      "tmin_f": 29,
-     "wind_max_kt": 11,
+     "wind_max_kt": 10,
      "precip_in": 0.0
     },
-    "summary": "Dry high-pressure day in SW flow. Near consensus: high 47 (sun but light wind), low 29 (dry air and calm before dawn, offset by possible trough clouds), wind 11 kt, no precip.",
-    "issued_at_utc": "2026-12-08T23:33:00+00:00",
-    "slot": "21Z",
+    "summary": "Quiet, dry day under high pressure: sunny SW-flow high of 47 (just above consensus), low of 29 at consensus because the dewpoint (about 27) and possible trough clouds limit cooling, 10 kt wind with the high overhead, and no precip.",
+    "issued_at_utc": "2026-12-08T23:50:47+00:00",
+    "slot": "2350Z",
     "kind": "live"
    }
   }
