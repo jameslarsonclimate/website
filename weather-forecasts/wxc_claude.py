@@ -699,6 +699,12 @@ def late(day: date, call=None) -> Optional[dict]:
                                      "source": "brief.md"})
 
 
+def slot_done(icao: str, day: date, slot: str) -> bool:
+    """A live (or late) forecast for `day` in `slot` is saved already."""
+    return any(r["target_date"] == day.isoformat() and not r.get("hindcast") and r["station"] == icao
+               and rec_slot(r) == slot for r in read_runs())
+
+
 def live(dry_run=False, call=None, now: Optional[datetime] = None) -> Optional[dict]:
     import wxc_stations
     station = wxc_stations.get_station()
@@ -710,8 +716,7 @@ def live(dry_run=False, call=None, now: Optional[datetime] = None) -> Optional[d
             print(f"Before the first run slot ({SLOTS[0][0]}) for {day}: nothing to do.")
             return None
         slot = SLOTS[0][0]
-    if not dry_run and any(r["target_date"] == day.isoformat() and not r.get("hindcast")
-                           and r["station"] == station.icao and rec_slot(r) == slot for r in read_runs()):
+    if not dry_run and slot_done(station.icao, day, slot):
         print(f"Already forecast {station.icao} {day} in the {slot} slot.")
         return None
     brief = _brief_fresh(day)
@@ -770,11 +775,26 @@ def hindcast(n: int = HINDCAST_DAYS, dry_run=False, call=None) -> list:
     return out
 
 
-def auto():
-    """The schedule's entry point: the run slot due now (if any, and not done yet), then a new
-    city's study and hindcasts of any missed days."""
-    live()
-    hindcast()
+NO_HINDCAST_FROM = timedelta(hours=22, minutes=30)   # of the UTC day: keep the lock free for 23:50Z
+
+
+def auto(now: Optional[datetime] = None):
+    """The schedule's entry point. launchd wakes it at :00 and :50 every hour (any time zone);
+    it does something only when a run slot is due and not done yet, or when there are missed
+    days to hindcast (never from 22:30Z to 00Z, so a long hindcast can't hold the lock through
+    the 23:50Z run). Idle wake-ups print nothing."""
+    import wxc_stations
+    now = now or _now()
+    icao = wxc_stations.get_station().icao
+    day = now.date() + timedelta(days=1)
+    slot = slot_for(now, day)
+    if slot and not slot_done(icao, day, slot):
+        print(f"=== {now.isoformat()} {slot} run for {day}")
+        live(now=now)
+    since_midnight = now - now.replace(hour=0, minute=0, second=0, microsecond=0)
+    if since_midnight < NO_HINDCAST_FROM and hindcast_days(icao, now=now):
+        print(f"=== {now.isoformat()} hindcasts")
+        hindcast()
 
 
 def status():

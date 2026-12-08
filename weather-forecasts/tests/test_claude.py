@@ -266,3 +266,24 @@ def test_brief_freshness_uses_the_briefs_own_time(data, monkeypatch):
     brief.write_text("# Brief\n- Generated: 2026-11-14T18:06:02+00:00 (refreshed)\n")
     assert wxc_claude._brief_fresh(D)
     assert wxc_claude.brief_generated(brief.read_text()) == "2026-11-14T18:06:02+00:00"
+
+
+def test_auto_runs_only_due_slots_and_keeps_hindcasts_out_of_the_last_hour(monkeypatch, capsys):
+    calls = []
+    monkeypatch.setattr(wxc_stations, "get_station", lambda *a: STATION)
+    monkeypatch.setattr(wxc_claude, "live", lambda now=None, **k: calls.append(("live", now.strftime("%H:%M"))))
+    monkeypatch.setattr(wxc_claude, "hindcast", lambda *a, **k: calls.append(("hindcast",)))
+    monkeypatch.setattr(wxc_claude, "hindcast_days", lambda icao, n=16, now=None: [date(2026, 12, 1)])
+    wxc_claude._append(wxc_claude.RUNS, {"station": "PAYA", "target_date": "2026-12-09", "kind": "live",
+                                         "hindcast": False, "slot": "18Z", "issued_at_utc": "2026-12-08T18:01:00+00:00",
+                                         "forecast": OBS})
+    for t in (_utc(2026, 12, 8, 17, 0),    # before the first slot: hindcast only
+              _utc(2026, 12, 8, 18, 50),   # 18Z done already: hindcast only
+              _utc(2026, 12, 8, 21, 0),    # 21Z due
+              _utc(2026, 12, 8, 23, 50)):  # 23:50Z due; no hindcast this late
+        wxc_claude.auto(now=t)
+    assert calls == [("hindcast",), ("hindcast",), ("live", "21:00"), ("hindcast",), ("live", "23:50")]
+    monkeypatch.setattr(wxc_claude, "hindcast_days", lambda icao, n=16, now=None: [])
+    capsys.readouterr()
+    wxc_claude.auto(now=_utc(2026, 12, 8, 19, 50))      # idle: prints nothing
+    assert capsys.readouterr().out == ""
