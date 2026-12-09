@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-09T13:09:38+00:00",
- "generated_at_utc": "2026-12-09T23:48:27+00:00",
+ "generated_at_utc": "2026-12-09T23:50:58+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -2067,6 +2067,19 @@
       },
       "points": 5.5,
       "summary": "Quiet, dry day under high pressure: sunny SW-flow high of 47 (just above consensus), low of 29 at consensus because the dewpoint (about 27) and possible trough clouds limit cooling, 10 kt wind with the high overhead, and no precip."
+     },
+     "next": {
+      "date": "2026-12-10",
+      "forecast": {
+       "tmax_f": 49,
+       "tmin_f": 34,
+       "wind_max_kt": 9,
+       "precip_in": 0.0
+      },
+      "summary": "Quiet, dry day under weak SW flow with the front arriving after 06Z. High a touch above consensus because the models ran cold today; low above consensus because the evening is running warm and cloud may linger. Light wind, no precip.",
+      "issued_at_utc": "2026-12-09T23:50:35+00:00",
+      "slot": "2350Z",
+      "kind": "live"
      }
     }
    },
@@ -2074,13 +2087,13 @@
     "date": "2026-12-10",
     "forecast": {
      "tmax_f": 49,
-     "tmin_f": 32,
+     "tmin_f": 34,
      "wind_max_kt": 9,
      "precip_in": 0.0
     },
-    "summary": "Quiet day with light southwest flow ahead of a weak front that should bring showers only after 06Z. High is 1\u00b0F above consensus because models ran cold today. Low is near consensus with clearing around dawn, wind is at my 9 kt floor and precip is dry.",
-    "issued_at_utc": "2026-12-09T21:53:31+00:00",
-    "slot": "21Z",
+    "summary": "Quiet, dry day under weak SW flow with the front arriving after 06Z. High a touch above consensus because the models ran cold today; low above consensus because the evening is running warm and cloud may linger. Light wind, no precip.",
+    "issued_at_utc": "2026-12-09T23:50:35+00:00",
+    "slot": "2350Z",
     "kind": "live"
    }
   }
