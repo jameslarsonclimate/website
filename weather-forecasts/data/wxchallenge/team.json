@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-09T13:09:38+00:00",
- "generated_at_utc": "2026-12-09T18:18:09+00:00",
+ "generated_at_utc": "2026-12-09T18:47:13+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1482,6 +1482,19 @@
        "wind_max_kt": 6.95,
        "precip_in": 6.88
       }
+     },
+     "next": {
+      "date": "2026-12-10",
+      "forecast": {
+       "tmax_f": 45,
+       "tmin_f": 33,
+       "wind_max_kt": 10,
+       "precip_in": 0.0
+      },
+      "summary": "Quiet day under high pressure. High 45 (1\u00b0F under consensus because the models are missing low cloud today), low 33, wind 10 kt at consensus, and 0.00\" since the rain comes after 06Z.",
+      "issued_at_utc": "2026-12-09T18:43:49+00:00",
+      "slot": "18Z",
+      "kind": "live"
      }
     },
     "21Z": {
@@ -1590,18 +1603,21 @@
        "precip_in": 4.97
       }
      },
-     "next": {
-      "date": "2026-12-09",
+     "today": {
       "forecast": {
        "tmax_f": 47,
        "tmin_f": 29,
        "wind_max_kt": 11,
        "precip_in": 0.0
       },
-      "summary": "Dry high-pressure day in SW flow. Near consensus: high 47 (sun but light wind), low 29 (dry air and calm before dawn, offset by possible trough clouds), wind 11 kt, no precip.",
-      "issued_at_utc": "2026-12-08T23:33:00+00:00",
-      "slot": "21Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 1,
+       "tmin_f": -3,
+       "wind_max_kt": 4,
+       "precip_in": 0.0
+      },
+      "points": 6.0,
+      "summary": "Dry high-pressure day in SW flow. Near consensus: high 47 (sun but light wind), low 29 (dry air and calm before dawn, offset by possible trough clouds), wind 11 kt, no precip."
      }
     },
     "2350Z": {
@@ -2023,35 +2039,187 @@
        "precip_in": 15.78
       }
      },
-     "next": {
-      "date": "2026-12-09",
+     "today": {
       "forecast": {
        "tmax_f": 47,
        "tmin_f": 29,
        "wind_max_kt": 10,
        "precip_in": 0.0
       },
-      "summary": "Quiet, dry day under high pressure: sunny SW-flow high of 47 (just above consensus), low of 29 at consensus because the dewpoint (about 27) and possible trough clouds limit cooling, 10 kt wind with the high overhead, and no precip.",
-      "issued_at_utc": "2026-12-08T23:50:47+00:00",
-      "slot": "2350Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 1,
+       "tmin_f": -3,
+       "wind_max_kt": 3,
+       "precip_in": 0.0
+      },
+      "points": 5.5,
+      "summary": "Quiet, dry day under high pressure: sunny SW-flow high of 47 (just above consensus), low of 29 at consensus because the dewpoint (about 27) and possible trough clouds limit cooling, 10 kt wind with the high overhead, and no precip."
      }
     }
    },
    "next": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
+    "forecast": {
+     "tmax_f": 45,
+     "tmin_f": 33,
+     "wind_max_kt": 10,
+     "precip_in": 0.0
+    },
+    "summary": "Quiet day under high pressure. High 45 (1\u00b0F under consensus because the models are missing low cloud today), low 33, wind 10 kt at consensus, and 0.00\" since the rain comes after 06Z.",
+    "issued_at_utc": "2026-12-09T18:43:49+00:00",
+    "slot": "18Z",
+    "kind": "live"
+   }
+  }
+ },
+ "today": {
+  "date": "2026-12-09",
+  "status": "As of 13Z",
+  "forecasters": {
+   "Bigfut": {
     "forecast": {
      "tmax_f": 47,
      "tmin_f": 29,
      "wind_max_kt": 10,
      "precip_in": 0.0
     },
-    "summary": "Quiet, dry day under high pressure: sunny SW-flow high of 47 (just above consensus), low of 29 at consensus because the dewpoint (about 27) and possible trough clouds limit cooling, 10 kt wind with the high overhead, and no precip.",
-    "issued_at_utc": "2026-12-08T23:50:47+00:00",
-    "slot": "2350Z",
-    "kind": "live"
+    "error": {
+     "tmax_f": 1,
+     "tmin_f": -3,
+     "wind_max_kt": 3,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "day": 6
+   },
+   "Wndigo": {
+    "forecast": {
+     "tmax_f": 47,
+     "tmin_f": 29,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 1,
+     "tmin_f": -3,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 6.0,
+    "day": 6
+   },
+   "JerDvl": {
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 29,
+     "wind_max_kt": 11,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 0,
+     "tmin_f": -3,
+     "wind_max_kt": 4,
+     "precip_in": 0.0
+    },
+    "points": 5.0,
+    "day": 6
+   },
+   "Mothmn": {
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 29,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 0,
+     "tmin_f": -3,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "day": 6
+   },
+   "Cyclop": {
+    "forecast": {
+     "tmax_f": 47,
+     "tmin_f": 30,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 1,
+     "tmin_f": -2,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "day": 6
+   },
+   "Nessie": {
+    "forecast": {
+     "tmax_f": 47,
+     "tmin_f": 30,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 1,
+     "tmin_f": -2,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "day": 6
+   },
+   "Hodags": {
+    "forecast": {
+     "tmax_f": 46,
+     "tmin_f": 30,
+     "wind_max_kt": 12,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 0,
+     "tmin_f": -2,
+     "wind_max_kt": 5,
+     "precip_in": 0.0
+    },
+    "points": 4.5,
+    "day": 6
+   },
+   "Kraken": {
+    "forecast": {
+     "tmax_f": 44,
+     "tmin_f": 30,
+     "wind_max_kt": 10,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": -2,
+     "tmin_f": -2,
+     "wind_max_kt": 3,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "day": 6
+   },
+   "Claude": {
+    "forecast": {
+     "tmax_f": 47,
+     "tmin_f": 29,
+     "wind_max_kt": 10,
+     "precip_in": 0.0
+    },
+    "error": {
+     "tmax_f": 1,
+     "tmin_f": -3,
+     "wind_max_kt": 3,
+     "precip_in": 0.0
+    },
+    "points": 5.5,
+    "summary": "Quiet, dry day under high pressure: sunny SW-flow high of 47 (just above consensus), low of 29 at consensus because the dewpoint (about 27) and possible trough clouds limit cooling, 10 kt wind with the high overhead, and no precip."
    }
   }
- },
- "today": null
+ }
 }
