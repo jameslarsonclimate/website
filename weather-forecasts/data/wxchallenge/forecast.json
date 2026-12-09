@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T13:09:38+00:00",
+  "generated_at_utc": "2026-12-09T15:41:58+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -32,18 +32,18 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 45.7,
-      "tmin_f": 31.5,
-      "wind_max_kt": 7.2,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T06",
+      "tmax_f": 42.3,
+      "tmin_f": 33.9,
+      "wind_max_kt": 7.3,
+      "precip_in": 0.01,
+      "init_time_utc": "2026-12-09T12",
       "valid_range_utc": [
         "2026-12-10T06",
         "2026-12-11T06"
       ],
       "n_steps": 25,
       "temp_source": "instantaneous 2 m T",
-      "wind_max_kt_06z": 7.2,
+      "wind_max_kt_06z": 7.7,
       "wind_window_utc": [
         "2026-12-10T05",
         "2026-12-11T05"
@@ -57,27 +57,26 @@
       "precip_in": null,
       "init_time_utc": null,
       "valid_range_utc": null,
-      "error": "25 of 25 forecast hours not posted yet (f030-f054)"
+      "error": "25 of 25 forecast hours not posted yet (f024-f048)"
     },
     "IFS": {
-      "tmax_f": 45.1,
-      "tmin_f": 37.6,
-      "wind_max_kt": 6.8,
-      "precip_in": 0.02,
-      "init_time_utc": "2026-12-08T18",
+      "tmax_f": 45.8,
+      "tmin_f": 37.2,
+      "wind_max_kt": 7.1,
+      "precip_in": 0.01,
+      "init_time_utc": "2026-12-09T06",
       "valid_range_utc": [
         "2026-12-10T06",
         "2026-12-11T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 8.4,
+      "wind_max_kt_06z": 7.1,
       "wind_window_utc": [
         "2026-12-10T05",
         "2026-12-11T05"
       ],
-      "wind_window": "LST",
-      "note": "newest cycle unavailable, used previous"
+      "wind_window": "LST"
     },
     "IFS_HRES": {
       "tmax_f": null,
@@ -89,7 +88,7 @@
       "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='single-runs-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ecmwf_ifs/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='single-runs-api.open-meteo.com', port=443): Failed to resolve 'single-runs-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "GFS": {
-      "tmax_f": 47.2,
+      "tmax_f": 46.5,
       "tmin_f": 40.6,
       "wind_max_kt": 7.4,
       "precip_in": 0.0,
@@ -99,7 +98,7 @@
         "2026-12-11T06"
       ],
       "n_steps": 9,
-      "temp_source": "2 m T + interval max/min fields",
+      "temp_source": "instantaneous 2 m T",
       "note": "TMAX/TMIN unavailable (RuntimeError: Processing failed: HTTPSConnectionPool(host='noaa-gfs-bdp-pds.s3.amazonaws.com', port=443): Read timed out.)",
       "wind_max_kt_06z": 8.2,
       "wind_window_utc": [
@@ -124,7 +123,7 @@
       "precip_in": null,
       "init_time_utc": null,
       "valid_range_utc": null,
-      "error": "HTTPSConnectionPool(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Max retries exceeded with url: /blend.20261209/12/text/blend_nbstx.t12z (Caused by NameResolutionError(\"HTTPSConnection(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Failed to resolve 'noaa-nbm-grib2-pds.s3.amazonaws.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+      "error": "HTTPSConnectionPool(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Max retries exceeded with url: /blend.20261209/16/text/blend_nbstx.t16z (Caused by NameResolutionError(\"HTTPSConnection(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Failed to resolve 'noaa-nbm-grib2-pds.s3.amazonaws.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "USL": {
       "tmax_f": null,
@@ -184,9 +183,9 @@
       "error": "no NBM QMD cycle covering the day is posted yet"
     },
     "CONSENSUS": {
-      "tmax_f": 47.4,
-      "tmin_f": 32.3,
-      "wind_max_kt": 10.1,
+      "tmax_f": 46.5,
+      "tmin_f": 33.6,
+      "wind_max_kt": 10.2,
       "precip_in": 0.01,
       "method": {
         "tmax_f": {
@@ -246,7 +245,7 @@
   },
   "run_status": {
     "ok": false,
-    "checked_at_utc": "2026-12-09T13:09:38+00:00",
+    "checked_at_utc": "2026-12-09T15:41:58+00:00",
     "connectivity": true,
     "failed": [
       "ENS",
@@ -261,7 +260,17 @@
       "USL"
     ],
     "carried_over": [],
-    "message": "Connectivity issues: the update at 13:09Z couldn't reach some data sources; latest forecasts not pulled for ENS, GEFS, GFS_MOS, HRRRCAST, IFS_HRES, NBM, NBM_QMD, REFS, RRFS, USL."
+    "message": "Connectivity issues: the update at 15:41Z couldn't reach some data sources; latest forecasts not pulled for ENS, GEFS, GFS_MOS, HRRRCAST, IFS_HRES, NBM, NBM_QMD, REFS, RRFS, USL."
   },
-  "earlier_runs": {}
+  "earlier_runs": {
+    "HRRR": {
+      "12": {
+        "tmax_f": 42.3,
+        "tmin_f": 33.9,
+        "wind_max_kt": 7.3,
+        "precip_in": 0.01,
+        "init_time_utc": "2026-12-09T12"
+      }
+    }
+  }
 }
