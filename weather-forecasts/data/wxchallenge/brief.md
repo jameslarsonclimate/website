@@ -1,9 +1,9 @@
 # WxChallenge forecast brief: Cleveland, OH (KCLE)
 
 - Station: **KCLE**
-- Target day: **2026-12-09**, scored over 2026-12-09T06Z to 2026-12-10T06Z (UTC, 06Z to 06Z)
-- Submission deadline: 2026-12-09T00Z (forecasts for a day are due at 00Z that day)
-- Generated: 2026-12-08T23:50:52+00:00 (refreshed several times an hour while the forecast job runs)
+- Target day: **2026-12-10**, scored over 2026-12-10T06Z to 2026-12-11T06Z (UTC, 06Z to 06Z)
+- Submission deadline: 2026-12-10T00Z (forecasts for a day are due at 00Z that day)
+- Generated: 2026-12-09T13:09:38+00:00 (refreshed several times an hour while the forecast job runs)
 - Units: temperature °F, wind kt (max sustained), precipitation inches (liquid)
 
 ## How to use this brief (for AI assistants)
@@ -29,28 +29,34 @@ Run = day/hour (UTC) of the model initialization.
 
 | Model | Run | High °F | Low °F | Wind kt | Precip in |
 | --- | --- | --: | --: | --: | --: |
-| HRRR | 08/18Z | 44.5 | 31.0 | 6.4 | 0.00 |
-| RRFS | 08/18Z | 39.5 | 31.5 | 6.6 | 0.00 |
-| IFS | 08/12Z | 46.8 | 35.4 | 10.7 | 0.00 |
-| IFS_HRES | 08/12Z | 46.5 | 30.0 | 7.6 | 0.01 |
-| GFS | 08/18Z | 47.1 | 35.6 | 11.9 | 0.00 |
-| GFS_MOS | 08/18Z | 49.0 | 32.0 | 9.0 | 0.00 |
-| NBM | 08/22Z | 47.0 | 29.0 | 8.0 | 0.00 |
-| USL | 08/22Z | 47.0 | 29.0 | 12.0 | 0.00 |
-| ENS | 08/12Z | 46.0 | 30.2 | 8.7 | 0.00 |
-| GEFS | 08/18Z | 44.8 | 34.8 | 11.8 | 0.00 |
-| HRRRCAST (precip only) | 08/06Z | — | — | — | 0.00 |
-| REFS (precip only) | 08/18Z | — | — | — | 0.00 |
-| NBM_QMD (precip only) | 08/12Z | — | — | — | 0.00 |
-| **CONSENSUS** |  | **46.3** | **29.6** | **12.2** | **0.00** |
+| HRRR | 09/06Z | 45.7 | 31.5 | 7.2 | 0.00 |
+| RRFS | — | — | — | — | — |
+| IFS | 08/18Z | 45.1 | 37.6 | 6.8 | 0.02 |
+| IFS_HRES | — | — | — | — | — |
+| GFS | 09/06Z | 47.2 | 40.6 | 7.4 | 0.00 |
+| GFS_MOS | — | — | — | — | — |
+| NBM | — | — | — | — | — |
+| USL | — | — | — | — | — |
+| ENS | — | — | — | — | — |
+| GEFS | — | — | — | — | — |
+| HRRRCAST (precip only) | — | — | — | — | — |
+| REFS (precip only) | — | — | — | — | — |
+| NBM_QMD (precip only) | — | — | — | — | — |
+| **CONSENSUS** |  | **47.4** | **32.3** | **10.1** | **0.01** |
 
 Notes:
-- GFS_MOS: MOS Q06 categories [0, 0, 0, 0] -> midpoints
-- NBM: NBS Q06 amounts
-- ENS: ensemble mean of 51 members
-- GEFS: ensemble mean of 31 members; not in the consensus
-- HRRRCAST: median of 18 members
-- REFS: median of 14 members
+- RRFS: failed this run (25 of 25 forecast hours not posted yet (f030-f054))
+- IFS: newest cycle unavailable, used previous
+- IFS_HRES: failed this run (Open-Meteo meta failed: HTTPSConnectionPool(host='single-runs-api.open-meteo.com)
+- GFS: TMAX/TMIN unavailable (RuntimeError: Processing failed: HTTPSConnectionPool(host='noaa-gfs-bdp-pds.s3.amazonaws.com', port=443): Read timed out.)
+- GFS_MOS: failed this run (HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exc)
+- NBM: failed this run (HTTPSConnectionPool(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Max r)
+- USL: failed this run (USL fetch failed: HTTPConnectionPool(host='www.microclimates.org', port=80): Max)
+- ENS: failed this run (Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', )
+- GEFS: failed this run (Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', )
+- HRRRCAST: failed this run (no complete 00/06/12/18Z HRRRCast cycle covering the day yet)
+- REFS: failed this run (no RRFS ensemble cycle covering the day found on NOMADS (prod or para))
+- NBM_QMD: failed this run (no NBM QMD cycle covering the day is posted yet)
 
 GEFS is shown and scored but not used in the consensus. IFS_HRES (the IFS run at its native 9 km, hourly; IFS is the same run on the 0.25 deg open-data grid) and IFS are the same model: for each variable only the one with the lower MAE is a consensus member. Precip-only ensembles (REFS, HRRRCAST) and NBM QMD are not in the consensus either; they inform the precip choice.
 
@@ -61,52 +67,10 @@ GEFS is shown and scored but not used in the consensus. IFS_HRES (the IFS run at
 - Precip: not bias-corrected, 1/(MAE+0.01) weighted.
 - Precip is weighted but not bias-corrected.
 
-- High °F weights: USL 0.14, IFS_HRES 0.14, ENS 0.14, RRFS 0.13, NBM 0.13, GFS 0.12, GFS_MOS 0.11, HRRR 0.09
-- Low °F weights: ENS 0.27, USL 0.22, IFS_HRES 0.13, RRFS 0.10, NBM 0.09, GFS_MOS 0.08, HRRR 0.08, GFS 0.03
-- Wind kt weights: GFS 0.20, USL 0.16, IFS 0.14, GFS_MOS 0.12, NBM 0.11, HRRR 0.10, RRFS 0.09, ENS 0.08
-- Precip in weights: NBM 0.19, USL 0.16, GFS 0.14, RRFS 0.13, IFS_HRES 0.11, GFS_MOS 0.10, ENS 0.09, HRRR 0.07
-
-## Ensemble spread (target day)
-
-| Ensemble | Members | Variable | p10 | p25 | Median | p75 | p90 | Mean |
-| --- | --- | --- | --: | --: | --: | --: | --: | --: |
-| ENS | 51 | High °F | 45.3 | 45.8 | 45.9 | 46.2 | 46.5 | 46.0 |
-| ENS | 51 | Low °F | 29.7 | 30.0 | 30.2 | 30.5 | 30.8 | 30.2 |
-| ENS | 51 | Wind kt | 7.8 | 8.1 | 8.6 | 9.3 | 10.0 | 8.7 |
-| ENS | 51 | Precip in | 0.00 | 0.00 | 0.00 | 0.00 | 0.01 | 0.00 |
-| GEFS | 31 | High °F | 43.9 | 44.5 | 44.9 | 45.2 | 45.4 | 44.8 |
-| GEFS | 31 | Low °F | 34.0 | 34.3 | 34.7 | 35.0 | 35.5 | 34.8 |
-| GEFS | 31 | Wind kt | 10.9 | 11.3 | 11.7 | 12.2 | 12.8 | 11.8 |
-| GEFS | 31 | Precip in | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| HRRRCAST | 18 | Precip in | 0.00 | 0.00 | 0.00 | 0.01 | 0.01 | 0.01 |
-| REFS | 14 | Precip in | 0.00 | 0.00 | 0.00 | 0.00 | 0.01 | 0.00 |
-
-Share of members reaching each 24-h precip amount:
-
-| Ensemble | ≥0.01" | ≥0.10" | ≥0.25" | ≥0.50" |
-| --- | --: | --: | --: | --: |
-| ENS | 4% | 0% | 0% | 0% |
-| GEFS | 0% | 0% | 0% | 0% |
-| HRRRCAST | 0% | 0% | 0% | 0% |
-| REFS | 7% | 0% | 0% | 0% |
-
-NBM QMD calibrated 24-h precip percentiles: p10 0.00", p25 0.00", p50 0.00", p75 0.00", p90 0.00"
-
-## Chance of measurable precip (≥0.01") on the target day
-
-6-hour blocks in UTC. Brier 6h = this period's Brier score of the 6-hour chances (lower is better; number of blocks verified in brackets).
-
-| Source | Basis | 06-12 | 12-18 | 18-00 | 00-06 | 24 h | Brier 6h (n) |
-| --- | --- | --: | --: | --: | --: | --: | --: |
-| GFS_MOS | GFS MOS P06 | 1% | 1% | 0% | 0% | 1% to 2% | 0.07 (28) |
-| NBM | NBS P06 | 0% | 0% | 1% | 9% | 9% to 10% | 0.07 (28) |
-| ENS | member fraction | 0% | 0% | 0% | 4% | 4% | 0.12 (28) |
-| GEFS | member fraction | 0% | 0% | 0% | 0% | 0% | 0.10 (28) |
-| HRRRCAST | member fraction | — | — | — | — | 0% | — |
-| REFS | member fraction | — | — | — | — | 7% | — |
-| NBM_QMD | NBM QMD | 0% | 0% | 0% | 0% | 4% | 0.07 (28) |
-
-For reference, always forecasting the period's observed frequency (18% of 6-h blocks wet) scores Brier 0.15.
+- High °F weights: GFS 0.39, IFS 0.33, HRRR 0.28
+- Low °F weights: HRRR 0.59, IFS 0.22, GFS 0.19
+- Wind kt weights: GFS 0.43, IFS 0.32, HRRR 0.25
+- Precip in weights: GFS 0.44, IFS 0.33, HRRR 0.23
 
 ## Hourly guidance through the target day
 
@@ -114,187 +78,155 @@ Each model's values at each valid time (UTC; local time alongside). HRRR, RRFS, 
 
 Dewpoint and relative humidity (context, not scored): the models' 2 m dewpoint (GFS_MOS, NBM and USL from their own guidance; ENS and GEFS the mean of their members). Moist air (a high dewpoint) slows the overnight cooling, and the low rarely falls far below the evening dewpoint on a calm night; RH near 100% means fog or low cloud is possible.
 
-Cloud cover (context, not scored): total cloud cover from each model's own output; GFS_MOS gives categories (clear 0, few 19, scattered 44, broken 75, overcast 100) and the ensembles the mean of their members. * = averaged over the preceding interval rather than instantaneous. Clouds overnight hold the low up; clouds by day hold the high down.
-
 Temperature (°F):
 
-| UTC | Local (EST) | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-09 06Z | Wed 01:00 | 32.4 | 33.7 | 40.1 | 34.6 | 39.6 | 37.0 | 34.0 | 34.0 | 35.5 | 38.0 |
-| 12-09 07Z | Wed 02:00 | 31.9 | 33.1 |  | 33.6 |  |  |  | 34.0 | 34.7 | 37.4 |
-| 12-09 08Z | Wed 03:00 | 31.7 | 32.4 |  | 32.7 |  |  |  | 33.0 | 33.7 | 36.8 |
-| 12-09 09Z | Wed 04:00 | 31.6 | 32.1 | 38.6 | 31.7 | 38.4 | 35.0 | 31.0 | 32.0 | 32.8 | 36.2 |
-| 12-09 10Z | Wed 05:00 | 31.5 | 31.9 |  | 30.7 |  |  |  | 31.0 | 31.5 | 35.6 |
-| 12-09 11Z | Wed 06:00 | 31.3 | 31.6 |  | 30.2 |  |  |  | 30.0 | 30.3 | 35.0 |
-| 12-09 12Z | Wed 07:00 | 31.2 | 31.8 | 36.8 | 30.0 | 37.0 | 35.0 | 30.0 | 30.0 | 30.3 | 34.7 |
-| 12-09 13Z | Wed 08:00 | 31.0 | 32.5 |  | 30.1 |  |  |  | 30.0 | 32.2 | 35.0 |
-| 12-09 14Z | Wed 09:00 | 33.2 | 33.1 |  | 33.0 |  |  |  | 32.0 | 35.4 | 35.7 |
-| 12-09 15Z | Wed 10:00 | 36.3 | 34.2 | 38.4 | 37.3 | 38.5 | 41.0 | 37.0 | 36.0 | 38.4 | 36.8 |
-| 12-09 16Z | Wed 11:00 | 39.5 | 35.4 |  | 41.0 |  |  |  | 39.0 | 41.1 | 38.9 |
-| 12-09 17Z | Wed 12:00 | 42.3 | 36.3 |  | 43.6 |  |  |  | 43.0 | 43.7 | 41.3 |
-| 12-09 18Z | Wed 13:00 | 43.7 | 37.7 | 44.3 | 45.4 | 45.1 | 47.0 | 45.0 | 44.0 | 45.4 | 43.3 |
-| 12-09 19Z | Wed 14:00 | 44.4 | 38.9 |  | 46.5 |  |  |  | 46.0 | 46.0 | 44.3 |
-| 12-09 20Z | Wed 15:00 | 44.5 | 39.5 |  | 46.1 |  |  |  | 46.0 | 45.6 | 44.8 |
-| 12-09 21Z | Wed 16:00 | 42.6 | 38.8 | 46.6 | 44.9 | 46.7 | 48.0 | 46.0 | 46.0 | 44.7 | 44.7 |
-| 12-09 22Z | Wed 17:00 | 39.4 | 36.4 |  | 40.5 |  |  |  | 42.0 | 43.0 | 43.9 |
-| 12-09 23Z | Wed 18:00 | 38.1 | 35.5 |  | 38.4 |  |  |  | 41.0 | 40.6 | 42.5 |
-| 12-10 00Z | Wed 19:00 | 36.6 | 34.8 | 41.9 | 38.6 | 44.1 | 43.0 | 38.0 | 38.0 | 38.9 | 41.3 |
-| 12-10 01Z | Wed 20:00 | 36.3 | 35.4 |  | 38.6 |  |  |  | 37.0 | 38.4 | 40.8 |
-| 12-10 02Z | Wed 21:00 | 35.2 | 35.5 |  | 38.9 |  |  |  | 36.0 | 38.4 | 40.4 |
-| 12-10 03Z | Wed 22:00 | 34.3 | 35.6 | 41.9 | 39.4 | 41.9 | 41.0 | 36.0 | 35.0 | 38.4 | 40.2 |
-| 12-10 04Z | Wed 23:00 | 33.9 | 36.0 |  | 39.2 |  |  |  | 34.0 | 37.9 | 39.9 |
-| 12-10 05Z | Thu 00:00 | 34.2 | 36.3 |  | 38.7 |  |  |  | 36.0 | 37.4 | 39.8 |
-| 12-10 06Z | Thu 01:00 | 35.1 | 36.2 | 41.4 | 37.3 | 41.5 | 40.0 | 35.0 | 35.0 | 36.9 | 39.6 |
+| UTC | Local (EST) | HRRR | IFS | GFS |
+| --- | --- | --: | --: | --: |
+| 12-10 06Z | Thu 01:00 | 35.1 | 39.9 | 41.9 |
+| 12-10 07Z | Thu 02:00 | 34.0 |  |  |
+| 12-10 08Z | Thu 03:00 | 34.3 |  |  |
+| 12-10 09Z | Thu 04:00 | 33.9 | 40.6 | 41.5 |
+| 12-10 10Z | Thu 05:00 | 34.6 |  |  |
+| 12-10 11Z | Thu 06:00 | 33.0 |  |  |
+| 12-10 12Z | Thu 07:00 | 31.9 | 38.1 | 40.6 |
+| 12-10 13Z | Thu 08:00 | 31.5 |  |  |
+| 12-10 14Z | Thu 09:00 | 33.9 |  |  |
+| 12-10 15Z | Thu 10:00 | 37.5 | 39.9 | 41.7 |
+| 12-10 16Z | Thu 11:00 | 40.6 |  |  |
+| 12-10 17Z | Thu 12:00 | 42.9 |  |  |
+| 12-10 18Z | Thu 13:00 | 44.8 | 44.6 | 46.5 |
+| 12-10 19Z | Thu 14:00 | 45.7 |  |  |
+| 12-10 20Z | Thu 15:00 | 45.6 |  |  |
+| 12-10 21Z | Thu 16:00 | 44.1 | 43.7 | 46.0 |
+| 12-10 22Z | Thu 17:00 | 40.1 |  |  |
+| 12-10 23Z | Thu 18:00 | 37.7 |  |  |
+| 12-11 00Z | Thu 19:00 | 38.1 | 44.3 | 44.1 |
+| 12-11 01Z | Thu 20:00 | 36.5 |  |  |
+| 12-11 02Z | Thu 21:00 | 35.4 |  |  |
+| 12-11 03Z | Thu 22:00 | 35.5 | 43.0 | 43.3 |
+| 12-11 04Z | Thu 23:00 | 36.9 |  |  |
+| 12-11 05Z | Fri 00:00 | 36.7 |  |  |
+| 12-11 06Z | Fri 01:00 | 36.8 | 43.0 | 43.2 |
 
 Dewpoint (°F):
 
-| UTC | Local (EST) | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-09 06Z | Wed 01:00 | 31.7 | 32.4 | 33.0 | 28.0 | 29.9 | 26.0 | 27.0 | 28.0 | 28.2 | 28.8 |
-| 12-09 07Z | Wed 02:00 | 31.2 | 32.2 |  | 28.0 |  |  |  | 28.0 | 28.4 | 29.0 |
-| 12-09 08Z | Wed 03:00 | 31.0 | 31.8 |  | 28.1 |  |  |  | 27.0 | 28.7 | 29.2 |
-| 12-09 09Z | Wed 04:00 | 31.0 | 31.6 | 34.1 | 28.1 | 31.0 | 25.0 | 27.0 | 27.0 | 28.7 | 29.2 |
-| 12-09 10Z | Wed 05:00 | 31.0 | 31.5 |  | 27.8 |  |  |  | 27.0 | 28.2 | 29.2 |
-| 12-09 11Z | Wed 06:00 | 30.8 | 31.4 |  | 27.8 |  |  |  | 26.0 | 27.5 | 29.0 |
-| 12-09 12Z | Wed 07:00 | 30.7 | 31.6 | 33.7 | 28.0 | 30.4 | 26.0 | 27.0 | 26.0 | 27.5 | 28.8 |
-| 12-09 13Z | Wed 08:00 | 30.5 | 32.2 |  | 28.0 |  |  |  | 26.0 | 28.6 | 28.7 |
-| 12-09 14Z | Wed 09:00 | 32.0 | 32.8 |  | 29.4 |  |  |  | 26.0 | 30.3 | 28.7 |
-| 12-09 15Z | Wed 10:00 | 33.8 | 33.6 | 32.9 | 31.4 | 28.0 | 29.0 | 30.0 | 27.0 | 31.7 | 28.7 |
-| 12-09 16Z | Wed 11:00 | 35.4 | 34.2 |  | 33.0 |  |  |  | 28.0 | 32.7 | 28.7 |
-| 12-09 17Z | Wed 12:00 | 36.1 | 34.8 |  | 34.3 |  |  |  | 29.0 | 33.5 | 28.4 |
-| 12-09 18Z | Wed 13:00 | 36.3 | 35.4 | 34.9 | 34.6 | 27.1 | 28.0 | 32.0 | 30.0 | 33.9 | 28.2 |
-| 12-09 19Z | Wed 14:00 | 35.9 | 35.6 |  | 34.3 |  |  |  | 30.0 | 34.1 | 28.4 |
-| 12-09 20Z | Wed 15:00 | 36.0 | 35.1 |  | 33.7 |  |  |  | 30.0 | 34.3 | 28.8 |
-| 12-09 21Z | Wed 16:00 | 36.1 | 34.7 | 34.6 | 34.4 | 28.8 | 28.0 | 32.0 | 29.0 | 34.2 | 29.1 |
-| 12-09 22Z | Wed 17:00 | 35.6 | 34.1 |  | 34.2 |  |  |  | 29.0 | 33.9 | 29.1 |
-| 12-09 23Z | Wed 18:00 | 35.5 | 33.6 |  | 33.7 |  |  |  | 29.0 | 33.2 | 28.9 |
-| 12-10 00Z | Wed 19:00 | 35.3 | 33.4 | 36.3 | 33.1 | 27.3 | 29.0 | 29.0 | 28.0 | 32.5 | 28.8 |
-| 12-10 01Z | Wed 20:00 | 35.0 | 33.3 |  | 32.1 |  |  |  | 28.0 | 32.0 | 28.9 |
-| 12-10 02Z | Wed 21:00 | 34.2 | 33.5 |  | 31.5 |  |  |  | 27.0 | 31.5 | 29.2 |
-| 12-10 03Z | Wed 22:00 | 33.3 | 33.5 | 34.3 | 31.4 | 30.6 | 29.0 | 28.0 | 27.0 | 31.3 | 29.5 |
-| 12-10 04Z | Wed 23:00 | 33.0 | 33.9 |  | 31.4 |  |  |  | 27.0 | 31.4 | 30.0 |
-| 12-10 05Z | Thu 00:00 | 33.4 | 34.2 |  | 31.6 |  |  |  | 28.0 | 31.8 | 30.5 |
-| 12-10 06Z | Thu 01:00 | 34.1 | 34.4 | 34.4 | 32.3 | 31.9 | 30.0 | 29.0 | 28.0 | 32.0 | 31.0 |
+| UTC | Local (EST) | HRRR | IFS |
+| --- | --- | --: | --: |
+| 12-10 06Z | Thu 01:00 | 33.9 | 34.9 |
+| 12-10 07Z | Thu 02:00 | 32.9 |  |
+| 12-10 08Z | Thu 03:00 | 33.3 |  |
+| 12-10 09Z | Thu 04:00 | 33.2 | 35.3 |
+| 12-10 10Z | Thu 05:00 | 34.0 |  |
+| 12-10 11Z | Thu 06:00 | 32.5 |  |
+| 12-10 12Z | Thu 07:00 | 31.4 | 34.6 |
+| 12-10 13Z | Thu 08:00 | 30.9 |  |
+| 12-10 14Z | Thu 09:00 | 32.2 |  |
+| 12-10 15Z | Thu 10:00 | 33.6 | 34.1 |
+| 12-10 16Z | Thu 11:00 | 33.5 |  |
+| 12-10 17Z | Thu 12:00 | 32.1 |  |
+| 12-10 18Z | Thu 13:00 | 31.5 | 32.1 |
+| 12-10 19Z | Thu 14:00 | 32.6 |  |
+| 12-10 20Z | Thu 15:00 | 32.9 |  |
+| 12-10 21Z | Thu 16:00 | 34.5 | 36.1 |
+| 12-10 22Z | Thu 17:00 | 35.5 |  |
+| 12-10 23Z | Thu 18:00 | 35.6 |  |
+| 12-11 00Z | Thu 19:00 | 36.2 | 36.7 |
+| 12-11 01Z | Thu 20:00 | 34.1 |  |
+| 12-11 02Z | Thu 21:00 | 34.0 |  |
+| 12-11 03Z | Thu 22:00 | 35.2 | 37.7 |
+| 12-11 04Z | Thu 23:00 | 35.6 |  |
+| 12-11 05Z | Fri 00:00 | 35.3 |  |
+| 12-11 06Z | Fri 01:00 | 34.7 | 32.1 |
 
 Relative humidity (%), from each model's temperature and dewpoint (ensembles: the mean of their members' RH):
 
-| UTC | Local (EST) | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-09 06Z | Wed 01:00 | 97 | 95 | 76 | 77 | 68 | 64 | 75 | 78 | 75 | 69 |
-| 12-09 07Z | Wed 02:00 | 97 | 96 |  | 80 |  |  |  | 78 | 78 | 72 |
-| 12-09 08Z | Wed 03:00 | 97 | 98 |  | 83 |  |  |  | 78 | 82 | 74 |
-| 12-09 09Z | Wed 04:00 | 98 | 98 | 84 | 86 | 74 | 67 | 85 | 82 | 85 | 76 |
-| 12-09 10Z | Wed 05:00 | 98 | 98 |  | 89 |  |  |  | 85 | 87 | 77 |
-| 12-09 11Z | Wed 06:00 | 98 | 99 |  | 91 |  |  |  | 85 | 89 | 79 |
-| 12-09 12Z | Wed 07:00 | 98 | 99 | 88 | 92 | 77 | 69 | 88 | 85 | 89 | 79 |
-| 12-09 13Z | Wed 08:00 | 98 | 99 |  | 92 |  |  |  | 85 | 86 | 78 |
-| 12-09 14Z | Wed 09:00 | 95 | 99 |  | 86 |  |  |  | 78 | 82 | 76 |
-| 12-09 15Z | Wed 10:00 | 91 | 98 | 80 | 79 | 66 | 62 | 76 | 70 | 77 | 72 |
-| 12-09 16Z | Wed 11:00 | 85 | 95 |  | 73 |  |  |  | 64 | 72 | 67 |
-| 12-09 17Z | Wed 12:00 | 79 | 94 |  | 70 |  |  |  | 57 | 67 | 60 |
-| 12-09 18Z | Wed 13:00 | 75 | 91 | 69 | 66 | 49 | 47 | 60 | 58 | 64 | 55 |
-| 12-09 19Z | Wed 14:00 | 72 | 88 |  | 62 |  |  |  | 53 | 63 | 53 |
-| 12-09 20Z | Wed 15:00 | 72 | 84 |  | 62 |  |  |  | 53 | 64 | 53 |
-| 12-09 21Z | Wed 16:00 | 78 | 85 | 63 | 66 | 50 | 46 | 58 | 51 | 66 | 54 |
-| 12-09 22Z | Wed 17:00 | 86 | 91 |  | 78 |  |  |  | 60 | 70 | 56 |
-| 12-09 23Z | Wed 18:00 | 90 | 93 |  | 83 |  |  |  | 62 | 75 | 58 |
-| 12-10 00Z | Wed 19:00 | 95 | 95 | 80 | 80 | 51 | 57 | 70 | 67 | 78 | 61 |
-| 12-10 01Z | Wed 20:00 | 95 | 92 |  | 77 |  |  |  | 70 | 78 | 63 |
-| 12-10 02Z | Wed 21:00 | 96 | 92 |  | 75 |  |  |  | 70 | 76 | 64 |
-| 12-10 03Z | Wed 22:00 | 96 | 92 | 74 | 73 | 64 | 62 | 72 | 72 | 76 | 66 |
-| 12-10 04Z | Wed 23:00 | 96 | 92 |  | 73 |  |  |  | 75 | 77 | 67 |
-| 12-10 05Z | Thu 00:00 | 97 | 92 |  | 75 |  |  |  | 72 | 80 | 69 |
-| 12-10 06Z | Thu 01:00 | 96 | 93 | 76 | 82 | 68 | 67 | 79 | 75 | 82 | 71 |
+| UTC | Local (EST) | HRRR | IFS |
+| --- | --- | --: | --: |
+| 12-10 06Z | Thu 01:00 | 95 | 82 |
+| 12-10 07Z | Thu 02:00 | 96 |  |
+| 12-10 08Z | Thu 03:00 | 96 |  |
+| 12-10 09Z | Thu 04:00 | 97 | 81 |
+| 12-10 10Z | Thu 05:00 | 98 |  |
+| 12-10 11Z | Thu 06:00 | 98 |  |
+| 12-10 12Z | Thu 07:00 | 98 | 87 |
+| 12-10 13Z | Thu 08:00 | 98 |  |
+| 12-10 14Z | Thu 09:00 | 93 |  |
+| 12-10 15Z | Thu 10:00 | 86 | 80 |
+| 12-10 16Z | Thu 11:00 | 76 |  |
+| 12-10 17Z | Thu 12:00 | 65 |  |
+| 12-10 18Z | Thu 13:00 | 59 | 61 |
+| 12-10 19Z | Thu 14:00 | 60 |  |
+| 12-10 20Z | Thu 15:00 | 61 |  |
+| 12-10 21Z | Thu 16:00 | 69 | 74 |
+| 12-10 22Z | Thu 17:00 | 83 |  |
+| 12-10 23Z | Thu 18:00 | 92 |  |
+| 12-11 00Z | Thu 19:00 | 93 | 74 |
+| 12-11 01Z | Thu 20:00 | 91 |  |
+| 12-11 02Z | Thu 21:00 | 95 |  |
+| 12-11 03Z | Thu 22:00 | 99 | 81 |
+| 12-11 04Z | Thu 23:00 | 95 |  |
+| 12-11 05Z | Fri 00:00 | 95 |  |
+| 12-11 06Z | Fri 01:00 | 92 | 65 |
 
 Wind speed (kt) at the hour:
 
-| UTC | Local (EST) | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-09 06Z | Wed 01:00 | 5.9 | 5.9 | 10.7 | 7.0 | 11.9 | 9.0 | 8.0 | 7.0 | 8.3 | 11.0 |
-| 12-09 07Z | Wed 02:00 | 5.9 | 5.7 |  | 6.7 |  |  |  | 7.0 | 7.7 | 10.1 |
-| 12-09 08Z | Wed 03:00 | 5.4 | 5.0 |  | 6.3 |  |  |  | 6.0 | 6.9 | 8.8 |
-| 12-09 09Z | Wed 04:00 | 4.8 | 4.9 | 7.9 | 5.7 | 8.3 | 6.0 | 6.0 | 6.0 | 5.9 | 7.6 |
-| 12-09 10Z | Wed 05:00 | 3.9 | 3.4 |  | 4.8 |  |  |  | 5.0 | 4.7 | 6.5 |
-| 12-09 11Z | Wed 06:00 | 3.5 | 2.9 |  | 4.1 |  |  |  | 5.0 | 3.5 | 5.5 |
-| 12-09 12Z | Wed 07:00 | 3.6 | 3.0 | 5.9 | 3.8 | 5.3 | 4.0 | 4.0 | 5.0 | 2.9 | 4.9 |
-| 12-09 13Z | Wed 08:00 | 3.4 | 2.9 |  | 4.4 |  |  |  | 5.0 | 2.7 | 4.9 |
-| 12-09 14Z | Wed 09:00 | 3.8 | 3.3 |  | 4.9 |  |  |  | 6.0 | 2.8 | 5.2 |
-| 12-09 15Z | Wed 10:00 | 4.1 | 3.9 | 5.0 | 3.0 | 5.5 | 5.0 | 5.0 | 6.0 | 3.1 | 5.4 |
-| 12-09 16Z | Wed 11:00 | 4.4 | 4.6 |  | 2.9 |  |  |  | 7.0 | 3.7 | 5.3 |
-| 12-09 17Z | Wed 12:00 | 5.0 | 5.2 |  | 3.2 |  |  |  | 7.0 | 4.5 | 5.1 |
-| 12-09 18Z | Wed 13:00 | 6.3 | 5.9 | 3.2 | 4.3 | 4.8 | 6.0 | 5.0 | 7.0 | 5.1 | 4.9 |
-| 12-09 19Z | Wed 14:00 | 6.3 | 6.6 |  | 5.2 |  |  |  | 7.0 | 5.3 | 4.7 |
-| 12-09 20Z | Wed 15:00 | 6.0 | 6.4 |  | 5.5 |  |  |  | 7.0 | 5.2 | 4.5 |
-| 12-09 21Z | Wed 16:00 | 5.8 | 5.8 | 4.7 | 3.8 | 5.8 | 6.0 | 6.0 | 7.0 | 5.3 | 4.7 |
-| 12-09 22Z | Wed 17:00 | 5.3 | 5.3 |  | 4.9 |  |  |  | 7.0 | 5.5 | 5.3 |
-| 12-09 23Z | Wed 18:00 | 5.0 | 4.7 |  | 5.5 |  |  |  | 7.0 | 5.7 | 6.1 |
-| 12-10 00Z | Wed 19:00 | 4.6 | 4.5 | 6.0 | 5.9 | 7.3 | 5.0 | 6.0 | 7.0 | 5.8 | 6.7 |
-| 12-10 01Z | Wed 20:00 | 4.6 | 4.5 |  | 5.7 |  |  |  | 7.0 | 5.7 | 6.9 |
-| 12-10 02Z | Wed 21:00 | 4.7 | 3.7 |  | 5.1 |  |  |  | 7.0 | 5.4 | 6.9 |
-| 12-10 03Z | Wed 22:00 | 4.3 | 1.8 | 6.5 | 5.4 | 8.3 | 6.0 | 6.0 | 7.0 | 5.2 | 6.9 |
-| 12-10 04Z | Wed 23:00 | 4.3 | 2.6 |  | 4.3 |  |  |  | 7.0 | 4.9 | 6.6 |
-| 12-10 05Z | Thu 00:00 | 4.2 | 3.1 |  | 4.1 |  |  |  | 6.0 | 4.6 | 6.3 |
-| 12-10 06Z | Thu 01:00 | 4.4 | 1.1 | 4.6 | 2.7 | 5.6 | 4.0 | 5.0 | 6.0 | 4.3 | 5.9 |
+| UTC | Local (EST) | HRRR | IFS | GFS |
+| --- | --- | --: | --: | --: |
+| 12-10 06Z | Thu 01:00 | 4.3 | 5.0 | 5.8 |
+| 12-10 07Z | Thu 02:00 | 4.5 |  |  |
+| 12-10 08Z | Thu 03:00 | 4.5 |  |  |
+| 12-10 09Z | Thu 04:00 | 4.4 | 4.1 | 5.6 |
+| 12-10 10Z | Thu 05:00 | 4.4 |  |  |
+| 12-10 11Z | Thu 06:00 | 4.3 |  |  |
+| 12-10 12Z | Thu 07:00 | 3.9 | 4.5 | 5.9 |
+| 12-10 13Z | Thu 08:00 | 3.9 |  |  |
+| 12-10 14Z | Thu 09:00 | 3.5 |  |  |
+| 12-10 15Z | Thu 10:00 | 4.4 | 4.7 | 7.4 |
+| 12-10 16Z | Thu 11:00 | 5.3 |  |  |
+| 12-10 17Z | Thu 12:00 | 6.0 |  |  |
+| 12-10 18Z | Thu 13:00 | 6.1 | 3.0 | 6.5 |
+| 12-10 19Z | Thu 14:00 | 6.1 |  |  |
+| 12-10 20Z | Thu 15:00 | 5.8 |  |  |
+| 12-10 21Z | Thu 16:00 | 5.0 | 4.8 | 6.1 |
+| 12-10 22Z | Thu 17:00 | 4.0 |  |  |
+| 12-10 23Z | Thu 18:00 | 4.4 |  |  |
+| 12-11 00Z | Thu 19:00 | 6.8 | 3.7 | 3.7 |
+| 12-11 01Z | Thu 20:00 | 7.2 |  |  |
+| 12-11 02Z | Thu 21:00 | 6.4 |  |  |
+| 12-11 03Z | Thu 22:00 | 5.7 | 6.8 | 6.1 |
+| 12-11 04Z | Thu 23:00 | 4.4 |  |  |
+| 12-11 05Z | Fri 00:00 | 4.9 |  |  |
+| 12-11 06Z | Fri 01:00 | 5.5 | 8.4 | 8.2 |
 
 Precipitation (in), accumulated since the start of the day (06Z):
 
-| UTC | Local (EST) | HRRR | RRFS | IFS | IFS_HRES | GFS | USL | ENS | GEFS |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-09 06Z | Wed 01:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-09 07Z | Wed 02:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 08Z | Wed 03:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 09Z | Wed 04:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-09 10Z | Wed 05:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 11Z | Wed 06:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 12Z | Wed 07:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-09 13Z | Wed 08:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 14Z | Wed 09:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 15Z | Wed 10:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-09 16Z | Wed 11:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 17Z | Wed 12:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 18Z | Wed 13:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-09 19Z | Wed 14:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 20Z | Wed 15:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 21Z | Wed 16:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-09 22Z | Wed 17:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-09 23Z | Wed 18:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-10 00Z | Wed 19:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-10 01Z | Wed 20:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-10 02Z | Wed 21:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-10 03Z | Wed 22:00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
-| 12-10 04Z | Wed 23:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-10 05Z | Thu 00:00 | 0.00 | 0.00 |  | 0.00 |  | 0.00 | 0.00 | 0.00 |
-| 12-10 06Z | Thu 01:00 | 0.00 | 0.00 | 0.00 | 0.01 | 0.00 | 0.00 | 0.00 | 0.00 |
-
-Total cloud cover (%):
-
-| UTC | Local (EST) | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-09 06Z | Wed 01:00 | 3 | 0 | 0 | 0 | 1 | 0 | 2 | 5 | 1 | 5 |
-| 12-09 07Z | Wed 02:00 | 3 | 0 |  | 0 |  |  | 9 | 3 | 1 | 3 |
-| 12-09 08Z | Wed 03:00 | 5 | 1 |  | 0 |  |  | 13 | 1 | 1 | 1 |
-| 12-09 09Z | Wed 04:00 | 8 | 4 | 20 | 0 | 3 | 0 | 12 | 0 | 1 | 0 |
-| 12-09 10Z | Wed 05:00 | 12 | 21 |  | 2 |  |  | 18 | 0 | 5 | 1 |
-| 12-09 11Z | Wed 06:00 | 11 | 30 |  | 16 |  |  | 23 | 0 | 10 | 3 |
-| 12-09 12Z | Wed 07:00 | 12 | 37 | 88 | 34 | 3 | 0 | 27 | 0 | 13 | 4 |
-| 12-09 13Z | Wed 08:00 | 10 | 48 |  | 27 |  |  | 26 | 0 | 11 | 4 |
-| 12-09 14Z | Wed 09:00 | 8 | 79 |  | 19 |  |  | 24 | 0 | 7 | 4 |
-| 12-09 15Z | Wed 10:00 | 11 | 99 | 22 | 1 | 0 | 0 | 27 | 0 | 4 | 4 |
-| 12-09 16Z | Wed 11:00 | 10 | 100 |  | 0 |  |  | 26 | 0 | 2 | 2 |
-| 12-09 17Z | Wed 12:00 | 13 | 100 |  | 0 |  |  | 21 | 0 | 1 | 1 |
-| 12-09 18Z | Wed 13:00 | 23 | 100 | 0 | 0 | 0 | 19 | 23 | 0 | 0 | 0 |
-| 12-09 19Z | Wed 14:00 | 10 | 98 |  | 0 |  |  | 18 | 0 | 5 | 0 |
-| 12-09 20Z | Wed 15:00 | 100 | 59 |  | 0 |  |  | 22 | 0 | 11 | 1 |
-| 12-09 21Z | Wed 16:00 | 100 | 8 | 0 | 0 | 71 | 75 | 25 | 2 | 18 | 3 |
-| 12-09 22Z | Wed 17:00 | 100 | 40 |  | 1 |  |  | 40 | 18 | 38 | 17 |
-| 12-09 23Z | Wed 18:00 | 100 | 99 |  | 100 |  |  | 67 | 34 | 65 | 37 |
-| 12-10 00Z | Wed 19:00 | 100 | 100 | 100 | 100 | 100 | 100 | 87 | 51 | 85 | 55 |
-| 12-10 01Z | Wed 20:00 | 100 | 100 |  | 100 |  |  |  | 67 | 90 | 69 |
-| 12-10 02Z | Wed 21:00 | 100 | 100 |  | 100 |  |  |  | 84 | 93 | 82 |
-| 12-10 03Z | Wed 22:00 | 100 | 100 | 100 | 100 | 100 | 100 | 83 | 100 | 95 | 91 |
-| 12-10 04Z | Wed 23:00 | 100 | 100 |  | 100 |  |  |  | 100 | 93 | 94 |
-| 12-10 05Z | Thu 00:00 | 100 | 100 |  | 98 |  |  |  | 100 | 89 | 95 |
-| 12-10 06Z | Thu 01:00 | 100 | 100 | 100 | 100 | 89 | 100 | 86 | 100 | 85 | 95 |
+| UTC | Local (EST) | HRRR | IFS | GFS |
+| --- | --- | --: | --: | --: |
+| 12-10 06Z | Thu 01:00 | 0.00 | 0.00 | 0.00 |
+| 12-10 07Z | Thu 02:00 | 0.00 |  |  |
+| 12-10 08Z | Thu 03:00 | 0.00 |  |  |
+| 12-10 09Z | Thu 04:00 | 0.00 | 0.00 | 0.00 |
+| 12-10 10Z | Thu 05:00 | 0.00 |  |  |
+| 12-10 11Z | Thu 06:00 | 0.00 |  |  |
+| 12-10 12Z | Thu 07:00 | 0.00 | 0.00 | 0.00 |
+| 12-10 13Z | Thu 08:00 | 0.00 |  |  |
+| 12-10 14Z | Thu 09:00 | 0.00 |  |  |
+| 12-10 15Z | Thu 10:00 | 0.00 | 0.00 | 0.00 |
+| 12-10 16Z | Thu 11:00 | 0.00 |  |  |
+| 12-10 17Z | Thu 12:00 | 0.00 |  |  |
+| 12-10 18Z | Thu 13:00 | 0.00 | 0.00 | 0.00 |
+| 12-10 19Z | Thu 14:00 | 0.00 |  |  |
+| 12-10 20Z | Thu 15:00 | 0.00 |  |  |
+| 12-10 21Z | Thu 16:00 | 0.00 | 0.00 | 0.00 |
+| 12-10 22Z | Thu 17:00 | 0.00 |  |  |
+| 12-10 23Z | Thu 18:00 | 0.00 |  |  |
+| 12-11 00Z | Thu 19:00 | 0.00 | 0.00 | 0.00 |
+| 12-11 01Z | Thu 20:00 | 0.00 |  |  |
+| 12-11 02Z | Thu 21:00 | 0.00 |  |  |
+| 12-11 03Z | Thu 22:00 | 0.00 | 0.01 | 0.00 |
+| 12-11 04Z | Thu 23:00 | 0.00 |  |  |
+| 12-11 05Z | Fri 00:00 | 0.00 |  |  |
+| 12-11 06Z | Fri 01:00 | 0.00 | 0.02 | 0.00 |
 
 ## Track record this period
 
@@ -302,19 +234,19 @@ Since 2026-11-08 at KCLE (forecast - observed, so negative bias = too cold / too
 
 | Model | Days | Pts/day | Bias high | Bias low | Bias wind | Bias precip | MAE high | MAE low | MAE wind | MAE precip |
 | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| USL | 7 | 6.3 | +1.0 | +0.9 | +3.0 | +0.05 | 1.8 | 1.4 | 3.0 | 0.06 |
-| CONSENSUS | 30 | 6.6 | +0.2 | -0.3 | -0.8 | +0.04 | 1.6 | 2.1 | 1.6 | 0.08 |
-| NBM | 30 | 8.1 | -0.5 | -1.0 | -4.5 | -0.03 | 2.1 | 2.4 | 4.6 | 0.05 |
-| ENS | 7 | 8.5 | -1.2 | +0.7 | -6.1 | +0.12 | 1.9 | 1.2 | 6.1 | 0.12 |
-| IFS_HRES | 30 | 9.3 | -1.6 | +0.7 | -5.9 | +0.07 | 1.8 | 2.0 | 5.9 | 0.09 |
-| RRFS | 30 | 9.3 | -1.5 | +1.1 | -5.4 | +0.01 | 2.0 | 2.3 | 5.6 | 0.08 |
-| GFS_MOS | 30 | 9.6 | +2.5 | +1.3 | -3.9 | +0.05 | 2.6 | 2.6 | 4.2 | 0.10 |
-| GEFS | 7 | 10.2 | -2.6 | +3.0 | -4.2 | +0.10 | 2.6 | 3.3 | 4.2 | 0.10 |
-| HRRR | 30 | 10.5 | -1.5 | +0.6 | -4.5 | +0.12 | 3.1 | 2.7 | 4.7 | 0.15 |
-| GFS | 30 | 11.2 | -1.2 | +5.2 | -2.2 | +0.02 | 2.3 | 5.2 | 2.3 | 0.07 |
-| IFS | 30 | 12.0 | -1.9 | +4.7 | -2.9 | +0.06 | 2.7 | 4.8 | 3.4 | 0.10 |
+| USL | 8 | 5.7 | +0.7 | +0.6 | +2.5 | +0.04 | 1.7 | 1.3 | 2.5 | 0.05 |
+| CONSENSUS | 31 | 6.5 | +0.1 | -0.3 | -1.0 | +0.04 | 1.6 | 2.0 | 1.7 | 0.07 |
+| NBM | 31 | 8.1 | -0.6 | -1.1 | -4.7 | -0.02 | 2.0 | 2.5 | 4.7 | 0.05 |
+| ENS | 8 | 8.2 | -1.1 | +0.4 | -6.5 | +0.10 | 1.7 | 1.2 | 6.5 | 0.10 |
+| IFS_HRES | 31 | 9.2 | -1.6 | +0.6 | -6.1 | +0.06 | 1.7 | 1.9 | 6.1 | 0.09 |
+| RRFS | 31 | 9.3 | -1.6 | +1.2 | -5.5 | +0.01 | 2.1 | 2.2 | 5.7 | 0.08 |
+| GFS_MOS | 31 | 9.5 | +2.5 | +1.1 | -4.0 | +0.05 | 2.6 | 2.5 | 4.3 | 0.10 |
+| GEFS | 8 | 9.9 | -2.5 | +3.0 | -4.6 | +0.08 | 2.5 | 3.2 | 4.6 | 0.08 |
+| HRRR | 31 | 10.5 | -1.8 | +0.7 | -4.6 | +0.11 | 3.3 | 2.7 | 4.8 | 0.14 |
+| GFS | 31 | 11.1 | -1.1 | +5.1 | -2.4 | +0.02 | 2.1 | 5.1 | 2.6 | 0.07 |
+| IFS | 31 | 11.9 | -1.9 | +4.5 | -3.3 | +0.06 | 2.6 | 4.7 | 3.7 | 0.09 |
 
-## Daily verification (all 30 days this period)
+## Daily verification (all 31 days this period)
 
 One row per day; "h" = hindcast day (before the first forecast day for this city). On hindcast days the CONSENSUS is reconstructed: what the current method would have submitted using only the earlier days' track record.
 
@@ -352,6 +284,7 @@ Error points (lower is better):
 | 12-05 | 10.6 | 4.4 | 8.9 | 4.6 | 6.9 | 6.0 | 6.0 | 4.1 | 6.2 | 6.9 | 1.2 | CONSENSUS |
 | 12-06 | 10.3 | 7.9 | 11.1 | 11.2 | 3.6 | 13.1 | 9.1 | 5.8 | 9.8 | 8.9 | 4.3 | GFS |
 | 12-07 | 27.6 | 13.0 | 12.3 | 7.5 | 12.8 | 9.3 | 7.4 | 14.2 | 11.4 | 9.4 | 10.8 | NBM |
+| 12-08 | 10.5 | 8.5 | 8.5 | 6.5 | 8.5 | 6.0 | 8.5 | 2.0 | 6.5 | 8.5 | 4.0 | USL |
 
 High °F: observed (~ = still preliminary) and each model's error (forecast - observed, as submitted):
 
@@ -387,6 +320,7 @@ High °F: observed (~ = still preliminary) and each model's error (forecast - ob
 | 12-05 | 58 | -3 | -1 | -4 | +1 | -4 | +3 | -2 | -1 | -2 | -4 | +0 |
 | 12-06 | 61 | -1 | +0 | -2 | -1 | -1 | +4 | +2 | +1 | -1 | -1 | +1 |
 | 12-07 | 52 | +7 | +2 | -1 | +0 | -1 | +3 | +2 | +6 | +2 | +0 | +4 |
+| 12-08 | 47 | -5 | -3 | -1 | -1 | +0 | +2 | -2 | -1 | -1 | -2 | -1 |
 
 Low °F: observed (~ = still preliminary) and each model's error (forecast - observed, as submitted):
 
@@ -422,6 +356,7 @@ Low °F: observed (~ = still preliminary) and each model's error (forecast - obs
 | 12-05 | 48 | -3 | +1 | +3 | +0 | +1 | +1 | -2 | +1 | +1 | +1 | +0 |
 | 12-06 | 49 | -1 | +1 | -1 | -2 | +0 | -1 | -2 | +0 | +0 | -1 | -1 |
 | 12-07 | 31 | +3 | +2 | +8 | +0 | +8 | +3 | +1 | +2 | +1 | +4 | +1 |
+| 12-08 | 30 | +2 | +2 | +3 | -1 | +5 | -1 | -3 | -1 | -1 | +3 | -1 |
 
 Wind kt: observed (~ = still preliminary) and each model's error (forecast - observed, as submitted):
 
@@ -457,6 +392,7 @@ Wind kt: observed (~ = still preliminary) and each model's error (forecast - obs
 | 12-05 | 12 | -2 | -4 | -3 | -4 | -3 | -4 | -4 | +1 | -4 | -3 | +0 |
 | 12-06 | 26 | -7 | -7 | -5 | -7 | -2 | -4 | -5 | +8 | -8 | -6 | +0 |
 | 12-07 | 27 | -8 | -10 | -5 | -11 | -2 | -5 | -8 | +2 | -10 | -6 | -3 |
+| 12-08 | 20 | -7 | -7 | -9 | -9 | -7 | -6 | -7 | +0 | -9 | -7 | -4 |
 
 Precip in: observed (~ = still preliminary) and each model's error (forecast - observed, as submitted):
 
@@ -492,6 +428,7 @@ Precip in: observed (~ = still preliminary) and each model's error (forecast - o
 | 12-05 | 0.00 | +0.09 | +0.01 | +0.01 | +0.04 | +0.01 | +0.00 | +0.00 | +0.04 | +0.03 | +0.01 | +0.03 |
 | 12-06 | 0.43 | +0.41 | -0.17 | +0.49 | +0.40 | +0.09 | +0.54 | -0.13 | -0.04 | +0.41 | +0.32 | +0.16 |
 | 12-07 | 0.03 | +0.60 | +0.11 | +0.02 | +0.05 | +0.07 | +0.02 | +0.01 | +0.15 | +0.09 | +0.06 | +0.12 |
+| 12-08 | 0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 | +0.00 |
 
 ## Clouds (context only, not scored)
 
@@ -499,16 +436,16 @@ Each scored run's total cloud cover vs the observed cloud cover, in percentage p
 
 | Model | Days | Night bias | Night MAE | Day bias | Day MAE |
 | --- | --: | --: | --: | --: | --: |
-| HRRR | 30 | +8 | 17 | +3 | 11 |
-| RRFS | 30 | +3 | 13 | -8 | 16 |
-| IFS | 30 | +6 | 14 | +1 | 10 |
-| IFS_HRES | 30 | +3 | 13 | +0 | 9 |
-| GFS | 30 | +4 | 14 | -1 | 13 |
-| GFS_MOS | 30 | -15 | 24 | -15 | 19 |
-| NBM | 30 | -3 | 10 | -12 | 14 |
-| USL | 7 | +1 | 12 | +1 | 10 |
-| ENS | 7 | +0 | 10 | +4 | 7 |
-| GEFS | 7 | +1 | 7 | -3 | 11 |
+| HRRR | 31 | +8 | 16 | +7 | 13 |
+| RRFS | 31 | +2 | 12 | -6 | 16 |
+| IFS | 31 | +5 | 13 | +2 | 10 |
+| IFS_HRES | 31 | +2 | 12 | +0 | 9 |
+| GFS | 31 | +3 | 13 | +2 | 15 |
+| GFS_MOS | 31 | -15 | 23 | -15 | 19 |
+| NBM | 31 | -3 | 9 | -11 | 13 |
+| USL | 8 | +1 | 10 | +2 | 10 |
+| ENS | 8 | -1 | 9 | +5 | 7 |
+| GEFS | 8 | +0 | 7 | -2 | 10 |
 
 Night clouds: observed and each model's error (forecast - observed, percentage points):
 
@@ -544,6 +481,7 @@ Night clouds: observed and each model's error (forecast - observed, percentage p
 | 12-05 | 70% | 73% | +30 | +18 | +24 | +13 | +16 | +30 | +5 | +1 | +4 | +0 |
 | 12-06 | 95% | 100% | +5 | +1 | +2 | +2 | +2 | +5 | -11 | +1 | +4 | +2 |
 | 12-07 | 97% | 98% | +3 | +3 | -8 | +2 | +3 | +3 | -8 | +3 | +2 | -4 |
+| 12-08 | 7% | 25% | +5 | -5 | -5 | -7 | -4 | -7 | -3 | -1 | -7 | -7 |
 
 Day clouds: observed and each model's error (forecast - observed, percentage points):
 
@@ -579,6 +517,7 @@ Day clouds: observed and each model's error (forecast - observed, percentage poi
 | 12-05 | 94% | 95% | +6 | +0 | +3 | +2 | +6 | +6 | -8 | +4 | +4 | +2 |
 | 12-06 | 97% | — | +3 | +3 | +3 | +3 | +3 | +3 | -8 | +2 | +3 | +1 |
 | 12-07 | 100% | 100% | -10 | -35 | -4 | -3 | -20 | -22 | -29 | -20 | -8 | -29 |
+| 12-08 | 19% | 20% | +44 | +12 | +16 | +8 | +36 | -19 | +2 | +11 | +9 | +0 |
 
 ## Dewpoint (context only, not scored)
 
@@ -586,16 +525,16 @@ Each scored run's 2 m dewpoint vs the observed dewpoint, in °F (forecast - obse
 
 | Model | Days | Night bias | Night MAE | Day bias | Day MAE |
 | --- | --: | --: | --: | --: | --: |
-| HRRR | 30 | +2.1 | 2.1 | +1.6 | 2.4 |
-| RRFS | 30 | +2.0 | 2.2 | +2.3 | 2.5 |
-| IFS | 30 | +3.0 | 3.3 | +2.5 | 2.7 |
-| IFS_HRES | 30 | +1.1 | 1.6 | +1.0 | 1.3 |
-| GFS | 30 | +0.9 | 1.6 | -0.2 | 1.1 |
-| GFS_MOS | 30 | +0.1 | 2.0 | +0.2 | 1.4 |
-| NBM | 30 | +0.0 | 1.3 | +0.6 | 1.2 |
-| USL | 7 | -0.9 | 1.4 | -0.9 | 1.2 |
-| ENS | 7 | +1.1 | 1.4 | +0.9 | 0.9 |
-| GEFS | 7 | -0.6 | 1.6 | -1.0 | 1.2 |
+| HRRR | 31 | +2.2 | 2.2 | +1.8 | 2.5 |
+| RRFS | 31 | +2.1 | 2.3 | +2.5 | 2.7 |
+| IFS | 31 | +3.0 | 3.2 | +2.5 | 2.7 |
+| IFS_HRES | 31 | +0.9 | 1.6 | +1.0 | 1.2 |
+| GFS | 31 | +0.8 | 1.5 | -0.4 | 1.2 |
+| GFS_MOS | 31 | -0.2 | 2.1 | +0.0 | 1.5 |
+| NBM | 31 | -0.2 | 1.4 | +0.4 | 1.2 |
+| USL | 8 | -1.1 | 1.5 | -1.2 | 1.5 |
+| ENS | 8 | +0.8 | 1.3 | +0.9 | 0.9 |
+| GEFS | 8 | -0.5 | 1.4 | -1.1 | 1.3 |
 
 Night dewpoint: observed mean (°F) and each model's error (forecast - observed, °F):
 
@@ -631,6 +570,7 @@ Night dewpoint: observed mean (°F) and each model's error (forecast - observed,
 | 12-05 | 52.2 | +0.5 | +0.4 | -0.3 | +0.3 | -1.7 | -1.9 | +0.1 | -0.9 | +1.5 | -1.7 |
 | 12-06 | 49.1 | +0.7 | +0.3 | -1.7 | -1.6 | -2.0 | -0.1 | -1.9 | -2.4 | -0.8 | -2.9 |
 | 12-07 | 40.6 | +5.7 | +1.4 | +1.5 | +0.9 | -0.2 | +5.2 | +2.0 | +1.2 | +3.5 | -0.1 |
+| 12-08 | 26.8 | +3.2 | +3.5 | +2.7 | -1.6 | +0.7 | -3.6 | -2.8 | -2.1 | -0.9 | +0.2 |
 
 Day dewpoint: observed mean (°F) and each model's error (forecast - observed, °F):
 
@@ -666,6 +606,7 @@ Day dewpoint: observed mean (°F) and each model's error (forecast - observed, �
 | 12-05 | 52.2 | -3.0 | +0.6 | -1.3 | -0.1 | -2.7 | -2.1 | -1.9 | -2.5 | +1.0 | -2.8 |
 | 12-06 | 52.9 | +1.1 | +2.6 | -0.1 | +1.6 | -1.1 | -1.2 | +0.1 | -1.5 | +2.2 | -1.5 |
 | 12-07 | 26.9 | +3.9 | +2.6 | +4.2 | -0.3 | -0.3 | +3.0 | +1.4 | +0.8 | +0.1 | +0.6 |
+| 12-08 | 27.3 | +4.2 | +4.7 | +2.5 | -0.1 | -2.0 | -2.7 | -1.4 | -2.6 | +0.6 | -1.7 |
 
 ## Daily verification of precip chances
 
@@ -680,122 +621,55 @@ Chance (%) of ≥0.01" in each 6-hour block, 06-12/12-18/18-00/00-06 UTC, agains
 | 12-05 | 0.00" (dry) | 17/9/0/5 | 8/4/7/6 | 18/24/24/12 | 19/13/3/0 | 24h 11% | 24h 29% | 8/4/4/0 |
 | 12-06 | 0.43" (wet: 18-00, 00-06) | 1/54/100/83 | 3/67/100/77 | 35/100/100/96 | 0/81/100/100 | 24h 100% | 24h 100% | 0/63/97/74 |
 | 12-07 | 0.03" (wet: 06-12, 12-18) | 83/5/0/1 | 75/15/2/1 | 100/18/0/0 | 94/19/0/0 | 24h 50% | 24h 93% | 70/15/0/0 |
+| 12-08 | 0.00" (dry) | 2/1/1/0 | 0/0/0/0 | 0/0/0/0 | 0/0/0/0 | 24h 17% | 24h 0% | 0/0/0/0 |
 
-## Today so far (2026-12-08, through 2026-12-08T22:51Z)
+## Today so far (2026-12-09, through 2026-12-09T12:51Z)
 
-This is the day in progress (not the target day), scored against the runs submitted before its deadline. Observed so far: high 46.0 °F, low 30.0 °F, max wind 17 kt, precip 0.00" (17 hourly obs).
+This is the day in progress (not the target day), scored against the runs submitted before its deadline. Observed so far: high 35.1 °F, low 32.0 °F, max wind 7 kt, precip 0.00" (6 hourly obs).
 
 Temp bias/MAE are over the hourly obs so far. High/low columns show the model's daily value and (in brackets) its difference from the observed extreme so far; "pending" means the model's expected time of that extreme hasn't passed, so the observed value can still change.
 
 | Model | Run | Temp bias | Temp MAE | High (err) | Low (err) | Wind bias | Precip so far | Precip err |
 | --- | --- | --: | --: | --: | --: | --: | --: | --: |
-| HRRR | 07/18Z | -1.6 | 2.7 | 42 (-4) | 32 (+2) | -1.5 | 0.00 | +0.00 |
-| RRFS | 07/18Z | -0.7 | 2.1 | 44 (-2) | 32 (+2) | -1.8 | 0.00 | +0.00 |
-| IFS | 07/12Z | +1.9 | 2.4 | 46 (+0) | 33 (+3) | -0.8 | 0.00 | +0.00 |
-| IFS_HRES | 07/12Z | -0.6 | 0.7 | 46 (+0) | 29 (-1) | -2.4 | 0.00 | +0.00 |
-| GFS | 07/18Z | +3.3 | 3.3 | 47 (+1) | 35 (+5) | +0.5 | 0.00 | +0.00 |
-| GFS_MOS | 07/18Z | +2.1 | 2.1 | 49 (+3) | 29 (-1) | +0.1 | — | — |
-| NBM | 07/22Z | -1.3 | 1.5 | 45 (-1) | 27 (-3) | -0.5 | — | — |
-| USL | 07/22Z | -0.7 | 0.9 | 46 (+0) | 29 (-1) | -0.9 | 0.00 | +0.00 |
-| ENS | 07/12Z | -0.2 | 0.5 | 46 (+0) | 29 (-1) | -1.9 | 0.00 | +0.00 |
-| GEFS | 07/18Z | +1.3 | 2.3 | 45 (-1) | 33 (+3) | -0.1 | 0.00 | +0.00 |
+| HRRR | 08/18Z | -1.5 | 1.5 | 44 (+9) pending | 31 (-1) pending | -1.3 | 0.00 | +0.00 |
+| RRFS | 08/18Z | -0.8 | 0.8 | 40 (+4) pending | 32 (+0) | -1.6 | 0.00 | +0.00 |
+| IFS | 08/12Z | +5.0 | 5.0 | 47 (+12) pending | 35 (+3) | +1.8 | 0.00 | +0.00 |
+| IFS_HRES | 08/12Z | -1.8 | 2.1 | 46 (+11) pending | 30 (-2) pending | -0.5 | 0.00 | +0.00 |
+| GFS | 08/18Z | +5.0 | 5.0 | 47 (+12) pending | 36 (+4) | +1.8 | 0.00 | +0.00 |
+| GFS_MOS | 08/18Z | +2.5 | 2.5 | 49 (+14) pending | 32 (+0) | +0.0 | — | — |
+| NBM | 08/22Z | -1.8 | 1.8 | 47 (+12) pending | 29 (-3) pending | -0.1 | — | — |
+| USL | 08/22Z | -1.7 | 2.1 | 47 (+12) pending | 29 (-3) | +0.0 | 0.00 | +0.00 |
+| ENS | 08/12Z | -1.0 | 1.5 | 46 (+11) pending | 30 (-2) | -0.8 | 0.00 | +0.00 |
+| GEFS | 08/18Z | +2.7 | 2.7 | 45 (+10) pending | 35 (+3) | +1.2 | 0.00 | +0.00 |
 
-## Clouds so far today (2026-12-08, observed vs forecast)
+## Clouds so far today (2026-12-09, observed vs forecast)
 
 Cloud cover (%) each hour of the day in progress. GOES = satellite cloud fraction within 15 km of the station (GOES-19 Clear Sky Mask, the scan nearest the top of the hour); at night it relies on infrared and often misses low stratus and fog, so trust METAR then. METAR = the station's sky cover (highest layer: FEW 19, SCT 44, BKN 75, OVC 100; automated stations see only up to 12,000 ft), from the report nearest the hour. Model columns are the runs submitted for today (* = averaged over the preceding interval). Context only, not scored.
 
 | UTC | Local (EST) | GOES | METAR | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
 | --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-08 06Z | Tue 01:00 | 24 |  | 9 | 12 | 8 | 0 | 5 | 0 | 9 | 6 | 0 | 1 |
-| 12-08 07Z | Tue 02:00 | 29 | 0 | 8 | 2 |  | 0 |  |  | 2 | 6 | 0 | 1 |
-| 12-08 08Z | Tue 03:00 | 27 | 0 | 5 | 0 |  | 0 |  |  | 2 | 7 | 0 | 0 |
-| 12-08 09Z | Tue 04:00 | 28 | 0 | 5 | 0 | 0 | 0 | 4 | 0 | 2 | 7 | 0 | 0 |
-| 12-08 10Z | Tue 05:00 | 23 | 0 | 9 | 0 |  | 0 |  |  | 2 | 7 | 0 | 0 |
-| 12-08 11Z | Tue 06:00 | 21 | 0 | 26 | 0 |  | 0 |  |  | 4 | 6 | 0 | 0 |
-| 12-08 12Z | Tue 07:00 | 21 | 0 | 22 | 2 | 0 | 0 | 0 | 0 | 10 | 5 | 0 | 0 |
-| 12-08 13Z | Tue 08:00 | 17 | 0 | 22 | 2 |  | 0 |  |  | 7 | 4 | 0 | 0 |
-| 12-08 14Z | Tue 09:00 | 13 | 0 | 21 | 3 |  | 0 |  |  | 6 | 3 | 1 | 0 |
-| 12-08 15Z | Tue 10:00 | 0 | 0 | 13 | 2 | 0 | 0 | 5 | 0 | 3 | 2 | 2 | 0 |
-| 12-08 16Z | Tue 11:00 | 0 | 0 | 15 | 0 |  | 0 |  |  | 1 | 4 | 19 | 6 |
-| 12-08 17Z | Tue 12:00 | 0 | 19 | 100 | 0 |  | 19 |  |  | 19 | 11 | 43 | 13 |
-| 12-08 18Z | Tue 13:00 | 9 | 19 | 100 | 1 | 67 | 66 | 97 | 0 | 31 | 21 | 58 | 22 |
-| 12-08 19Z | Tue 14:00 | 44 | 44 | 100 | 92 |  | 77 |  |  | 33 | 44 | 55 | 33 |
-| 12-08 20Z | Tue 15:00 | 95 | 44 | 100 | 78 |  | 45 |  |  | 42 | 78 | 43 | 46 |
-| 12-08 21Z | Tue 16:00 | 2 | 44 | 100 | 100 | 58 | 36 | 95 | 0 | 50 | 99 | 33 | 54 |
-| 12-08 22Z | Tue 17:00 | 4 | 44 | 81 | 100 |  | 60 |  |  | 46 | 100 | 30 | 56 |
-| 12-08 23Z | Tue 18:00 | 4 | 19 | 28 | 96 |  | 47 |  |  | 34 | 91 | 29 | 53 |
+| 12-09 06Z | Wed 01:00 | 21 |  | 3 | 0 | 0 | 0 | 1 | 0 | 2 | 5 | 1 | 5 |
+| 12-09 07Z | Wed 02:00 | 20 | 0 | 3 | 0 |  | 0 |  |  | 9 | 3 | 1 | 3 |
+| 12-09 08Z | Wed 03:00 | 21 |  | 5 | 1 |  | 0 |  |  | 13 | 1 | 1 | 1 |
+| 12-09 09Z | Wed 04:00 | 24 | 0 | 8 | 4 | 20 | 0 | 3 | 0 | 12 | 0 | 1 | 0 |
+| 12-09 10Z | Wed 05:00 | 42 | 0 | 12 | 21 |  | 2 |  |  | 18 | 0 | 5 | 1 |
+| 12-09 11Z | Wed 06:00 | 69 | 75 | 11 | 30 |  | 16 |  |  | 23 | 0 | 10 | 3 |
+| 12-09 12Z | Wed 07:00 | 98 | 100 | 12 | 37 | 88 | 34 | 3 | 0 | 27 | 0 | 13 | 4 |
+| 12-09 13Z | Wed 08:00 | 99 | 100 | 10 | 48 |  | 27 |  |  | 26 | 0 | 11 | 4 |
 
-## Dewpoint so far today (2026-12-08, observed vs forecast)
+## Dewpoint so far today (2026-12-09, observed vs forecast)
 
 Observed dewpoint (°F) and RH (%) from the METAR nearest each hour, against the dewpoint of the runs submitted for today. Bias so far = forecast - observed over the hours both have (positive = too moist). A model running too moist often runs its low too warm, too dry its low too cold. Context only, not scored.
 
 | UTC | Local (EST) | Obs Td | Obs RH | HRRR | RRFS | IFS | IFS_HRES | GFS | GFS_MOS | NBM | USL | ENS | GEFS |
 | --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-08 07Z | Tue 02:00 | 26.1 | 82 | 30.0 | 30.1 |  | 25.4 |  |  |  | 26.0 | 26.4 | 27.8 |
-| 12-08 08Z | Tue 03:00 | 27.0 | 85 | 29.9 | 30.3 |  | 25.4 |  |  |  | 25.0 | 26.2 | 27.5 |
-| 12-08 09Z | Tue 04:00 | 27.0 | 85 | 29.9 | 30.5 | 29.1 | 25.3 | 28.1 | 23.0 | 24.0 | 25.0 | 26.0 | 27.2 |
-| 12-08 10Z | Tue 05:00 | 27.0 | 85 | 30.2 | 30.3 |  | 25.1 |  |  |  | 24.0 | 25.7 | 26.8 |
-| 12-08 11Z | Tue 06:00 | 27.0 | 88 | 30.0 | 30.4 |  | 24.9 |  |  |  | 24.0 | 25.4 | 26.2 |
-| 12-08 12Z | Tue 07:00 | 27.0 | 88 | 29.9 | 30.6 | 28.4 | 24.9 | 25.6 | 22.0 | 23.0 | 23.0 | 25.5 | 25.7 |
-| 12-08 13Z | Tue 08:00 | 27.0 | 88 | 29.7 | 30.6 |  | 24.8 |  |  |  | 23.0 | 26.1 | 25.4 |
-| 12-08 14Z | Tue 09:00 | 27.0 | 82 | 30.0 | 31.0 |  | 26.3 |  |  |  | 23.0 | 26.9 | 25.2 |
-| 12-08 15Z | Tue 10:00 | 28.9 | 78 | 30.6 | 31.2 | 29.3 | 27.2 | 24.6 | 25.0 | 25.0 | 24.0 | 27.6 | 25.1 |
-| 12-08 16Z | Tue 11:00 | 30.0 | 70 | 31.1 | 31.8 |  | 28.0 |  |  |  | 25.0 | 28.2 | 25.3 |
-| 12-08 17Z | Tue 12:00 | 28.9 | 59 | 31.2 | 32.5 |  | 28.0 |  |  |  | 25.0 | 28.3 | 25.4 |
-| 12-08 18Z | Tue 13:00 | 27.0 | 49 | 31.5 | 32.3 | 29.8 | 27.6 | 24.3 | 25.0 | 27.0 | 25.0 | 28.2 | 25.3 |
-| 12-08 19Z | Tue 14:00 | 25.0 | 43 | 32.3 | 32.7 |  | 27.6 |  |  |  | 26.0 | 28.3 | 25.7 |
-| 12-08 20Z | Tue 15:00 | 26.1 | 45 | 33.3 | 32.9 |  | 28.0 |  |  |  | 26.0 | 28.7 | 26.4 |
-| 12-08 21Z | Tue 16:00 | 26.1 | 45 | 33.8 | 33.5 | 31.6 | 28.0 | 27.9 | 25.0 | 27.0 | 26.0 | 28.8 | 27.0 |
-| 12-08 22Z | Tue 17:00 | 27.0 | 51 | 34.5 | 33.7 |  | 26.4 |  |  |  | 27.0 | 28.5 | 27.3 |
-| 12-08 23Z | Tue 18:00 | 27.0 | 55 | 34.3 | 33.5 |  | 26.2 |  |  |  | 27.0 | 28.0 | 27.5 |
-| Bias so far |  |  |  | +4.2 | +4.5 | +2.4 | -0.7 | -1.1 | -3.2 | -2.0 | -2.2 | +0.1 | -0.8 |
-
-## Newest runs vs obs so far today (2026-12-08)
-
-The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-12-08 23:50Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
-
-How each run is doing so far (forecast - observed; Hours = hours compared). Cloud bias is in percentage points against the METAR sky cover. Precip = the run's total since its first valid time / what was observed over the same span:
-
-| Model | Run | From | Hours | Temp bias | Temp MAE | Submitted run temp bias | Td bias | Wind bias | Cloud bias | Precip fcst / obs |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| HRRR | 08/18Z | 19Z | 5 | -3.9 | 3.9 | -5.2 | +5.9 | -1.5 | -16 | 0.00 / 0.00 |
-| RRFS | 08/18Z | 19Z | 5 | -3.1 | 3.1 | -3.7 | +6.7 | -2.5 | +1 | 0.00 / 0.00 |
-| IFS | 08/12Z | 15Z | 3 | +0.4 | 0.9 | +0.4 | +5.3 | -2.9 | +27 | 0.00 / 0.00 |
-| GFS | 08/18Z | 21Z | 1 | -0.4 | 0.4 | +0.1 | +1.2 | +1.2 | +53 | 0.00 / 0.00 |
-| GFS_MOS | 08/18Z | 00Z | 0 | — | — | — | — | — | — | — |
-| NBM | 08/22Z | 03Z | 0 | — | — | — | — | — | — | — |
-
-Rest of today (after the last report to 06Z; hourly values, so 3-hourly guidance can miss the true extreme). Day high/low = the run's extreme for the rest of the day combined with the observed high 46.0 / low 30.0 °F so far:
-
-| Model | Run | Hours left | Max T | Min T | Max wind | Day high | Day low |
-| --- | --- | --: | --: | --: | --: | --: | --: |
-| HRRR | 08/18Z | 7 | 36.7 | 32.4 | 8.6 | 46.0 | 30.0 |
-| RRFS | 08/18Z | 7 | 37.5 | 33.7 | 8.5 | 46.0 | 30.0 |
-| IFS | 08/12Z | 3 | 42.7 | 40.1 | 10.7 | 46.0 | 30.0 |
-| GFS | 08/18Z | 3 | 42.0 | 39.6 | 12.8 | 46.0 | 30.0 |
-| GFS_MOS | 08/18Z | 3 | 42.0 | 37.0 | 11.0 | 46.0 | 30.0 |
-| NBM | 08/22Z | 2 | 36.0 | 34.0 | 9.0 | 46.0 | 30.0 |
-
-Hour by hour (°F, kt; obs blank after the last report):
-
-| UTC | Local (EST) | Obs T | Obs Td | Obs wind | HRRR T | HRRR Td | HRRR wind | RRFS T | RRFS Td | RRFS wind | IFS T | IFS Td | IFS wind | GFS T | GFS Td | GFS wind | GFS_MOS T | GFS_MOS Td | GFS_MOS wind | NBM T | NBM Td | NBM wind |
-| --- | --- | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: | --: |
-| 12-08 15Z | Tue 10:00 | 35.1 | 28.9 | 14 |  |  |  |  |  |  | 36.9 | 31.3 | 11 |  |  |  |  |  |  |  |  |  |
-| 12-08 16Z | Tue 11:00 | 39.0 | 30.0 | 12 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-08 17Z | Tue 12:00 | 42.1 | 28.9 | 13 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-08 18Z | Tue 13:00 | 45.0 | 27.0 | 16 |  |  |  |  |  |  | 44.2 | 32.7 | 11 |  |  |  |  |  |  |  |  |  |
-| 12-08 19Z | Tue 14:00 | 46.0 | 25.0 | 17 | 43.4 | 29.0 | 13 | 44.2 | 31.7 | 11 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-08 20Z | Tue 15:00 | 46.0 | 26.1 | 12 | 43.3 | 31.3 | 12 | 44.1 | 32.6 | 11 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-08 21Z | Tue 16:00 | 46.0 | 26.1 | 12 | 41.7 | 32.7 | 12 | 42.4 | 32.9 | 10 | 46.1 | 34.0 | 11 | 45.6 | 27.3 | 13 |  |  |  |  |  |  |
-| 12-08 22Z | Tue 17:00 | 44.1 | 27.0 | 12 | 38.8 | 33.9 | 10 | 39.7 | 33.6 | 8 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-08 23Z | Tue 18:00 | 42.1 | 27.0 | 9 | 37.4 | 33.8 | 8 | 38.3 | 34.0 | 8 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-09 00Z | Tue 19:00 |  |  |  | 36.7 | 33.7 | 8 | 37.5 | 34.2 | 8 | 42.7 | 32.4 | 10 | 42.0 | 27.6 | 13 | 42.0 | 26.0 | 11 |  |  |  |
-| 12-09 01Z | Tue 20:00 |  |  |  | 36.0 | 33.8 | 9 | 36.8 | 34.2 | 8 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-09 02Z | Tue 21:00 |  |  |  | 35.2 | 33.5 | 9 | 36.2 | 34.1 | 8 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-09 03Z | Tue 22:00 |  |  |  | 34.5 | 33.2 | 8 | 35.6 | 33.7 | 7 | 41.3 | 32.2 | 10 | 40.3 | 28.5 | 13 | 39.0 | 26.0 | 11 | 36.0 | 27.0 | 9 |
-| 12-09 04Z | Tue 23:00 |  |  |  | 33.8 | 32.8 | 7 | 35.0 | 33.4 | 7 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-09 05Z | Wed 00:00 |  |  |  | 33.0 | 32.2 | 6 | 34.3 | 32.8 | 6 |  |  |  |  |  |  |  |  |  |  |  |  |
-| 12-09 06Z | Wed 01:00 |  |  |  | 32.4 | 31.7 | 6 | 33.7 | 32.4 | 6 | 40.1 | 33.0 | 11 | 39.6 | 29.9 | 12 | 37.0 | 26.0 | 9 | 34.0 | 27.0 | 8 |
+| 12-09 07Z | Wed 02:00 | 28.0 | 81 | 31.2 | 32.2 |  | 28.0 |  |  |  | 28.0 | 28.4 | 29.0 |
+| 12-09 09Z | Wed 04:00 | 28.0 | 81 | 31.0 | 31.6 | 34.1 | 28.1 | 31.0 | 25.0 | 27.0 | 27.0 | 28.7 | 29.2 |
+| 12-09 10Z | Wed 05:00 | 28.0 | 85 | 31.0 | 31.5 |  | 27.8 |  |  |  | 27.0 | 28.2 | 29.2 |
+| 12-09 11Z | Wed 06:00 | 28.0 | 85 | 30.8 | 31.4 |  | 27.8 |  |  |  | 26.0 | 27.5 | 29.0 |
+| 12-09 12Z | Wed 07:00 | 28.9 | 81 | 30.7 | 31.6 | 33.7 | 28.0 | 30.4 | 26.0 | 27.0 | 26.0 | 27.5 | 28.8 |
+| 12-09 13Z | Wed 08:00 | 28.4 | 80 | 30.5 | 32.2 |  | 28.0 |  |  |  | 26.0 | 28.6 | 28.7 |
+| Bias so far |  |  |  | +2.7 | +3.5 | +5.5 | -0.3 | +2.2 | -2.9 | -1.4 | -1.5 | -0.1 | +0.8 |
 
 ## Raw data
 
