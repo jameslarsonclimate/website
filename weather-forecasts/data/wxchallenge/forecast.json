@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T19:00:12+00:00",
+  "generated_at_utc": "2026-12-09T19:30:11+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -884,7 +884,7 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T06",
+      "init_time_utc": "2026-12-09T12",
       "valid_range_utc": [
         "2026-12-10T06",
         "2026-12-11T06"
@@ -892,12 +892,12 @@
       "note": null,
       "precip_only": true,
       "pop": {
-        "p24": 0.032,
+        "p24": 0.003,
         "blocks": {
           "06-12": 0.0,
           "12-18": 0.0,
-          "18-00": 0.002,
-          "00-06": 0.028
+          "18-00": 0.0,
+          "00-06": 0.005
         },
         "n_members": null,
         "basis": "NBM QMD",
@@ -1025,7 +1025,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-09T19:00:12+00:00",
+    "checked_at_utc": "2026-12-09T19:30:11+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1124,6 +1124,15 @@
         "tmax_f": 47.0,
         "tmin_f": 33.0,
         "wind_max_kt": 6.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-09T12"
+      }
+    },
+    "NBM_QMD": {
+      "12": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-09T12"
       }
