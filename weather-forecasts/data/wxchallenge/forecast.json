@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T22:48:09+00:00",
+  "generated_at_utc": "2026-12-09T23:00:06+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -108,18 +108,18 @@
       "temp_source": "hourly 2 m T (Open-Meteo ecmwf_ifs, 9 km)"
     },
     "GFS": {
-      "tmax_f": 47.1,
-      "tmin_f": 39.1,
-      "wind_max_kt": 6.8,
+      "tmax_f": 46.8,
+      "tmin_f": 39.5,
+      "wind_max_kt": 6.7,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T12",
+      "init_time_utc": "2026-12-09T18",
       "valid_range_utc": [
         "2026-12-10T06",
         "2026-12-11T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 8.2,
+      "wind_max_kt_06z": 8.8,
       "wind_window_utc": [
         "2026-12-10T05",
         "2026-12-11T05"
@@ -171,11 +171,11 @@
         "2026-12-11T05"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 6,
+      "pop06_max_pct": 5,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.06,
+          "06-12": 0.05,
           "12-18": 0.02,
           "18-00": 0.01,
           "00-06": 0.02
@@ -183,12 +183,12 @@
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.06,
-          0.106
+          0.05,
+          0.097
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-09T21",
+      "init_time_utc": "2026-12-09T22",
       "valid_range_utc": [
         "2026-12-10T06",
         "2026-12-11T06"
@@ -1025,7 +1025,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-09T22:48:09+00:00",
+    "checked_at_utc": "2026-12-09T23:00:06+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1079,6 +1079,13 @@
         "wind_max_kt": 6.8,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-09T12"
+      },
+      "18": {
+        "tmax_f": 46.8,
+        "tmin_f": 39.5,
+        "wind_max_kt": 6.7,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-09T18"
       }
     },
     "GFS_MOS": {
