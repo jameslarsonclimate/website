@@ -34,7 +34,9 @@ the pipeline so the new forecast goes up right away.
 
   python wxc_claude.py auto              what the schedule runs: the live forecast in its
                                          window; otherwise a new city's study and hindcasts
-  python wxc_claude.py live [--dry-run]  forecast the next day now (--dry-run: print, don't save)
+  python wxc_claude.py live [--dry-run | --force]
+                                         forecast the next day now (--dry-run: print, don't save;
+                                         --force: save even if this run slot has one)
   python wxc_claude.py late DATE         forecast DATE now from the current brief, after its
                                          deadline (marked "late"; counts as a live day)
   python wxc_claude.py hindcast [--days N] [--dry-run]
@@ -558,6 +560,15 @@ def forecast_prompt(brief: str, afd: str, notes: Optional[str], day: date, as_of
     ])
 
 
+def show(rec: dict, note: str):
+    """A forecast, short and readable (getClaudeForecast in the terminal)."""
+    f, meta = rec["forecast"], rec.get("call") or {}
+    cost = f", ~${meta['cost_usd']:.2f}" if meta.get("cost_usd") else ""
+    print(f"\n{rec['station']} {rec['target_date']}  ({rec['slot']} run, {note})\n"
+          f"  High {f['tmax_f']}  Low {f['tmin_f']}  Wind {f['wind_max_kt']} kt  Precip {f['precip_in']:.2f}\"\n"
+          f"  {rec['summary']}\n  ({meta.get('seconds', '?')} s{cost})\n")
+
+
 def make_forecast(station, day: date, as_of: datetime, brief: str, kind: str, call=None,
                   dry_run=False, brief_info=None, slot: Optional[str] = None) -> Optional[dict]:
     call = call or call_claude
@@ -565,8 +576,6 @@ def make_forecast(station, day: date, as_of: datetime, brief: str, kind: str, ca
     notes, ver = notes_at(station.icao, as_of)
     prompt = forecast_prompt(brief, afd, notes, day, as_of)
     digest = hashlib.sha256(prompt.encode()).hexdigest()[:16]
-    if dry_run:
-        print(f"--- prompt for {day} ({kind}): {len(prompt):,} chars, notes {ver}, sha {digest}")
     INPUTS_DIR.mkdir(parents=True, exist_ok=True)
     tag = f"_{slot}" if slot and kind == "live" else ""
     (INPUTS_DIR / f"{station.icao}_{day}_{kind}{tag}{'_dry' if dry_run else ''}.md").write_text(prompt)
@@ -590,14 +599,18 @@ def make_forecast(station, day: date, as_of: datetime, brief: str, kind: str, ca
            "reasoning": out.get("reasoning", ""), "notes_version": ver, "input_sha": digest,
            "brief": brief_info or {}, "call": out.get("_meta")}
     if kind == "live" and _now() >= _deadline(day):
+        if dry_run:
+            show(rec, "not saved; finished after the 00Z deadline")
+            return rec
         log("missed_deadline", station=station.icao, day=day.isoformat(), issued=rec["issued_at_utc"])
         return None
     if dry_run:
-        print(json.dumps({k: rec[k] for k in ("forecast", "summary", "notes_version", "call")}, indent=1))
+        show(rec, "not saved")
         return rec
     _append(RUNS, rec)
     log("forecast", station=station.icao, day=day.isoformat(), kind=kind, **fc)
     if kind in ("live", "late"):
+        show(rec, "saved; on the website after the pipeline run it starts now")
         _kick_pipeline()          # team.json's "next" (the page's tomorrow column) goes up now
     return rec
 
@@ -705,18 +718,21 @@ def slot_done(icao: str, day: date, slot: str) -> bool:
                and rec_slot(r) == slot for r in read_runs())
 
 
-def live(dry_run=False, call=None, now: Optional[datetime] = None) -> Optional[dict]:
+def live(dry_run=False, call=None, now: Optional[datetime] = None, force=False) -> Optional[dict]:
+    """The forecast for the next deadline's day, in the run slot due now. force: save one even
+    when that slot is done already (a newer forecast in the same slot replaces it on the page) or
+    before the first slot (filed as the first slot)."""
     import wxc_stations
     station = wxc_stations.get_station()
     now = now or _now()
     day = now.date() + timedelta(days=1)
     slot = slot_for(now, day)
     if slot is None:
-        if not dry_run:
+        if not (dry_run or force):
             print(f"Before the first run slot ({SLOTS[0][0]}) for {day}: nothing to do.")
             return None
         slot = SLOTS[0][0]
-    if not dry_run and slot_done(station.icao, day, slot):
+    if not (dry_run or force) and slot_done(station.icao, day, slot):
         print(f"Already forecast {station.icao} {day} in the {slot} slot.")
         return None
     brief = _brief_fresh(day)
@@ -731,6 +747,8 @@ def live(dry_run=False, call=None, now: Optional[datetime] = None) -> Optional[d
         fc = _load("forecast.json") or {}
         if (fc.get("meta") or {}).get("target_date") != day.isoformat():
             log("no_brief", station=station.icao, day=day.isoformat())
+            print(f"No brief for {day} yet: the pipeline writes the next day's brief from 12Z "
+                  f"(brief.md is for {(fc.get('meta') or {}).get('target_date')}).")
             return None
         brief = wxc_brief.BRIEF.read_text()          # stale; its header says how old
     if notes_at(station.icao, now)[0] is None:
@@ -821,11 +839,12 @@ def main():
     ap.add_argument("date", nargs="?")
     ap.add_argument("--days", type=int, default=HINDCAST_DAYS)
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--force", action="store_true", help="live: save a forecast even if this run slot has one")
     a = ap.parse_args()
     if a.cmd == "auto":
         auto()
     elif a.cmd == "live":
-        live(dry_run=a.dry_run)
+        live(dry_run=a.dry_run, force=a.force)
     elif a.cmd == "late":
         late(date.fromisoformat(a.date))
     elif a.cmd == "hindcast":

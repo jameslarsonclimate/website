@@ -287,3 +287,22 @@ def test_auto_runs_only_due_slots_and_keeps_hindcasts_out_of_the_last_hour(monke
     capsys.readouterr()
     wxc_claude.auto(now=_utc(2026, 12, 8, 19, 50))      # idle: prints nothing
     assert capsys.readouterr().out == ""
+
+
+def test_live_force_saves_again_in_a_done_slot(data, monkeypatch):
+    monkeypatch.setattr(wxc_claude, "fetch_afd", lambda wfo, t: "AFD")
+    monkeypatch.setattr(wxc_stations, "get_station", lambda *a: STATION)
+    monkeypatch.setattr(wxc_claude, "_kick_pipeline", lambda: None)
+    brief = data / "brief.md"
+    brief.write_text("brief")
+    monkeypatch.setattr(wxc_claude.wxc_brief, "BRIEF", brief)
+    wxc_claude.save_notes("PAYA", _utc(2026, 11, 1, 23), "notes")
+    t = _utc(2026, 11, 14, 18, 5)
+    monkeypatch.setattr(wxc_claude, "_now", lambda: t)
+    (data / "forecast.json").write_text(json.dumps({"generated_at_utc": "2026-11-14T18:00:00+00:00",
+                                                   "meta": {"target_date": "2026-11-15"}}))
+    for force, tmax in ((False, 47), (False, 99), (True, 48)):
+        wxc_claude.live(call=_fake({"tmax_f": tmax, "tmin_f": 38, "wind_max_kt": 11, "precip_in": 0.04}),
+                        now=t, force=force)
+    assert [r["forecast"]["tmax_f"] for r in wxc_claude.read_runs()] == [47, 48]   # 99: slot done, skipped
+    assert wxc_claude.slot_records("PAYA")["18Z"]["2026-11-15"]["forecast"]["tmax_f"] == 48
