@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T19:15:22+00:00",
+  "generated_at_utc": "2026-12-09T20:15:18+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -32,11 +32,11 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 38.3,
-      "tmin_f": 25.6,
-      "wind_max_kt": 10.9,
+      "tmax_f": 36.6,
+      "tmin_f": 28.2,
+      "wind_max_kt": 10.4,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T12",
+      "init_time_utc": "2026-12-09T18",
       "valid_range_utc": [
         "2026-12-10 06:00:00",
         "2026-12-11 06:00:00"
@@ -58,11 +58,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS": {
-      "tmax_f": 36.3,
-      "tmin_f": 25.1,
-      "wind_max_kt": 9.3,
+      "tmax_f": 35.5,
+      "tmin_f": 24.7,
+      "wind_max_kt": 9.2,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T06",
+      "init_time_utc": "2026-12-09T12",
       "valid_range_utc": [
         "2026-12-10 06:00:00",
         "2026-12-11 06:00:00"
@@ -832,7 +832,7 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T06",
+      "init_time_utc": "2026-12-09T12",
       "valid_range_utc": [
         "2026-12-10T06",
         "2026-12-11T06"
@@ -859,8 +859,8 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 38.4,
-      "tmin_f": 24.7,
+      "tmax_f": 38.1,
+      "tmin_f": 25.0,
       "wind_max_kt": 9.3,
       "precip_in": 0.0,
       "method": {
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-09T19:15:22+00:00",
+    "checked_at_utc": "2026-12-09T20:15:18+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
