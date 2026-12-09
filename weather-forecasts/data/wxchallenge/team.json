@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-09T13:09:38+00:00",
- "generated_at_utc": "2026-12-09T21:52:41+00:00",
+ "generated_at_utc": "2026-12-09T21:53:53+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1618,6 +1618,19 @@
       },
       "points": 6.0,
       "summary": "Dry high-pressure day in SW flow. Near consensus: high 47 (sun but light wind), low 29 (dry air and calm before dawn, offset by possible trough clouds), wind 11 kt, no precip."
+     },
+     "next": {
+      "date": "2026-12-10",
+      "forecast": {
+       "tmax_f": 49,
+       "tmin_f": 32,
+       "wind_max_kt": 9,
+       "precip_in": 0.0
+      },
+      "summary": "Quiet day with light southwest flow ahead of a weak front that should bring showers only after 06Z. High is 1\u00b0F above consensus because models ran cold today. Low is near consensus with clearing around dawn, wind is at my 9 kt floor and precip is dry.",
+      "issued_at_utc": "2026-12-09T21:53:31+00:00",
+      "slot": "21Z",
+      "kind": "live"
      }
     },
     "2350Z": {
@@ -2060,14 +2073,14 @@
    "next": {
     "date": "2026-12-10",
     "forecast": {
-     "tmax_f": 45,
-     "tmin_f": 33,
-     "wind_max_kt": 10,
+     "tmax_f": 49,
+     "tmin_f": 32,
+     "wind_max_kt": 9,
      "precip_in": 0.0
     },
-    "summary": "Quiet day under high pressure. High 45 (1\u00b0F under consensus because the models are missing low cloud today), low 33, wind 10 kt at consensus, and 0.00\" since the rain comes after 06Z.",
-    "issued_at_utc": "2026-12-09T18:43:49+00:00",
-    "slot": "18Z",
+    "summary": "Quiet day with light southwest flow ahead of a weak front that should bring showers only after 06Z. High is 1\u00b0F above consensus because models ran cold today. Low is near consensus with clearing around dawn, wind is at my 9 kt floor and precip is dry.",
+    "issued_at_utc": "2026-12-09T21:53:31+00:00",
+    "slot": "21Z",
     "kind": "live"
    }
   }
