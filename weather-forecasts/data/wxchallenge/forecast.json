@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T20:00:11+00:00",
+  "generated_at_utc": "2026-12-10T20:30:11+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -51,18 +51,18 @@
       "wind_window": "LST"
     },
     "RRFS": {
-      "tmax_f": 40.7,
-      "tmin_f": 32.5,
-      "wind_max_kt": 12.5,
-      "precip_in": 0.04,
-      "init_time_utc": "2026-12-10T12",
+      "tmax_f": 40.9,
+      "tmin_f": 32.1,
+      "wind_max_kt": 12.9,
+      "precip_in": 0.05,
+      "init_time_utc": "2026-12-10T18",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
       ],
       "n_steps": 25,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 12.5,
+      "wind_max_kt_06z": 12.9,
       "wind_window_utc": [
         "2026-12-11T05",
         "2026-12-12T05"
@@ -171,24 +171,24 @@
         "2026-12-12T05"
       ],
       "precip_in": 0.03,
-      "pop06_max_pct": 68,
+      "pop06_max_pct": 52,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.68,
-          "12-18": 0.34,
-          "18-00": 0.01,
+          "06-12": 0.52,
+          "12-18": 0.38,
+          "18-00": 0.03,
           "00-06": 0.0
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.68,
-          0.791
+          0.52,
+          0.711
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-10T18",
+      "init_time_utc": "2026-12-10T20",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
@@ -803,8 +803,8 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.04,
-      "precip_mean_in": 0.06,
-      "init_time_utc": "2026-12-10T12",
+      "precip_mean_in": 0.05,
+      "init_time_utc": "2026-12-10T18",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
@@ -826,15 +826,15 @@
         "n_members": 14,
         "stats": {
           "precip_in": {
-            "mean": 0.061,
-            "std": 0.037,
+            "mean": 0.049,
+            "std": 0.027,
             "p0": 0.022,
-            "p10": 0.026,
-            "p25": 0.032,
-            "p50": 0.044,
-            "p75": 0.09,
-            "p90": 0.098,
-            "p100": 0.155
+            "p10": 0.025,
+            "p25": 0.03,
+            "p50": 0.042,
+            "p75": 0.054,
+            "p90": 0.097,
+            "p100": 0.101
           },
           "precip_prob": {
             "0.01": 1.0,
@@ -844,37 +844,37 @@
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
+            0.047,
+            0.044,
+            0.101,
+            0.032,
+            0.057,
+            0.03,
+            0.028,
             0.042,
             0.094,
             0.022,
             0.03,
             0.098,
             0.042,
-            0.024,
-            0.081,
-            0.059,
-            0.034,
-            0.096,
-            0.047,
-            0.155,
-            0.031
+            0.024
           ]
         }
       }
@@ -912,7 +912,7 @@
     },
     "CONSENSUS": {
       "tmax_f": 40.5,
-      "tmin_f": 30.7,
+      "tmin_f": 30.6,
       "wind_max_kt": 18.1,
       "precip_in": 0.07,
       "method": {
@@ -1025,7 +1025,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-10T20:00:11+00:00",
+    "checked_at_utc": "2026-12-10T20:30:11+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1054,6 +1054,13 @@
         "wind_max_kt": 12.5,
         "precip_in": 0.04,
         "init_time_utc": "2026-12-10T12"
+      },
+      "18": {
+        "tmax_f": 40.9,
+        "tmin_f": 32.1,
+        "wind_max_kt": 12.9,
+        "precip_in": 0.05,
+        "init_time_utc": "2026-12-10T18"
       }
     },
     "REFS": {
@@ -1063,6 +1070,13 @@
         "wind_max_kt": null,
         "precip_in": 0.04,
         "init_time_utc": "2026-12-10T12"
+      },
+      "18": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
+        "precip_in": 0.04,
+        "init_time_utc": "2026-12-10T18"
       }
     },
     "GFS_MOS": {

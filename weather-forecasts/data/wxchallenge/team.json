@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-10T13:07:46+00:00",
- "generated_at_utc": "2026-12-10T20:12:45+00:00",
+ "generated_at_utc": "2026-12-10T21:46:47+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1802,6 +1802,19 @@
       },
       "points": 6.0,
       "summary": "Quiet day with light southwest flow ahead of a weak front that should bring showers only after 06Z. High is 1\u00b0F above consensus because models ran cold today. Low is near consensus with clearing around dawn, wind is at my 9 kt floor and precip is dry."
+     },
+     "next": {
+      "date": "2026-12-11",
+      "forecast": {
+       "tmax_f": 41,
+       "tmin_f": 31,
+       "wind_max_kt": 19,
+       "precip_in": 0.04
+      },
+      "summary": "The trough passes about 05Z, followed by a cool, breezy WNW day under clouds and clearing late Friday night. I'm near consensus on temperatures, 1 kt above it on wind given the models' low bias, and lighter than consensus on precip, leaning toward the NBM and high-resolution models.",
+      "issued_at_utc": "2026-12-10T21:15:55+00:00",
+      "slot": "21Z",
+      "kind": "live"
      }
     },
     "2350Z": {
@@ -2260,14 +2273,14 @@
    "next": {
     "date": "2026-12-11",
     "forecast": {
-     "tmax_f": 40,
-     "tmin_f": 30,
+     "tmax_f": 41,
+     "tmin_f": 31,
      "wind_max_kt": 19,
      "precip_in": 0.04
     },
-    "summary": "Weak front passes before 06Z, then gusty west-northwest winds and morning showers. High 40 and low 30 sit near consensus (low a touch under for evening clearing), wind 19 corrects the models' low bias, and precip 0.04 is the lower half of guidance.",
-    "issued_at_utc": "2026-12-10T18:01:54+00:00",
-    "slot": "18Z",
+    "summary": "The trough passes about 05Z, followed by a cool, breezy WNW day under clouds and clearing late Friday night. I'm near consensus on temperatures, 1 kt above it on wind given the models' low bias, and lighter than consensus on precip, leaning toward the NBM and high-resolution models.",
+    "issued_at_utc": "2026-12-10T21:15:55+00:00",
+    "slot": "21Z",
     "kind": "live"
    }
   }
