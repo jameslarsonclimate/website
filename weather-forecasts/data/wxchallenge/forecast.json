@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T23:50:39+00:00",
+  "generated_at_utc": "2026-12-10T13:07:46+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -7,10 +7,10 @@
     "wfo": "CLE",
     "afd_url": "https://forecast.weather.gov/product.php?site=cle&issuedby=cle&product=afd&format=ci&version=1&glossary=1",
     "tz": "America/New_York",
-    "target_date": "2026-12-10",
+    "target_date": "2026-12-11",
     "valid_range_utc": [
-      "2026-12-10T06",
-      "2026-12-11T06"
+      "2026-12-11T06",
+      "2026-12-12T06"
     ],
     "models": [
       "HRRR",
@@ -32,1177 +32,217 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 46.6,
-      "tmin_f": 33.3,
-      "wind_max_kt": 7.0,
-      "precip_in": 0.01,
-      "init_time_utc": "2026-12-09T18",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "n_steps": 25,
-      "temp_source": "instantaneous 2 m T",
-      "wind_max_kt_06z": 7.0,
-      "wind_window_utc": [
-        "2026-12-10T05",
-        "2026-12-11T05"
-      ],
-      "wind_window": "LST"
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "Processing failed: HTTPSConnectionPool(host='noaa-hrrr-bdp-pds.s3.amazonaws.com', port=443): Read timed out."
     },
     "RRFS": {
-      "tmax_f": 46.5,
-      "tmin_f": 32.9,
-      "wind_max_kt": 5.5,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T18",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "n_steps": 25,
-      "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 5.5,
-      "wind_window_utc": [
-        "2026-12-10T05",
-        "2026-12-11T05"
-      ],
-      "wind_window": "LST"
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "25 of 25 forecast hours not posted yet (f024-f048)"
     },
     "IFS": {
-      "tmax_f": 46.7,
-      "tmin_f": 36.8,
-      "wind_max_kt": 6.5,
-      "precip_in": 0.02,
-      "init_time_utc": "2026-12-09T12",
+      "tmax_f": 43.7,
+      "tmin_f": 35.5,
+      "wind_max_kt": 18.2,
+      "precip_in": 0.39,
+      "init_time_utc": "2026-12-10T06",
       "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
+        "2026-12-11T06",
+        "2026-12-12T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 7.8,
+      "wind_max_kt_06z": 18.2,
       "wind_window_utc": [
-        "2026-12-10T05",
-        "2026-12-11T05"
+        "2026-12-11T05",
+        "2026-12-12T05"
       ],
       "wind_window": "LST"
     },
     "IFS_HRES": {
-      "tmax_f": 47.8,
-      "tmin_f": 31.8,
-      "wind_max_kt": 4.5,
-      "wind_max_kt_06z": 4.9,
-      "wind_window": "LST",
-      "wind_window_utc": [
-        "2026-12-10T05",
-        "2026-12-11T05"
-      ],
-      "precip_in": 0.01,
-      "init_time_utc": "2026-12-09T12",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "n_steps": 25,
-      "temp_source": "hourly 2 m T (Open-Meteo ecmwf_ifs, 9 km)"
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='single-runs-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ecmwf_ifs/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='single-runs-api.open-meteo.com', port=443): Failed to resolve 'single-runs-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "GFS": {
-      "tmax_f": 46.8,
-      "tmin_f": 39.5,
-      "wind_max_kt": 6.7,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T18",
+      "tmax_f": 42.7,
+      "tmin_f": 36.4,
+      "wind_max_kt": 15.3,
+      "precip_in": 0.07,
+      "init_time_utc": "2026-12-10T06",
       "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
+        "2026-12-11T06",
+        "2026-12-12T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 8.8,
+      "wind_max_kt_06z": 15.3,
       "wind_window_utc": [
-        "2026-12-10T05",
-        "2026-12-11T05"
+        "2026-12-11T05",
+        "2026-12-12T05"
       ],
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 51.0,
-      "tmin_f": 34.0,
-      "wind_max_kt": 6.0,
-      "wind_max_kt_06z": 6.0,
-      "wind_window": "LST",
-      "wind_window_utc": [
-        "2026-12-10T05",
-        "2026-12-11T05"
-      ],
-      "precip_in": 0.0,
-      "pop06_max_pct": 6,
-      "pop": {
-        "p24": null,
-        "blocks": {
-          "06-12": 0.02,
-          "12-18": 0.01,
-          "18-00": 0.01,
-          "00-06": 0.06
-        },
-        "n_members": null,
-        "basis": "GFS MOS P06",
-        "p24_range": [
-          0.06,
-          0.097
-        ]
-      },
-      "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-09T18",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ]
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/mos.json?station=KCLE&model=GFS (Caused by NameResolutionError(\"HTTPSConnection(host='mesonet.agron.iastate.edu', port=443): Failed to resolve 'mesonet.agron.iastate.edu' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "NBM": {
-      "tmax_f": 48.0,
-      "tmin_f": 33.0,
-      "wind_max_kt": 6.0,
-      "wind_max_kt_06z": 6.0,
-      "wind_window": "LST",
-      "wind_window_utc": [
-        "2026-12-10T05",
-        "2026-12-11T05"
-      ],
-      "precip_in": 0.0,
-      "pop06_max_pct": 5,
-      "pop": {
-        "p24": null,
-        "blocks": {
-          "06-12": 0.05,
-          "12-18": 0.02,
-          "18-00": 0.01,
-          "00-06": 0.02
-        },
-        "n_members": null,
-        "basis": "NBS P06",
-        "p24_range": [
-          0.05,
-          0.097
-        ]
-      },
-      "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-09T22",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ]
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "HTTPSConnectionPool(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Max retries exceeded with url: /blend.20261210/14/text/blend_nbstx.t14z (Caused by NameResolutionError(\"HTTPSConnection(host='noaa-nbm-grib2-pds.s3.amazonaws.com', port=443): Failed to resolve 'noaa-nbm-grib2-pds.s3.amazonaws.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "USL": {
-      "tmax_f": 48.0,
-      "tmin_f": 34.0,
-      "wind_max_kt": 11.0,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T22",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ]
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "USL fetch failed: HTTPConnectionPool(host='www.microclimates.org', port=80): Max retries exceeded with url: /forecast/KCLE/ (Caused by NameResolutionError(\"HTTPConnection(host='www.microclimates.org', port=80): Failed to resolve 'www.microclimates.org' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "ENS": {
-      "tmax_f": 47.5,
-      "tmin_f": 32.2,
-      "wind_max_kt": 5.4,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T12",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "note": "ensemble mean of 51 members",
-      "ensemble": {
-        "n_members": 51,
-        "stats": {
-          "tmax_f": {
-            "mean": 47.51,
-            "std": 0.56,
-            "p0": 45.8,
-            "p10": 46.8,
-            "p25": 47.15,
-            "p50": 47.6,
-            "p75": 47.9,
-            "p90": 48.1,
-            "p100": 48.6
-          },
-          "tmin_f": {
-            "mean": 32.21,
-            "std": 1.15,
-            "p0": 30.0,
-            "p10": 31.0,
-            "p25": 31.45,
-            "p50": 32.1,
-            "p75": 33.0,
-            "p90": 33.7,
-            "p100": 35.5
-          },
-          "wind_max_kt": {
-            "mean": 5.42,
-            "std": 0.76,
-            "p0": 3.5,
-            "p10": 4.4,
-            "p25": 4.95,
-            "p50": 5.3,
-            "p75": 6.05,
-            "p90": 6.4,
-            "p100": 6.7
-          },
-          "precip_in": {
-            "mean": 0.0,
-            "std": 0.0,
-            "p0": -0.0,
-            "p10": 0.0,
-            "p25": 0.0,
-            "p50": 0.0,
-            "p75": 0.0,
-            "p90": 0.01,
-            "p100": 0.02
-          },
-          "precip_prob": {
-            "0.01": 0.02,
-            "0.10": 0.0,
-            "0.25": 0.0,
-            "0.50": 0.0
-          }
-        },
-        "members": {
-          "tmax_f": [
-            47.7,
-            47.8,
-            47.6,
-            48.4,
-            47.8,
-            48.0,
-            48.1,
-            47.4,
-            47.7,
-            47.6,
-            46.9,
-            48.0,
-            47.4,
-            48.6,
-            47.3,
-            47.7,
-            47.9,
-            46.9,
-            47.0,
-            47.0,
-            46.8,
-            46.9,
-            46.7,
-            46.8,
-            47.1,
-            48.0,
-            45.8,
-            46.5,
-            47.6,
-            47.4,
-            48.3,
-            47.9,
-            47.2,
-            48.6,
-            47.6,
-            48.5,
-            47.1,
-            47.6,
-            47.3,
-            47.7,
-            47.6,
-            47.2,
-            47.5,
-            47.9,
-            47.3,
-            47.4,
-            46.7,
-            47.7,
-            47.7,
-            47.9,
-            48.0
-          ],
-          "tmin_f": [
-            32.5,
-            32.8,
-            32.4,
-            33.3,
-            31.5,
-            34.0,
-            32.0,
-            33.3,
-            32.1,
-            32.6,
-            32.1,
-            33.2,
-            31.9,
-            31.4,
-            30.8,
-            31.3,
-            35.5,
-            31.8,
-            31.8,
-            32.1,
-            31.0,
-            31.2,
-            30.5,
-            32.3,
-            32.0,
-            31.1,
-            31.6,
-            30.1,
-            33.7,
-            32.0,
-            32.3,
-            33.5,
-            31.8,
-            35.0,
-            33.9,
-            32.0,
-            31.4,
-            31.0,
-            32.5,
-            30.2,
-            31.3,
-            32.0,
-            33.3,
-            30.0,
-            31.5,
-            32.4,
-            32.2,
-            33.2,
-            32.1,
-            34.0,
-            33.2
-          ],
-          "wind_max_kt": [
-            5.0,
-            4.0,
-            5.3,
-            5.7,
-            6.5,
-            4.4,
-            5.7,
-            6.4,
-            6.4,
-            6.4,
-            3.5,
-            6.0,
-            6.1,
-            5.2,
-            5.6,
-            6.3,
-            5.9,
-            4.7,
-            5.0,
-            4.9,
-            4.9,
-            4.8,
-            6.4,
-            5.3,
-            4.4,
-            5.6,
-            6.4,
-            5.7,
-            5.5,
-            6.3,
-            6.7,
-            5.8,
-            5.3,
-            5.4,
-            5.2,
-            5.5,
-            5.0,
-            5.2,
-            4.4,
-            6.3,
-            4.5,
-            4.9,
-            4.3,
-            6.7,
-            6.4,
-            6.0,
-            5.1,
-            5.1,
-            5.1,
-            4.1,
-            5.3
-          ],
-          "precip_in": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            -0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.01,
-            -0.0,
-            -0.0,
-            0.01,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            -0.0,
-            0.0,
-            0.01,
-            0.0,
-            0.0,
-            0.0,
-            0.01,
-            0.0,
-            0.0,
-            0.01,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.02,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.01,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "pop": {
-        "p24": 0.02,
-        "blocks": {
-          "06-12": 0.0,
-          "12-18": 0.0,
-          "18-00": 0.0,
-          "00-06": 0.02
-        },
-        "n_members": 51,
-        "basis": "member fraction"
-      }
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ecmwf_ifs025_ensemble/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='ensemble-api.open-meteo.com', port=443): Failed to resolve 'ensemble-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "GEFS": {
-      "tmax_f": 45.4,
-      "tmin_f": 37.3,
-      "wind_max_kt": 6.3,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T18",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "note": "ensemble mean of 31 members; not in the consensus",
-      "ensemble": {
-        "n_members": 31,
-        "stats": {
-          "tmax_f": {
-            "mean": 45.35,
-            "std": 0.4,
-            "p0": 44.5,
-            "p10": 44.9,
-            "p25": 45.0,
-            "p50": 45.3,
-            "p75": 45.65,
-            "p90": 45.9,
-            "p100": 46.1
-          },
-          "tmin_f": {
-            "mean": 37.33,
-            "std": 0.53,
-            "p0": 36.0,
-            "p10": 36.7,
-            "p25": 37.1,
-            "p50": 37.3,
-            "p75": 37.8,
-            "p90": 37.9,
-            "p100": 38.4
-          },
-          "wind_max_kt": {
-            "mean": 6.31,
-            "std": 0.72,
-            "p0": 5.3,
-            "p10": 5.6,
-            "p25": 5.8,
-            "p50": 6.2,
-            "p75": 6.7,
-            "p90": 7.0,
-            "p100": 8.6
-          },
-          "precip_in": {
-            "mean": 0.0,
-            "std": 0.0,
-            "p0": 0.0,
-            "p10": 0.0,
-            "p25": 0.0,
-            "p50": 0.0,
-            "p75": 0.0,
-            "p90": 0.0,
-            "p100": 0.02
-          },
-          "precip_prob": {
-            "0.01": 0.097,
-            "0.10": 0.0,
-            "0.25": 0.0,
-            "0.50": 0.0
-          }
-        },
-        "members": {
-          "tmax_f": [
-            45.6,
-            46.0,
-            45.7,
-            44.5,
-            45.0,
-            45.3,
-            45.7,
-            45.7,
-            45.6,
-            45.8,
-            44.8,
-            45.4,
-            46.1,
-            45.3,
-            45.4,
-            45.4,
-            44.9,
-            44.7,
-            45.4,
-            45.0,
-            45.1,
-            45.0,
-            46.1,
-            45.2,
-            45.0,
-            45.0,
-            45.9,
-            45.3,
-            45.2,
-            45.5,
-            45.2
-          ],
-          "tmin_f": [
-            37.6,
-            38.2,
-            38.4,
-            37.5,
-            37.6,
-            37.3,
-            36.8,
-            37.8,
-            36.6,
-            37.8,
-            37.9,
-            37.3,
-            37.4,
-            37.9,
-            37.1,
-            37.8,
-            36.7,
-            37.1,
-            37.9,
-            36.7,
-            36.0,
-            37.3,
-            36.7,
-            37.6,
-            36.6,
-            37.1,
-            37.1,
-            37.1,
-            37.3,
-            37.2,
-            37.8
-          ],
-          "wind_max_kt": [
-            5.8,
-            6.8,
-            5.7,
-            6.0,
-            6.3,
-            7.0,
-            5.8,
-            7.4,
-            6.5,
-            5.8,
-            6.3,
-            6.9,
-            6.8,
-            8.6,
-            5.6,
-            5.7,
-            8.0,
-            5.7,
-            6.2,
-            5.6,
-            6.1,
-            6.2,
-            6.6,
-            6.2,
-            5.4,
-            5.3,
-            6.0,
-            6.1,
-            6.8,
-            6.2,
-            6.3
-          ],
-          "precip_in": [
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.02,
-            0.01,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.01,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0,
-            0.0
-          ]
-        }
-      },
-      "pop": {
-        "p24": 0.097,
-        "blocks": {
-          "06-12": 0.0,
-          "12-18": 0.0,
-          "18-00": 0.0,
-          "00-06": 0.097
-        },
-        "n_members": 31,
-        "basis": "member fraction"
-      }
+      "tmax_f": null,
+      "tmin_f": null,
+      "wind_max_kt": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
+      "error": "Open-Meteo meta failed: HTTPSConnectionPool(host='ensemble-api.open-meteo.com', port=443): Max retries exceeded with url: /data/ncep_gefs025/static/meta.json (Caused by NameResolutionError(\"HTTPSConnection(host='ensemble-api.open-meteo.com', port=443): Failed to resolve 'ensemble-api.open-meteo.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
     },
     "HRRRCAST": {
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.0,
-      "precip_mean_in": 0.01,
-      "init_time_utc": "2026-12-09T12",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "note": "median of 18 members",
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
       "precip_only": true,
-      "pop": {
-        "p24": 0.111,
-        "blocks": {
-          "06-12": null,
-          "12-18": null,
-          "18-00": null,
-          "00-06": null
-        },
-        "n_members": 18,
-        "basis": "member fraction"
-      },
-      "ensemble": {
-        "n_members": 18,
-        "stats": {
-          "precip_in": {
-            "mean": 0.005,
-            "std": 0.007,
-            "p0": 0.0,
-            "p10": 0.001,
-            "p25": 0.001,
-            "p50": 0.003,
-            "p75": 0.005,
-            "p90": 0.01,
-            "p100": 0.033
-          },
-          "precip_prob": {
-            "0.01": 0.111,
-            "0.10": 0.0,
-            "0.25": 0.0,
-            "0.50": 0.0
-          }
-        },
-        "member_names": [
-          "m00",
-          "m01",
-          "m02",
-          "m03",
-          "m04",
-          "m05",
-          "m06",
-          "m07",
-          "m08",
-          "m09",
-          "m10",
-          "m11",
-          "m12",
-          "m13",
-          "m14",
-          "m15",
-          "m16",
-          "m17"
-        ],
-        "members": {
-          "precip_in": [
-            0.0,
-            0.0,
-            0.003,
-            0.003,
-            0.005,
-            0.002,
-            0.009,
-            0.006,
-            0.001,
-            0.001,
-            0.003,
-            0.033,
-            0.005,
-            0.005,
-            0.013,
-            0.001,
-            0.002,
-            0.001
-          ]
-        }
-      }
+      "error": "no complete 00/06/12/18Z HRRRCast cycle covering the day yet"
     },
     "REFS": {
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.0,
-      "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-09T18",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "note": "median of 14 members",
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
       "precip_only": true,
-      "pop": {
-        "p24": 0.071,
-        "blocks": {
-          "06-12": null,
-          "12-18": null,
-          "18-00": null,
-          "00-06": null
-        },
-        "n_members": 14,
-        "basis": "member fraction"
-      },
-      "ensemble": {
-        "n_members": 14,
-        "stats": {
-          "precip_in": {
-            "mean": 0.002,
-            "std": 0.003,
-            "p0": 0.0,
-            "p10": 0.0,
-            "p25": 0.0,
-            "p50": 0.0,
-            "p75": 0.002,
-            "p90": 0.005,
-            "p100": 0.013
-          },
-          "precip_prob": {
-            "0.01": 0.071,
-            "0.10": 0.0,
-            "0.25": 0.0,
-            "0.50": 0.0
-          }
-        },
-        "member_names": [
-          "RRFS 18Z",
-          "RRFS m001 18Z",
-          "RRFS m002 18Z",
-          "RRFS m003 18Z",
-          "RRFS m004 18Z",
-          "RRFS m005 18Z",
-          "HRRR 18Z",
-          "RRFS 12Z",
-          "RRFS m001 12Z",
-          "RRFS m002 12Z",
-          "RRFS m003 12Z",
-          "RRFS m004 12Z",
-          "RRFS m005 12Z",
-          "HRRR 12Z"
-        ],
-        "members": {
-          "precip_in": [
-            0.002,
-            0.0,
-            0.0,
-            0.002,
-            0.0,
-            0.0,
-            0.013,
-            0.0,
-            0.0,
-            0.0,
-            0.002,
-            0.0,
-            0.0,
-            0.006
-          ]
-        }
-      }
+      "error": "no RRFS ensemble cycle covering the day found on NOMADS (prod or para)"
     },
     "NBM_QMD": {
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-09T12",
-      "valid_range_utc": [
-        "2026-12-10T06",
-        "2026-12-11T06"
-      ],
-      "note": null,
+      "precip_in": null,
+      "init_time_utc": null,
+      "valid_range_utc": null,
       "precip_only": true,
-      "pop": {
-        "p24": 0.003,
-        "blocks": {
-          "06-12": 0.0,
-          "12-18": 0.0,
-          "18-00": 0.0,
-          "00-06": 0.005
-        },
-        "n_members": null,
-        "basis": "NBM QMD",
-        "q24_in": {
-          "10": 0.0,
-          "25": 0.0,
-          "50": 0.0,
-          "75": 0.0,
-          "90": 0.0
-        }
-      }
+      "error": "no NBM QMD cycle covering the day is posted yet"
     },
     "CONSENSUS": {
-      "tmax_f": 48.3,
-      "tmin_f": 32.5,
-      "wind_max_kt": 9.7,
-      "precip_in": 0.0,
+      "tmax_f": 43.5,
+      "tmin_f": 31.4,
+      "wind_max_kt": 18.9,
+      "precip_in": 0.21,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
-            "HRRR",
-            "RRFS",
-            "IFS_HRES",
-            "GFS",
-            "GFS_MOS",
-            "NBM",
-            "USL",
-            "ENS"
+            "IFS",
+            "GFS"
           ],
           "weights": {
-            "HRRR": 0.086,
-            "RRFS": 0.123,
-            "IFS_HRES": 0.144,
-            "GFS": 0.122,
-            "GFS_MOS": 0.105,
-            "NBM": 0.126,
-            "USL": 0.149,
-            "ENS": 0.145
-          },
-          "excluded_same_model": [
-            "IFS"
-          ]
+            "IFS": 0.472,
+            "GFS": 0.528
+          }
         },
         "tmin_f": {
           "method": "bias-corrected (n_eff/(n_eff+1) of each model's decay-weighted mean error), 1/(MAE+0.5)^2 weighted",
           "members": [
-            "HRRR",
-            "RRFS",
-            "IFS_HRES",
-            "GFS",
-            "GFS_MOS",
-            "NBM",
-            "USL",
-            "ENS"
+            "IFS",
+            "GFS"
           ],
           "weights": {
-            "HRRR": 0.076,
-            "RRFS": 0.102,
-            "IFS_HRES": 0.13,
-            "GFS": 0.024,
-            "GFS_MOS": 0.086,
-            "NBM": 0.086,
-            "USL": 0.226,
-            "ENS": 0.271
-          },
-          "excluded_same_model": [
-            "IFS"
-          ]
+            "IFS": 0.55,
+            "GFS": 0.45
+          }
         },
         "wind_max_kt": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
-            "HRRR",
-            "RRFS",
             "IFS",
-            "GFS",
-            "GFS_MOS",
-            "NBM",
-            "USL",
-            "ENS"
+            "GFS"
           ],
           "weights": {
-            "HRRR": 0.105,
-            "RRFS": 0.091,
-            "IFS": 0.134,
-            "GFS": 0.183,
-            "GFS_MOS": 0.117,
-            "NBM": 0.107,
-            "USL": 0.184,
-            "ENS": 0.079
-          },
-          "excluded_same_model": [
-            "IFS_HRES"
-          ]
+            "IFS": 0.429,
+            "GFS": 0.571
+          }
         },
         "precip_in": {
           "method": "not bias-corrected, 1/(MAE+0.01) weighted",
           "members": [
-            "HRRR",
-            "RRFS",
-            "IFS_HRES",
-            "GFS",
-            "GFS_MOS",
-            "NBM",
-            "USL",
-            "ENS"
+            "IFS",
+            "GFS"
           ],
           "weights": {
-            "HRRR": 0.072,
-            "RRFS": 0.123,
-            "IFS_HRES": 0.108,
-            "GFS": 0.14,
-            "GFS_MOS": 0.1,
-            "NBM": 0.186,
-            "USL": 0.174,
-            "ENS": 0.096
-          },
-          "excluded_same_model": [
-            "IFS"
-          ]
+            "IFS": 0.434,
+            "GFS": 0.566
+          }
         }
       }
     }
   },
   "run_status": {
-    "ok": true,
-    "checked_at_utc": "2026-12-09T23:50:39+00:00",
-    "connectivity": false,
-    "failed": [],
-    "carried_over": []
+    "ok": false,
+    "checked_at_utc": "2026-12-10T13:07:46+00:00",
+    "connectivity": true,
+    "failed": [
+      "ENS",
+      "GEFS",
+      "GFS_MOS",
+      "HRRR",
+      "HRRRCAST",
+      "IFS_HRES",
+      "NBM",
+      "NBM_QMD",
+      "REFS",
+      "RRFS",
+      "USL"
+    ],
+    "carried_over": [],
+    "message": "Connectivity issues: the update at 13:07Z couldn't reach some data sources; latest forecasts not pulled for ENS, GEFS, GFS_MOS, HRRR, HRRRCAST, IFS_HRES, NBM, NBM_QMD, REFS, RRFS, USL."
   },
-  "earlier_runs": {
-    "HRRR": {
-      "12": {
-        "tmax_f": 42.3,
-        "tmin_f": 33.9,
-        "wind_max_kt": 7.3,
-        "precip_in": 0.01,
-        "init_time_utc": "2026-12-09T12"
-      },
-      "18": {
-        "tmax_f": 46.6,
-        "tmin_f": 33.3,
-        "wind_max_kt": 7.0,
-        "precip_in": 0.01,
-        "init_time_utc": "2026-12-09T18"
-      }
-    },
-    "RRFS": {
-      "12": {
-        "tmax_f": 46.6,
-        "tmin_f": 33.3,
-        "wind_max_kt": 6.4,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      },
-      "18": {
-        "tmax_f": 46.5,
-        "tmin_f": 32.9,
-        "wind_max_kt": 5.5,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T18"
-      }
-    },
-    "IFS_HRES": {
-      "12": {
-        "tmax_f": 47.8,
-        "tmin_f": 31.8,
-        "wind_max_kt": 4.5,
-        "precip_in": 0.01,
-        "init_time_utc": "2026-12-09T12"
-      }
-    },
-    "GFS": {
-      "12": {
-        "tmax_f": 47.1,
-        "tmin_f": 39.1,
-        "wind_max_kt": 6.8,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      },
-      "18": {
-        "tmax_f": 46.8,
-        "tmin_f": 39.5,
-        "wind_max_kt": 6.7,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T18"
-      }
-    },
-    "GFS_MOS": {
-      "12": {
-        "tmax_f": 49.0,
-        "tmin_f": 35.0,
-        "wind_max_kt": 6.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      },
-      "18": {
-        "tmax_f": 51.0,
-        "tmin_f": 34.0,
-        "wind_max_kt": 6.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T18"
-      }
-    },
-    "USL": {
-      "12": {
-        "tmax_f": 48.0,
-        "tmin_f": 34.0,
-        "wind_max_kt": 10.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      },
-      "22": {
-        "tmax_f": 48.0,
-        "tmin_f": 34.0,
-        "wind_max_kt": 11.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T22"
-      }
-    },
-    "GEFS": {
-      "12": {
-        "tmax_f": 45.8,
-        "tmin_f": 38.0,
-        "wind_max_kt": 6.8,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      },
-      "18": {
-        "tmax_f": 45.4,
-        "tmin_f": 37.3,
-        "wind_max_kt": 6.3,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T18"
-      }
-    },
-    "HRRRCAST": {
-      "12": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      }
-    },
-    "REFS": {
-      "12": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      },
-      "18": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T18"
-      }
-    },
-    "NBM": {
-      "18": {
-        "tmax_f": 48.0,
-        "tmin_f": 34.0,
-        "wind_max_kt": 6.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T18"
-      },
-      "12": {
-        "tmax_f": 47.0,
-        "tmin_f": 33.0,
-        "wind_max_kt": 6.0,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      }
-    },
-    "NBM_QMD": {
-      "12": {
-        "tmax_f": null,
-        "tmin_f": null,
-        "wind_max_kt": null,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      }
-    },
-    "IFS": {
-      "12": {
-        "tmax_f": 46.7,
-        "tmin_f": 36.8,
-        "wind_max_kt": 6.5,
-        "precip_in": 0.02,
-        "init_time_utc": "2026-12-09T12"
-      }
-    },
-    "ENS": {
-      "12": {
-        "tmax_f": 47.5,
-        "tmin_f": 32.2,
-        "wind_max_kt": 5.4,
-        "precip_in": 0.0,
-        "init_time_utc": "2026-12-09T12"
-      }
-    }
-  }
+  "earlier_runs": {}
 }
