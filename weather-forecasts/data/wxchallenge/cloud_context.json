@@ -10861,8 +10861,101 @@
     "missing": {},
     "attempts": 1,
     "complete": true
+   },
+   "2026-12-09": {
+    "date": "2026-12-09",
+    "day_hours_utc": [
+     "2026-12-09T13:00",
+     "2026-12-09T21:00"
+    ],
+    "night_hours_utc": [
+     "2026-12-09T06:00",
+     "2026-12-09T12:00"
+    ],
+    "obs": {
+     "day_pct": 32.7,
+     "night_pct": 33.1,
+     "metar_night_pct": 29.2,
+     "goes_day_pct": 30.7,
+     "goes_night_pct": 42.3
+    },
+    "models": {
+     "HRRR": {
+      "init_time_utc": "2026-12-08T18",
+      "day_pct": 31.7,
+      "night_pct": 7.7,
+      "day_err": -1,
+      "night_err": -25
+     },
+     "RRFS": {
+      "init_time_utc": "2026-12-08T18",
+      "day_pct": 76.8,
+      "night_pct": 13.3,
+      "day_err": 44,
+      "night_err": -20
+     },
+     "IFS": {
+      "init_time_utc": "2026-12-08T12",
+      "day_pct": 17.0,
+      "night_pct": 33.7,
+      "day_err": -16,
+      "night_err": 1
+     },
+     "IFS_HRES": {
+      "init_time_utc": "2026-12-08T12",
+      "day_pct": 5.2,
+      "night_pct": 7.4,
+      "day_err": -28,
+      "night_err": -26
+     },
+     "GFS": {
+      "init_time_utc": "2026-12-08T18",
+      "day_pct": 16.2,
+      "night_pct": 2.3,
+      "day_err": -17,
+      "night_err": -31
+     },
+     "GFS_MOS": {
+      "init_time_utc": "2026-12-08T18",
+      "day_pct": 23.0,
+      "night_pct": 0.0,
+      "day_err": -10,
+      "night_err": -33
+     },
+     "NBM": {
+      "init_time_utc": "2026-12-08T22",
+      "day_pct": 23.6,
+      "night_pct": 14.9,
+      "day_err": -9,
+      "night_err": -18
+     },
+     "ENS": {
+      "init_time_utc": "2026-12-08T12",
+      "day_pct": 6.6,
+      "night_pct": 4.5,
+      "day_err": -26,
+      "night_err": -29
+     },
+     "GEFS": {
+      "init_time_utc": "2026-12-08T18",
+      "day_pct": 2.3,
+      "night_pct": 2.6,
+      "day_err": -30,
+      "night_err": -30
+     },
+     "USL": {
+      "init_time_utc": "2026-12-08T22",
+      "day_pct": 0.2,
+      "night_pct": 1.3,
+      "day_err": -32,
+      "night_err": -32
+     }
+    },
+    "missing": {},
+    "attempts": 1,
+    "complete": true
    }
   }
  },
- "generated_at_utc": "2026-12-10T15:18:23+00:00"
+ "generated_at_utc": "2026-12-10T16:05:53+00:00"
 }
