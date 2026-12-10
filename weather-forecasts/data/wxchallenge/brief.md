@@ -3,7 +3,7 @@
 - Station: **KCLE**
 - Target day: **2026-12-11**, scored over 2026-12-11T06Z to 2026-12-12T06Z (UTC, 06Z to 06Z)
 - Submission deadline: 2026-12-11T00Z (forecasts for a day are due at 00Z that day)
-- Generated: 2026-12-10T18:02:01+00:00 (refreshed several times an hour while the forecast job runs)
+- Generated: 2026-12-10T18:30:05+00:00 (refreshed several times an hour while the forecast job runs)
 - Units: temperature °F, wind kt (max sustained), precipitation inches (liquid)
 
 ## How to use this brief (for AI assistants)
@@ -738,7 +738,7 @@ Cloud cover (%) each hour of the day in progress. GOES = satellite cloud fractio
 | 12-10 15Z | Thu 10:00 | 2 | 19 | 66 | 2 | 0 | 1 | 5 | 75 | 22 | 39 | 11 | 19 |
 | 12-10 16Z | Thu 11:00 | 0 | 19 | 30 | 0 |  | 0 |  |  | 18 | 32 | 13 | 18 |
 | 12-10 17Z | Thu 12:00 | 0 | 19 | 73 | 0 |  | 0 |  |  | 25 | 29 | 16 | 20 |
-| 12-10 18Z | Thu 13:00 |  | 19 | 100 | 38 | 0 | 5 | 95 | 75 | 47 | 31 | 22 | 24 |
+| 12-10 18Z | Thu 13:00 | 0 | 19 | 100 | 38 | 0 | 5 | 95 | 75 | 47 | 31 | 22 | 24 |
 
 ## Dewpoint so far today (2026-12-10, observed vs forecast)
 
@@ -762,7 +762,7 @@ Observed dewpoint (°F) and RH (%) from the METAR nearest each hour, against the
 
 ## Newest runs vs obs so far today (2026-12-10)
 
-The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-12-10 18:02Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
+The runs that have come out since today's deadline (HRRR, RRFS, IFS, GFS, GFS_MOS, NBM; fetched 2026-12-10 18:30Z), against the METAR nearest each hour since each run's first valid time. These runs are not scored for today; use them to judge whether the newest guidance has the current pattern right before trusting what it says for the target day. A run already a few degrees off a few hours in usually stays off. Compare its bias with the submitted run of the same model over the same hours: if the newest run is no better, its change for the target day deserves less weight. Text guidance (GFS_MOS, NBM) often starts after the last report, so it has no hours to compare yet.
 
 How each run is doing so far (forecast - observed; Hours = hours compared). Cloud bias is in percentage points against the METAR sky cover. Precip = the run's total since its first valid time / what was observed over the same span:
 
