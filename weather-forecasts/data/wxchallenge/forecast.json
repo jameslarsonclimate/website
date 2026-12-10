@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T22:12:09+00:00",
+  "generated_at_utc": "2026-12-10T22:36:10+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -127,7 +127,7 @@
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 44.0,
+      "tmax_f": 45.0,
       "tmin_f": 33,
       "wind_max_kt": 15.0,
       "wind_max_kt_06z": 15.0,
@@ -137,24 +137,24 @@
         "2026-12-12T05"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 28,
+      "pop06_max_pct": 30,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.28,
-          "12-18": 0.28,
+          "06-12": 0.26,
+          "12-18": 0.3,
           "18-00": 0.03,
-          "00-06": 0.01
+          "00-06": 0.0
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.28,
-          0.502
+          0.3,
+          0.498
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-10T12",
+      "init_time_utc": "2026-12-10T18",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
@@ -197,9 +197,9 @@
     "USL": {
       "tmax_f": 41.0,
       "tmin_f": 31.0,
-      "wind_max_kt": 18.0,
-      "precip_in": 0.09,
-      "init_time_utc": "2026-12-10T12",
+      "wind_max_kt": 19.0,
+      "precip_in": 0.1,
+      "init_time_utc": "2026-12-10T22",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
@@ -911,9 +911,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 40.5,
+      "tmax_f": 40.6,
       "tmin_f": 30.6,
-      "wind_max_kt": 18.1,
+      "wind_max_kt": 18.3,
       "precip_in": 0.07,
       "method": {
         "tmax_f": {
@@ -1025,7 +1025,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-10T22:12:09+00:00",
+    "checked_at_utc": "2026-12-10T22:36:10+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1086,6 +1086,13 @@
         "wind_max_kt": 15.0,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-10T12"
+      },
+      "18": {
+        "tmax_f": 45.0,
+        "tmin_f": 33,
+        "wind_max_kt": 15.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-10T18"
       }
     },
     "USL": {
@@ -1095,6 +1102,13 @@
         "wind_max_kt": 18.0,
         "precip_in": 0.09,
         "init_time_utc": "2026-12-10T12"
+      },
+      "22": {
+        "tmax_f": 41.0,
+        "tmin_f": 31.0,
+        "wind_max_kt": 19.0,
+        "precip_in": 0.1,
+        "init_time_utc": "2026-12-10T22"
       }
     },
     "GFS": {
