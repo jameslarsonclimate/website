@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-10T18:15:37+00:00",
+  "generated_at_utc": "2026-12-10T19:15:16+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -71,11 +71,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS_HRES": {
-      "tmax_f": 42.0,
-      "tmin_f": 24.9,
-      "wind_max_kt": 11.4,
+      "tmax_f": 41.9,
+      "tmin_f": 23.5,
+      "wind_max_kt": 11.3,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-10T06",
+      "init_time_utc": "2026-12-10T12",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
@@ -147,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-10T17",
+      "init_time_utc": "2026-12-10T18",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
@@ -663,7 +663,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-10T06",
+      "init_time_utc": "2026-12-10T12",
       "valid_range_utc": [
         "2026-12-11T06",
         "2026-12-12T06"
@@ -692,8 +692,8 @@
             "p25": 0.001,
             "p50": 0.002,
             "p75": 0.003,
-            "p90": 0.005,
-            "p100": 0.007
+            "p90": 0.004,
+            "p100": 0.006
           },
           "precip_prob": {
             "0.01": 0.0,
@@ -725,23 +725,23 @@
         "members": {
           "precip_in": [
             0.004,
-            0.005,
+            0.006,
             0.0,
             0.002,
-            0.007,
+            0.006,
+            0.002,
+            0.001,
+            0.003,
             0.002,
             0.0,
-            0.004,
-            0.001,
-            0.001,
+            0.002,
+            0.0,
             0.002,
             0.0,
             0.003,
-            0.0,
             0.003,
-            0.002,
-            0.002,
-            0.001
+            0.003,
+            0.002
           ]
         }
       }
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-10T18:15:37+00:00",
+    "checked_at_utc": "2026-12-10T19:15:16+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
