@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-10T13:07:46+00:00",
- "generated_at_utc": "2026-12-10T17:01:43+00:00",
+ "generated_at_utc": "2026-12-10T17:30:51+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1643,12 +1643,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 2,
+       "tmax_f": 0,
        "tmin_f": 5,
        "wind_max_kt": 3,
        "precip_in": 0.0
       },
-      "points": 8.5,
+      "points": 6.5,
       "summary": "Quiet day under high pressure. High 45 (1\u00b0F under consensus because the models are missing low cloud today), low 33, wind 10 kt at consensus, and 0.00\" since the rain comes after 06Z."
      }
     },
@@ -1782,12 +1782,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 6,
+       "tmax_f": 4,
        "tmin_f": 4,
        "wind_max_kt": 2,
        "precip_in": 0.0
       },
-      "points": 11.0,
+      "points": 9.0,
       "summary": "Quiet day with light southwest flow ahead of a weak front that should bring showers only after 06Z. High is 1\u00b0F above consensus because models ran cold today. Low is near consensus with clearing around dawn, wind is at my 9 kt floor and precip is dry."
      }
     },
@@ -2234,12 +2234,12 @@
        "precip_in": 0.0
       },
       "error": {
-       "tmax_f": 6,
+       "tmax_f": 4,
        "tmin_f": 6,
        "wind_max_kt": 2,
        "precip_in": 0.0
       },
-      "points": 13.0,
+      "points": 11.0,
       "summary": "Quiet, dry day under weak SW flow with the front arriving after 06Z. High a touch above consensus because the models ran cold today; low above consensus because the evening is running warm and cloud may linger. Light wind, no precip."
      }
     }
@@ -2258,12 +2258,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 6,
+     "tmax_f": 4,
      "tmin_f": 5,
      "wind_max_kt": 3,
      "precip_in": 0.0
     },
-    "points": 12.5,
+    "points": 10.5,
     "day": 7
    },
    "Wndigo": {
@@ -2274,12 +2274,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 5,
+     "tmax_f": 3,
      "tmin_f": 6,
      "wind_max_kt": 3,
      "precip_in": 0.0
     },
-    "points": 12.5,
+    "points": 10.5,
     "day": 7
    },
    "JerDvl": {
@@ -2290,12 +2290,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 5,
+     "tmax_f": 3,
      "tmin_f": 5,
      "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 11.0,
+    "points": 9.0,
     "day": 7
    },
    "Cyclop": {
@@ -2306,12 +2306,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 5,
+     "tmax_f": 3,
      "tmin_f": 6,
      "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 12.0,
+    "points": 10.0,
     "day": 7
    },
    "Mothmn": {
@@ -2322,12 +2322,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 5,
+     "tmax_f": 3,
      "tmin_f": 5,
      "wind_max_kt": 3,
      "precip_in": 0.0
     },
-    "points": 11.5,
+    "points": 9.5,
     "day": 7
    },
    "Hodags": {
@@ -2338,12 +2338,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 8,
+     "tmax_f": 6,
      "tmin_f": 6,
      "wind_max_kt": -1,
      "precip_in": 0.0
     },
-    "points": 19.5,
+    "points": 17.5,
     "penalty": 5,
     "flag": "G",
     "day": 7
@@ -2356,12 +2356,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 6,
+     "tmax_f": 4,
      "tmin_f": 5,
      "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 12.0,
+    "points": 10.0,
     "day": 7
    },
    "Kraken": {
@@ -2372,12 +2372,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 5,
+     "tmax_f": 3,
      "tmin_f": 5,
      "wind_max_kt": 0,
      "precip_in": 0.0
     },
-    "points": 10.0,
+    "points": 8.0,
     "day": 7
    },
    "Claude": {
@@ -2388,12 +2388,12 @@
      "precip_in": 0.0
     },
     "error": {
-     "tmax_f": 6,
+     "tmax_f": 4,
      "tmin_f": 6,
      "wind_max_kt": 2,
      "precip_in": 0.0
     },
-    "points": 13.0,
+    "points": 11.0,
     "summary": "Quiet, dry day under weak SW flow with the front arriving after 06Z. High a touch above consensus because the models ran cold today; low above consensus because the evening is running warm and cloud may linger. Light wind, no precip."
    }
   }
