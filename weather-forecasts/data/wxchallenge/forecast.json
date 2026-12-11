@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T16:00:09+00:00",
+  "generated_at_utc": "2026-12-11T16:30:10+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -127,34 +127,34 @@
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 51.0,
+      "tmax_f": 50.0,
       "tmin_f": 31.0,
-      "wind_max_kt": 15.0,
-      "wind_max_kt_06z": 15.0,
+      "wind_max_kt": 16.0,
+      "wind_max_kt_06z": 16.0,
       "wind_window": "LST",
       "wind_window_utc": [
         "2026-12-12T05",
         "2026-12-13T05"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 9,
+      "pop06_max_pct": 11,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.0,
-          "12-18": 0.02,
-          "18-00": 0.04,
-          "00-06": 0.09
+          "12-18": 0.01,
+          "18-00": 0.02,
+          "00-06": 0.11
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.09,
-          0.144
+          0.11,
+          0.137
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-11T06",
+      "init_time_utc": "2026-12-11T12",
       "valid_range_utc": [
         "2026-12-12T06",
         "2026-12-13T06"
@@ -195,13 +195,15 @@
       ]
     },
     "USL": {
-      "tmax_f": null,
-      "tmin_f": null,
-      "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
-      "error": "no USL run for 2026-12-12 available at 2026-12-11 16Z"
+      "tmax_f": 52.0,
+      "tmin_f": 30.0,
+      "wind_max_kt": 25.0,
+      "precip_in": 0.0,
+      "init_time_utc": "2026-12-11T12",
+      "valid_range_utc": [
+        "2026-12-12T06",
+        "2026-12-13T06"
+      ]
     },
     "ENS": {
       "tmax_f": 48.1,
@@ -909,9 +911,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 49.6,
-      "tmin_f": 29.4,
-      "wind_max_kt": 18.1,
+      "tmax_f": 49.7,
+      "tmin_f": 29.3,
+      "wind_max_kt": 19.2,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -923,16 +925,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.11,
-            "RRFS": 0.131,
-            "IFS_HRES": 0.171,
-            "GFS": 0.155,
-            "GFS_MOS": 0.124,
-            "NBM": 0.155,
-            "ENS": 0.154
+            "HRRR": 0.095,
+            "RRFS": 0.112,
+            "IFS_HRES": 0.147,
+            "GFS": 0.133,
+            "GFS_MOS": 0.106,
+            "NBM": 0.133,
+            "USL": 0.142,
+            "ENS": 0.132
           },
           "excluded_same_model": [
             "IFS"
@@ -947,16 +951,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.118,
-            "RRFS": 0.158,
-            "IFS_HRES": 0.183,
-            "GFS": 0.033,
-            "GFS_MOS": 0.13,
-            "NBM": 0.119,
-            "ENS": 0.26
+            "HRRR": 0.101,
+            "RRFS": 0.135,
+            "IFS_HRES": 0.156,
+            "GFS": 0.028,
+            "GFS_MOS": 0.111,
+            "NBM": 0.101,
+            "USL": 0.145,
+            "ENS": 0.223
           },
           "excluded_same_model": [
             "IFS"
@@ -971,16 +977,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.124,
-            "RRFS": 0.109,
-            "IFS": 0.166,
-            "GFS": 0.227,
-            "GFS_MOS": 0.141,
-            "NBM": 0.128,
-            "ENS": 0.104
+            "HRRR": 0.101,
+            "RRFS": 0.088,
+            "IFS": 0.135,
+            "GFS": 0.185,
+            "GFS_MOS": 0.115,
+            "NBM": 0.104,
+            "USL": 0.187,
+            "ENS": 0.084
           },
           "excluded_same_model": [
             "IFS_HRES"
@@ -995,16 +1003,18 @@
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.086,
-            "RRFS": 0.148,
-            "IFS_HRES": 0.128,
-            "GFS": 0.165,
-            "GFS_MOS": 0.12,
-            "NBM": 0.22,
-            "ENS": 0.132
+            "HRRR": 0.07,
+            "RRFS": 0.12,
+            "IFS_HRES": 0.104,
+            "GFS": 0.134,
+            "GFS_MOS": 0.097,
+            "NBM": 0.179,
+            "USL": 0.187,
+            "ENS": 0.108
           },
           "excluded_same_model": [
             "IFS"
@@ -1015,11 +1025,9 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-11T16:00:09+00:00",
+    "checked_at_utc": "2026-12-11T16:30:10+00:00",
     "connectivity": false,
-    "failed": [
-      "USL"
-    ],
+    "failed": [],
     "carried_over": []
   },
   "earlier_runs": {
@@ -1046,6 +1054,24 @@
         "tmax_f": null,
         "tmin_f": null,
         "wind_max_kt": null,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-11T12"
+      }
+    },
+    "GFS_MOS": {
+      "12": {
+        "tmax_f": 50.0,
+        "tmin_f": 31.0,
+        "wind_max_kt": 16.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-11T12"
+      }
+    },
+    "USL": {
+      "12": {
+        "tmax_f": 52.0,
+        "tmin_f": 30.0,
+        "wind_max_kt": 25.0,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-11T12"
       }
