@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T15:46:59+00:00",
+  "generated_at_utc": "2026-12-11T16:00:09+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -188,7 +188,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-11T14",
+      "init_time_utc": "2026-12-11T15",
       "valid_range_utc": [
         "2026-12-12T06",
         "2026-12-13T06"
@@ -201,7 +201,7 @@
       "precip_in": null,
       "init_time_utc": null,
       "valid_range_utc": null,
-      "error": "no USL run for 2026-12-12 available at 2026-12-11 15Z"
+      "error": "no USL run for 2026-12-12 available at 2026-12-11 16Z"
     },
     "ENS": {
       "tmax_f": 48.1,
@@ -1015,7 +1015,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-11T15:46:59+00:00",
+    "checked_at_utc": "2026-12-11T16:00:09+00:00",
     "connectivity": false,
     "failed": [
       "USL"
