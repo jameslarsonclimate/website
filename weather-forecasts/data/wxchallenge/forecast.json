@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-11T16:30:10+00:00",
+  "generated_at_utc": "2026-12-11T17:00:09+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -109,17 +109,17 @@
     },
     "GFS": {
       "tmax_f": 49.4,
-      "tmin_f": 36.2,
-      "wind_max_kt": 15.3,
+      "tmin_f": 36.0,
+      "wind_max_kt": 16.9,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-11T06",
+      "init_time_utc": "2026-12-11T12",
       "valid_range_utc": [
         "2026-12-12T06",
         "2026-12-13T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 15.3,
+      "wind_max_kt_06z": 16.9,
       "wind_window_utc": [
         "2026-12-12T05",
         "2026-12-13T05"
@@ -171,24 +171,24 @@
         "2026-12-13T05"
       ],
       "precip_in": 0.0,
-      "pop06_max_pct": 3,
+      "pop06_max_pct": 2,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.02,
-          "12-18": 0.03,
+          "12-18": 0.02,
           "18-00": 0.01,
           "00-06": 0.0
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.03,
-          0.059
+          0.02,
+          0.049
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-11T15",
+      "init_time_utc": "2026-12-11T16",
       "valid_range_utc": [
         "2026-12-12T06",
         "2026-12-13T06"
@@ -913,7 +913,7 @@
     "CONSENSUS": {
       "tmax_f": 49.7,
       "tmin_f": 29.3,
-      "wind_max_kt": 19.2,
+      "wind_max_kt": 19.5,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -1025,7 +1025,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-11T16:30:10+00:00",
+    "checked_at_utc": "2026-12-11T17:00:09+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1072,6 +1072,15 @@
         "tmax_f": 52.0,
         "tmin_f": 30.0,
         "wind_max_kt": 25.0,
+        "precip_in": 0.0,
+        "init_time_utc": "2026-12-11T12"
+      }
+    },
+    "GFS": {
+      "12": {
+        "tmax_f": 49.4,
+        "tmin_f": 36.0,
+        "wind_max_kt": 16.9,
         "precip_in": 0.0,
         "init_time_utc": "2026-12-11T12"
       }
