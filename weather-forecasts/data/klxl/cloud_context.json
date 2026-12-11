@@ -4714,8 +4714,93 @@
     "missing": {},
     "attempts": 1,
     "complete": true
+   },
+   "2026-12-10": {
+    "date": "2026-12-10",
+    "day_hours_utc": [
+     "2026-12-10T14:00",
+     "2026-12-10T22:00"
+    ],
+    "night_hours_utc": [
+     "2026-12-10T06:00",
+     "2026-12-10T13:00"
+    ],
+    "obs": {
+     "day_pct": 0.0,
+     "night_pct": 0.0,
+     "goes_day_pct": 4.6,
+     "goes_night_pct": 14.6
+    },
+    "models": {
+     "HRRR": {
+      "init_time_utc": "2026-12-09T18",
+      "day_pct": 48.7,
+      "night_pct": 53.2,
+      "day_err": 49,
+      "night_err": 53
+     },
+     "RRFS": {
+      "init_time_utc": "2026-12-09T18",
+      "day_pct": 50.7,
+      "night_pct": 56.6,
+      "day_err": 51,
+      "night_err": 57
+     },
+     "IFS": {
+      "init_time_utc": "2026-12-09T12",
+      "day_pct": 36.2,
+      "night_pct": 55.9,
+      "day_err": 36,
+      "night_err": 56
+     },
+     "IFS_HRES": {
+      "init_time_utc": "2026-12-09T12",
+      "day_pct": 47.3,
+      "night_pct": 45.5,
+      "day_err": 47,
+      "night_err": 46
+     },
+     "GFS": {
+      "init_time_utc": "2026-12-09T18",
+      "day_pct": 58.3,
+      "night_pct": 64.4,
+      "day_err": 58,
+      "night_err": 64
+     },
+     "GFS_MOS": {
+      "init_time_utc": "2026-12-09T18",
+      "day_pct": 7.3,
+      "night_pct": 50.7,
+      "day_err": 7,
+      "night_err": 51
+     },
+     "NBM": {
+      "init_time_utc": "2026-12-09T22",
+      "day_pct": 33.3,
+      "night_pct": 33.4,
+      "day_err": 33,
+      "night_err": 33
+     },
+     "ENS": {
+      "init_time_utc": "2026-12-09T12",
+      "day_pct": 44.8,
+      "night_pct": 52.8,
+      "day_err": 45,
+      "night_err": 53
+     },
+     "GEFS": {
+      "init_time_utc": "2026-12-09T12",
+      "day_pct": 18.3,
+      "night_pct": 77.1,
+      "day_err": 18,
+      "night_err": 77
+     }
+    },
+    "missing": {},
+    "attempts": 1,
+    "complete": true
    }
   }
  },
- "generated_at_utc": "2026-12-10T16:34:52+00:00"
+ "generated_at_utc": "2026-12-11T16:20:03+00:00"
 }
