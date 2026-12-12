@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T19:08:28+00:00",
+  "generated_at_utc": "2026-12-12T20:30:08+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -32,18 +32,18 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 46.5,
-      "tmin_f": 40.5,
-      "wind_max_kt": 15.5,
-      "precip_in": 0.2,
-      "init_time_utc": "2026-12-12T12",
+      "tmax_f": 46.4,
+      "tmin_f": 41.7,
+      "wind_max_kt": 14.8,
+      "precip_in": 0.53,
+      "init_time_utc": "2026-12-12T18",
       "valid_range_utc": [
         "2026-12-13T06",
         "2026-12-14T06"
       ],
       "n_steps": 25,
       "temp_source": "instantaneous 2 m T",
-      "wind_max_kt_06z": 15.5,
+      "wind_max_kt_06z": 14.8,
       "wind_window_utc": [
         "2026-12-13T05",
         "2026-12-14T05"
@@ -51,18 +51,18 @@
       "wind_window": "LST"
     },
     "RRFS": {
-      "tmax_f": 45.8,
-      "tmin_f": 42.5,
-      "wind_max_kt": 13.1,
+      "tmax_f": 47.4,
+      "tmin_f": 43.2,
+      "wind_max_kt": 13.6,
       "precip_in": 0.42,
-      "init_time_utc": "2026-12-12T12",
+      "init_time_utc": "2026-12-12T18",
       "valid_range_utc": [
         "2026-12-13T06",
         "2026-12-14T06"
       ],
       "n_steps": 25,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 13.1,
+      "wind_max_kt_06z": 13.5,
       "wind_window_utc": [
         "2026-12-13T05",
         "2026-12-14T05"
@@ -70,18 +70,18 @@
       "wind_window": "LST"
     },
     "IFS": {
-      "tmax_f": 49.0,
-      "tmin_f": 43.5,
-      "wind_max_kt": 15.3,
-      "precip_in": 0.27,
-      "init_time_utc": "2026-12-12T06",
+      "tmax_f": 48.4,
+      "tmin_f": 43.8,
+      "wind_max_kt": 15.7,
+      "precip_in": 0.43,
+      "init_time_utc": "2026-12-12T12",
       "valid_range_utc": [
         "2026-12-13T06",
         "2026-12-14T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 15.3,
+      "wind_max_kt_06z": 15.7,
       "wind_window_utc": [
         "2026-12-13T05",
         "2026-12-14T05"
@@ -158,11 +158,7 @@
       "valid_range_utc": [
         "2026-12-13T06",
         "2026-12-14T06"
-      ],
-      "stale": {
-        "fetched_at_utc": "2026-12-12T18:30:04+00:00",
-        "error": "('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
-      }
+      ]
     },
     "NBM": {
       "tmax_f": 50.0,
@@ -806,9 +802,9 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.36,
-      "precip_mean_in": 0.36,
-      "init_time_utc": "2026-12-12T12",
+      "precip_in": 0.43,
+      "precip_mean_in": 0.45,
+      "init_time_utc": "2026-12-12T18",
       "valid_range_utc": [
         "2026-12-13T06",
         "2026-12-14T06"
@@ -830,55 +826,55 @@
         "n_members": 14,
         "stats": {
           "precip_in": {
-            "mean": 0.363,
-            "std": 0.157,
-            "p0": 0.096,
-            "p10": 0.194,
-            "p25": 0.258,
-            "p50": 0.365,
-            "p75": 0.408,
-            "p90": 0.608,
-            "p100": 0.637
+            "mean": 0.45,
+            "std": 0.138,
+            "p0": 0.199,
+            "p10": 0.279,
+            "p25": 0.365,
+            "p50": 0.429,
+            "p75": 0.579,
+            "p90": 0.63,
+            "p100": 0.657
           },
           "precip_prob": {
             "0.01": 1.0,
-            "0.10": 0.929,
-            "0.25": 0.714,
-            "0.50": 0.214
+            "0.10": 1.0,
+            "0.25": 0.929,
+            "0.50": 0.357
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
+            0.416,
+            0.657,
+            0.268,
+            0.443,
+            0.613,
+            0.48,
+            0.531,
             0.416,
             0.359,
             0.381,
             0.305,
             0.595,
             0.637,
-            0.199,
-            0.192,
-            0.096,
-            0.249,
-            0.372,
-            0.288,
-            0.384,
-            0.613
+            0.199
           ]
         }
       }
@@ -915,10 +911,10 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 48.9,
-      "tmin_f": 41.7,
-      "wind_max_kt": 19.2,
-      "precip_in": 0.34,
+      "tmax_f": 49.1,
+      "tmin_f": 41.9,
+      "wind_max_kt": 19.3,
+      "precip_in": 0.37,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -1028,16 +1024,11 @@
     }
   },
   "run_status": {
-    "ok": false,
-    "checked_at_utc": "2026-12-12T19:08:28+00:00",
-    "connectivity": true,
-    "failed": [
-      "GFS_MOS"
-    ],
-    "carried_over": [
-      "GFS_MOS"
-    ],
-    "message": "Connectivity issues: the update at 19:08Z couldn't reach some data sources; latest forecasts not pulled for GFS_MOS. Showing the last good forecasts for GFS_MOS."
+    "ok": true,
+    "checked_at_utc": "2026-12-12T20:30:08+00:00",
+    "connectivity": false,
+    "failed": [],
+    "carried_over": []
   },
   "earlier_runs": {
     "RRFS": {
@@ -1047,6 +1038,13 @@
         "wind_max_kt": 13.1,
         "precip_in": 0.42,
         "init_time_utc": "2026-12-12T12"
+      },
+      "18": {
+        "tmax_f": 47.4,
+        "tmin_f": 43.2,
+        "wind_max_kt": 13.6,
+        "precip_in": 0.42,
+        "init_time_utc": "2026-12-12T18"
       }
     },
     "GFS_MOS": {
@@ -1074,6 +1072,13 @@
         "wind_max_kt": null,
         "precip_in": 0.36,
         "init_time_utc": "2026-12-12T12"
+      },
+      "18": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
+        "precip_in": 0.43,
+        "init_time_utc": "2026-12-12T18"
       }
     },
     "HRRR": {
@@ -1083,6 +1088,13 @@
         "wind_max_kt": 15.5,
         "precip_in": 0.2,
         "init_time_utc": "2026-12-12T12"
+      },
+      "18": {
+        "tmax_f": 46.4,
+        "tmin_f": 41.7,
+        "wind_max_kt": 14.8,
+        "precip_in": 0.53,
+        "init_time_utc": "2026-12-12T18"
       }
     },
     "IFS_HRES": {
@@ -1143,6 +1155,15 @@
         "tmin_f": null,
         "wind_max_kt": null,
         "precip_in": 0.46,
+        "init_time_utc": "2026-12-12T12"
+      }
+    },
+    "IFS": {
+      "12": {
+        "tmax_f": 48.4,
+        "tmin_f": 43.8,
+        "wind_max_kt": 15.7,
+        "precip_in": 0.43,
         "init_time_utc": "2026-12-12T12"
       }
     }
