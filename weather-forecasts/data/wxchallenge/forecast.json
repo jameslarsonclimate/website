@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T20:30:08+00:00",
+  "generated_at_utc": "2026-12-12T21:08:59+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -161,7 +161,7 @@
       ]
     },
     "NBM": {
-      "tmax_f": 50.0,
+      "tmax_f": 49.0,
       "tmin_f": 43,
       "wind_max_kt": 15.0,
       "wind_max_kt_06z": 15.0,
@@ -170,25 +170,25 @@
         "2026-12-13T05",
         "2026-12-14T05"
       ],
-      "precip_in": 0.16,
-      "pop06_max_pct": 94,
+      "precip_in": 0.22,
+      "pop06_max_pct": 100,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.42,
-          "12-18": 0.7,
-          "18-00": 0.67,
-          "00-06": 0.94
+          "06-12": 0.49,
+          "12-18": 0.66,
+          "18-00": 0.71,
+          "00-06": 1.0
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.94,
-          0.997
+          1.0,
+          1.0
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-12T18",
+      "init_time_utc": "2026-12-12T20",
       "valid_range_utc": [
         "2026-12-13T06",
         "2026-12-14T06"
@@ -911,10 +911,10 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 49.1,
+      "tmax_f": 49.0,
       "tmin_f": 41.9,
       "wind_max_kt": 19.3,
-      "precip_in": 0.37,
+      "precip_in": 0.38,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -1025,7 +1025,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-12T20:30:08+00:00",
+    "checked_at_utc": "2026-12-12T21:08:59+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
