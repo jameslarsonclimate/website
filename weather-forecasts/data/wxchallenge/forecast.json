@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T19:17:33+00:00",
+  "generated_at_utc": "2026-12-13T19:30:06+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -883,8 +883,8 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 1.65,
-      "init_time_utc": "2026-12-13T06",
+      "precip_in": 1.64,
+      "init_time_utc": "2026-12-13T12",
       "valid_range_utc": [
         "2026-12-14T06",
         "2026-12-15T06"
@@ -894,19 +894,19 @@
       "pop": {
         "p24": 1.0,
         "blocks": {
-          "06-12": 0.999,
-          "12-18": 0.989,
-          "18-00": 0.905,
-          "00-06": 0.906
+          "06-12": 1.0,
+          "12-18": 0.991,
+          "18-00": 0.915,
+          "00-06": 0.98
         },
         "n_members": null,
         "basis": "NBM QMD",
         "q24_in": {
-          "10": 0.955,
-          "25": 1.345,
-          "50": 1.65,
-          "75": 1.95,
-          "90": 2.204
+          "10": 1.164,
+          "25": 1.343,
+          "50": 1.638,
+          "75": 1.983,
+          "90": 2.152
         }
       }
     },
@@ -1026,7 +1026,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-13T19:17:33+00:00",
+    "checked_at_utc": "2026-12-13T19:30:06+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
@@ -1126,6 +1126,15 @@
         "tmin_f": 42.4,
         "wind_max_kt": 15.4,
         "precip_in": 1.27,
+        "init_time_utc": "2026-12-13T12"
+      }
+    },
+    "NBM_QMD": {
+      "12": {
+        "tmax_f": null,
+        "tmin_f": null,
+        "wind_max_kt": null,
+        "precip_in": 1.64,
         "init_time_utc": "2026-12-13T12"
       }
     }
