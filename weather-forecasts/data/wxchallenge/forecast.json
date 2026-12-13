@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T18:02:31+00:00",
+  "generated_at_utc": "2026-12-13T19:17:33+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -108,18 +108,18 @@
       "temp_source": "hourly 2 m T (Open-Meteo ecmwf_ifs, 9 km)"
     },
     "GFS": {
-      "tmax_f": 47.3,
-      "tmin_f": 41.5,
-      "wind_max_kt": 11.2,
-      "precip_in": 1.62,
-      "init_time_utc": "2026-12-13T06",
+      "tmax_f": 45.2,
+      "tmin_f": 42.4,
+      "wind_max_kt": 15.4,
+      "precip_in": 1.27,
+      "init_time_utc": "2026-12-13T12",
       "valid_range_utc": [
         "2026-12-14T06",
         "2026-12-15T06"
       ],
       "n_steps": 9,
       "temp_source": "2 m T + interval max/min fields",
-      "wind_max_kt_06z": 11.2,
+      "wind_max_kt_06z": 15.4,
       "wind_window_utc": [
         "2026-12-14T05",
         "2026-12-15T05"
@@ -158,11 +158,7 @@
       "valid_range_utc": [
         "2026-12-14T06",
         "2026-12-15T06"
-      ],
-      "stale": {
-        "fetched_at_utc": "2026-12-13T17:00:10+00:00",
-        "error": "('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))"
-      }
+      ]
     },
     "NBM": {
       "tmax_f": 51.0,
@@ -915,10 +911,10 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 48.8,
+      "tmax_f": 48.5,
       "tmin_f": 39.9,
-      "wind_max_kt": 16.5,
-      "precip_in": 1.29,
+      "wind_max_kt": 17.2,
+      "precip_in": 1.24,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -1029,16 +1025,11 @@
     }
   },
   "run_status": {
-    "ok": false,
-    "checked_at_utc": "2026-12-13T18:02:31+00:00",
-    "connectivity": true,
-    "failed": [
-      "GFS_MOS"
-    ],
-    "carried_over": [
-      "GFS_MOS"
-    ],
-    "message": "Connectivity issues: the update at 18:02Z couldn't reach some data sources; latest forecasts not pulled for GFS_MOS. Showing the last good forecasts for GFS_MOS."
+    "ok": true,
+    "checked_at_utc": "2026-12-13T19:17:33+00:00",
+    "connectivity": false,
+    "failed": [],
+    "carried_over": []
   },
   "earlier_runs": {
     "RRFS": {
@@ -1126,6 +1117,15 @@
         "tmin_f": null,
         "wind_max_kt": null,
         "precip_in": 1.51,
+        "init_time_utc": "2026-12-13T12"
+      }
+    },
+    "GFS": {
+      "12": {
+        "tmax_f": 45.2,
+        "tmin_f": 42.4,
+        "wind_max_kt": 15.4,
+        "precip_in": 1.27,
         "init_time_utc": "2026-12-13T12"
       }
     }

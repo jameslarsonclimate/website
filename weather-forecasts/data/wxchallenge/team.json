@@ -4,7 +4,7 @@
  "school_label": "Colorado State Univ.",
  "season": "26-27",
  "fetched_at_utc": "2026-12-13T14:01:05+00:00",
- "generated_at_utc": "2026-12-13T19:16:45+00:00",
+ "generated_at_utc": "2026-12-13T19:18:16+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -2006,6 +2006,19 @@
       },
       "points": 20.1,
       "summary": "Warm sector early, then a stalling cold front with a Gulf low bringing rain Sunday night: about 52/40, 18 kt early, 0.45\". The brief covered Dec 12, so these come from the NWS discussion and end-of-brief values, not a model consensus."
+     },
+     "next": {
+      "date": "2026-12-14",
+      "forecast": {
+       "tmax_f": 47,
+       "tmin_f": 39,
+       "wind_max_kt": 17,
+       "precip_in": 1.25
+      },
+      "summary": "Stalled front with a Gulf low brings a soaking rain (~1.25\"). I'm slightly cold of consensus on the high (47) because warmth reaching the airport is uncertain, and on the low (39) because cold air arrives near 06Z. Wind is near consensus at 17 kt.",
+      "issued_at_utc": "2026-12-13T19:17:29+00:00",
+      "slot": "18Z",
+      "kind": "live"
      }
     },
     "21Z": {
@@ -2647,6 +2660,19 @@
       }
      }
     }
+   },
+   "next": {
+    "date": "2026-12-14",
+    "forecast": {
+     "tmax_f": 47,
+     "tmin_f": 39,
+     "wind_max_kt": 17,
+     "precip_in": 1.25
+    },
+    "summary": "Stalled front with a Gulf low brings a soaking rain (~1.25\"). I'm slightly cold of consensus on the high (47) because warmth reaching the airport is uncertain, and on the low (39) because cold air arrives near 06Z. Wind is near consensus at 17 kt.",
+    "issued_at_utc": "2026-12-13T19:17:29+00:00",
+    "slot": "18Z",
+    "kind": "live"
    }
   }
  },
