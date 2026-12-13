@@ -3,8 +3,8 @@
  "school": "csu",
  "school_label": "Colorado State Univ.",
  "season": "26-27",
- "fetched_at_utc": "2026-12-12T14:07:23+00:00",
- "generated_at_utc": "2026-12-13T00:27:11+00:00",
+ "fetched_at_utc": "2026-12-13T14:01:05+00:00",
+ "generated_at_utc": "2026-12-13T16:02:50+00:00",
  "note": "display only; scored like the models against the scoreboard's observed values",
  "forecasters": {
   "Nessie": {
@@ -1756,29 +1756,45 @@
      },
      "points": 3.0,
      "summary": "The high is likely set around 06Z, ahead of the trough (KCLE was still 44.6F at 23Z): 42. Clearing after high pressure builds gives a low of 30. Brief WNW cold-advection wind: 19 kt. Light trough showers: 0.03\"."
+    },
+    "2026-12-12": {
+     "forecast": {
+      "tmax_f": 50,
+      "tmin_f": 28,
+      "wind_max_kt": 20,
+      "precip_in": 0.0
+     },
+     "error": {
+      "tmax_f": -2,
+      "tmin_f": 2,
+      "wind_max_kt": -1,
+      "precip_in": 0.0
+     },
+     "points": 4.5,
+     "summary": "A mild, dry Saturday with sun and southerly breezes ahead of Sunday's front. High 50 (consensus), low 28 (1\u00b0F below consensus for a mostly clear, dry night), wind 20 kt (consensus, models run low), no precip."
     }
    },
    "summary": {
-    "n_days": 10,
-    "total_points": 45.1,
+    "n_days": 11,
+    "total_points": 49.6,
     "mean_points": 4.51,
     "bias": {
-     "tmax_f": -0.279,
-     "tmin_f": 0.031,
-     "wind_max_kt": -0.843,
-     "precip_in": 0.004
+     "tmax_f": -0.51,
+     "tmin_f": 0.295,
+     "wind_max_kt": -0.861,
+     "precip_in": 0.003
     },
     "mae": {
-     "tmax_f": 0.641,
-     "tmin_f": 2.547,
-     "wind_max_kt": 1.267,
-     "precip_in": 0.023
+     "tmax_f": 0.824,
+     "tmin_f": 2.474,
+     "wind_max_kt": 1.237,
+     "precip_in": 0.02
     },
     "n_eff": {
-     "tmax_f": 9.39,
-     "tmin_f": 9.39,
-     "wind_max_kt": 9.84,
-     "precip_in": 9.65
+     "tmax_f": 10.22,
+     "tmin_f": 10.22,
+     "wind_max_kt": 10.79,
+     "precip_in": 10.55
     }
    },
    "summary_hindcast": {
@@ -1975,18 +1991,21 @@
        "precip_in": 8.67
       }
      },
-     "next": {
-      "date": "2026-12-13",
+     "today": {
       "forecast": {
        "tmax_f": 52,
        "tmin_f": 40,
        "wind_max_kt": 18,
        "precip_in": 0.45
       },
-      "summary": "Warm sector early, then a stalling cold front with a Gulf low bringing rain Sunday night: about 52/40, 18 kt early, 0.45\". The brief covered Dec 12, so these come from the NWS discussion and end-of-brief values, not a model consensus.",
-      "issued_at_utc": "2026-12-12T18:20:51+00:00",
-      "slot": "18Z",
-      "kind": "live"
+      "error": {
+       "tmax_f": 1,
+       "tmin_f": -6,
+       "wind_max_kt": 2,
+       "precip_in": 0.44
+      },
+      "points": 20.1,
+      "summary": "Warm sector early, then a stalling cold front with a Gulf low bringing rain Sunday night: about 52/40, 18 kt early, 0.45\". The brief covered Dec 12, so these come from the NWS discussion and end-of-brief values, not a model consensus."
      }
     },
     "21Z": {
@@ -2118,46 +2137,46 @@
        },
        "points": 2.6,
        "summary": "The trough passes about 05Z, followed by a cool, breezy WNW day under clouds and clearing late Friday night. I'm near consensus on temperatures, 1 kt above it on wind given the models' low bias, and lighter than consensus on precip, leaning toward the NBM and high-resolution models."
+      },
+      "2026-12-12": {
+       "forecast": {
+        "tmax_f": 50,
+        "tmin_f": 28,
+        "wind_max_kt": 20,
+        "precip_in": 0.0
+       },
+       "error": {
+        "tmax_f": -2,
+        "tmin_f": 2,
+        "wind_max_kt": -1,
+        "precip_in": 0.0
+       },
+       "points": 4.5,
+       "summary": "A mild, dry Saturday with sun and southerly breezes ahead of Sunday's front. High 50 (consensus), low 28 (1\u00b0F below consensus for a mostly clear, dry night), wind 20 kt (consensus, models run low), no precip."
       }
      },
      "summary": {
-      "n_days": 8,
-      "total_points": 34.1,
-      "mean_points": 4.26,
+      "n_days": 9,
+      "total_points": 38.6,
+      "mean_points": 4.29,
       "bias": {
-       "tmax_f": -0.743,
-       "tmin_f": 0.23,
-       "wind_max_kt": -0.242,
-       "precip_in": 0.01
+       "tmax_f": -0.95,
+       "tmin_f": 0.52,
+       "wind_max_kt": -0.346,
+       "precip_in": 0.009
       },
       "mae": {
-       "tmax_f": 0.956,
-       "tmin_f": 2.016,
-       "wind_max_kt": 1.059,
-       "precip_in": 0.023
+       "tmax_f": 1.127,
+       "tmin_f": 2.013,
+       "wind_max_kt": 1.051,
+       "precip_in": 0.02
       },
       "n_eff": {
-       "tmax_f": 7.4,
-       "tmin_f": 7.4,
-       "wind_max_kt": 7.84,
-       "precip_in": 7.65
+       "tmax_f": 8.24,
+       "tmin_f": 8.24,
+       "wind_max_kt": 8.8,
+       "precip_in": 8.55
       }
-     },
-     "today": {
-      "forecast": {
-       "tmax_f": 50,
-       "tmin_f": 28,
-       "wind_max_kt": 20,
-       "precip_in": 0.0
-      },
-      "error": {
-       "tmax_f": -2,
-       "tmin_f": 2,
-       "wind_max_kt": 2,
-       "precip_in": 0.0
-      },
-      "points": 5.0,
-      "summary": "A mild, dry Saturday with sun and southerly breezes ahead of Sunday's front. High 50 (consensus), low 28 (1\u00b0F below consensus for a mostly clear, dry night), wind 20 kt (consensus, models run low), no precip."
      }
     },
     "2350Z": {
@@ -2628,41 +2647,28 @@
       }
      }
     }
-   },
-   "next": {
-    "date": "2026-12-13",
+   }
+  }
+ },
+ "today": {
+  "date": "2026-12-13",
+  "status": null,
+  "forecasters": {
+   "Claude": {
     "forecast": {
      "tmax_f": 52,
      "tmin_f": 40,
      "wind_max_kt": 18,
      "precip_in": 0.45
     },
-    "summary": "Warm sector early, then a stalling cold front with a Gulf low bringing rain Sunday night: about 52/40, 18 kt early, 0.45\". The brief covered Dec 12, so these come from the NWS discussion and end-of-brief values, not a model consensus.",
-    "issued_at_utc": "2026-12-12T18:20:51+00:00",
-    "slot": "18Z",
-    "kind": "live"
-   }
-  }
- },
- "today": {
-  "date": "2026-12-12",
-  "status": null,
-  "forecasters": {
-   "Claude": {
-    "forecast": {
-     "tmax_f": 50,
-     "tmin_f": 28,
-     "wind_max_kt": 20,
-     "precip_in": 0.0
-    },
     "error": {
-     "tmax_f": -2,
-     "tmin_f": 2,
+     "tmax_f": 1,
+     "tmin_f": -6,
      "wind_max_kt": 2,
-     "precip_in": 0.0
+     "precip_in": 0.44
     },
-    "points": 5.0,
-    "summary": "A mild, dry Saturday with sun and southerly breezes ahead of Sunday's front. High 50 (consensus), low 28 (1\u00b0F below consensus for a mostly clear, dry night), wind 20 kt (consensus, models run low), no precip."
+    "points": 20.1,
+    "summary": "Warm sector early, then a stalling cold front with a Gulf low bringing rain Sunday night: about 52/40, 18 kt early, 0.45\". The brief covered Dec 12, so these come from the NWS discussion and end-of-brief values, not a model consensus."
    }
   }
  }
