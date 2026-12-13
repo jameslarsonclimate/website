@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T14:01:05+00:00",
+  "generated_at_utc": "2026-12-13T16:39:15+00:00",
   "meta": {
     "page": "wxchallenge",
     "site": "Cleveland, OH (KCLE)",
@@ -32,13 +32,24 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": null,
-      "tmin_f": null,
-      "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
-      "error": "Processing failed: HTTPSConnectionPool(host='noaa-hrrr-bdp-pds.s3.amazonaws.com', port=443): Read timed out."
+      "tmax_f": 43.2,
+      "tmin_f": 36.9,
+      "wind_max_kt": 13.2,
+      "precip_in": 0.57,
+      "init_time_utc": "2026-12-13T06",
+      "valid_range_utc": [
+        "2026-12-14T06",
+        "2026-12-15T06"
+      ],
+      "n_steps": 25,
+      "temp_source": "instantaneous 2 m T",
+      "wind_max_kt_06z": 13.2,
+      "wind_window_utc": [
+        "2026-12-14T05",
+        "2026-12-15T05"
+      ],
+      "wind_window": "LST",
+      "note": "newest cycle unavailable, used previous"
     },
     "RRFS": {
       "tmax_f": 54.8,
@@ -117,7 +128,7 @@
       "wind_window": "LST"
     },
     "GFS_MOS": {
-      "tmax_f": 53.0,
+      "tmax_f": 50.0,
       "tmin_f": 43.0,
       "wind_max_kt": 12.0,
       "wind_max_kt_06z": 12.0,
@@ -126,15 +137,15 @@
         "2026-12-14T05",
         "2026-12-15T05"
       ],
-      "precip_in": 1.66,
+      "precip_in": 1.28,
       "pop06_max_pct": 100,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.99,
+          "06-12": 1.0,
           "12-18": 1.0,
           "18-00": 1.0,
-          "00-06": 0.91
+          "00-06": 0.79
         },
         "n_members": null,
         "basis": "GFS MOS P06",
@@ -143,8 +154,8 @@
           1.0
         ]
       },
-      "precip_note": "MOS Q06 categories [3, 4, 2, 3] -> midpoints",
-      "init_time_utc": "2026-12-13T06",
+      "precip_note": "MOS Q06 categories [3, 3, 3, 2] -> midpoints",
+      "init_time_utc": "2026-12-13T12",
       "valid_range_utc": [
         "2026-12-14T06",
         "2026-12-15T06"
@@ -185,13 +196,15 @@
       ]
     },
     "USL": {
-      "tmax_f": null,
-      "tmin_f": null,
-      "wind_max_kt": null,
-      "precip_in": null,
-      "init_time_utc": null,
-      "valid_range_utc": null,
-      "error": "no USL run for 2026-12-14 available at 2026-12-13 15Z"
+      "tmax_f": 50.0,
+      "tmin_f": 42.0,
+      "wind_max_kt": 22.0,
+      "precip_in": 1.17,
+      "init_time_utc": "2026-12-13T12",
+      "valid_range_utc": [
+        "2026-12-14T06",
+        "2026-12-15T06"
+      ]
     },
     "ENS": {
       "tmax_f": 47.6,
@@ -899,29 +912,34 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 50.3,
-      "tmin_f": 39.9,
-      "wind_max_kt": 15.4,
-      "precip_in": 1.34,
+      "tmax_f": 48.6,
+      "tmin_f": 39.6,
+      "wind_max_kt": 16.5,
+      "precip_in": 1.22,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
-            "RRFS",
+            "HRRR",
             "IFS_HRES",
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "RRFS": 0.144,
-            "IFS_HRES": 0.188,
-            "GFS": 0.167,
-            "GFS_MOS": 0.158,
-            "NBM": 0.176,
-            "ENS": 0.169
+            "HRRR": 0.099,
+            "IFS_HRES": 0.155,
+            "GFS": 0.137,
+            "GFS_MOS": 0.13,
+            "NBM": 0.145,
+            "USL": 0.194,
+            "ENS": 0.139
           },
+          "excluded_outliers": [
+            "RRFS"
+          ],
           "excluded_same_model": [
             "IFS"
           ]
@@ -929,20 +947,24 @@
         "tmin_f": {
           "method": "bias-corrected (n_eff/(n_eff+1) of each model's decay-weighted mean error), 1/(MAE+0.5)^2 weighted",
           "members": [
+            "HRRR",
             "RRFS",
             "IFS_HRES",
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "RRFS": 0.174,
-            "IFS_HRES": 0.207,
-            "GFS": 0.038,
-            "GFS_MOS": 0.15,
-            "NBM": 0.169,
-            "ENS": 0.263
+            "HRRR": 0.107,
+            "RRFS": 0.128,
+            "IFS_HRES": 0.152,
+            "GFS": 0.028,
+            "GFS_MOS": 0.111,
+            "NBM": 0.124,
+            "USL": 0.156,
+            "ENS": 0.194
           },
           "excluded_same_model": [
             "IFS"
@@ -951,20 +973,24 @@
         "wind_max_kt": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
+            "HRRR",
             "RRFS",
             "IFS",
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "RRFS": 0.126,
-            "IFS": 0.191,
-            "GFS": 0.253,
-            "GFS_MOS": 0.165,
-            "NBM": 0.146,
-            "ENS": 0.119
+            "HRRR": 0.102,
+            "RRFS": 0.09,
+            "IFS": 0.137,
+            "GFS": 0.181,
+            "GFS_MOS": 0.118,
+            "NBM": 0.105,
+            "USL": 0.182,
+            "ENS": 0.085
           },
           "excluded_same_model": [
             "IFS_HRES"
@@ -973,20 +999,24 @@
         "precip_in": {
           "method": "not bias-corrected, 1/(MAE+0.01) weighted",
           "members": [
+            "HRRR",
             "RRFS",
             "IFS_HRES",
             "GFS",
             "GFS_MOS",
             "NBM",
+            "USL",
             "ENS"
           ],
           "weights": {
-            "RRFS": 0.161,
-            "IFS_HRES": 0.137,
-            "GFS": 0.187,
-            "GFS_MOS": 0.128,
-            "NBM": 0.229,
-            "ENS": 0.158
+            "HRRR": 0.07,
+            "RRFS": 0.118,
+            "IFS_HRES": 0.101,
+            "GFS": 0.137,
+            "GFS_MOS": 0.094,
+            "NBM": 0.168,
+            "USL": 0.196,
+            "ENS": 0.116
           },
           "excluded_same_model": [
             "IFS"
@@ -996,15 +1026,11 @@
     }
   },
   "run_status": {
-    "ok": false,
-    "checked_at_utc": "2026-12-13T14:01:05+00:00",
-    "connectivity": true,
-    "failed": [
-      "HRRR",
-      "USL"
-    ],
-    "carried_over": [],
-    "message": "Connectivity issues: the update at 14:01Z couldn't reach some data sources; latest forecasts not pulled for HRRR, USL."
+    "ok": true,
+    "checked_at_utc": "2026-12-13T16:39:15+00:00",
+    "connectivity": false,
+    "failed": [],
+    "carried_over": []
   },
   "earlier_runs": {
     "RRFS": {
@@ -1022,6 +1048,24 @@
         "tmin_f": null,
         "wind_max_kt": null,
         "precip_in": 1.04,
+        "init_time_utc": "2026-12-13T12"
+      }
+    },
+    "GFS_MOS": {
+      "12": {
+        "tmax_f": 50.0,
+        "tmin_f": 43.0,
+        "wind_max_kt": 12.0,
+        "precip_in": 1.28,
+        "init_time_utc": "2026-12-13T12"
+      }
+    },
+    "USL": {
+      "12": {
+        "tmax_f": 50.0,
+        "tmin_f": 42.0,
+        "wind_max_kt": 22.0,
+        "precip_in": 1.17,
         "init_time_utc": "2026-12-13T12"
       }
     },
