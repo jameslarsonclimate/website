@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T18:18:33+00:00",
+  "generated_at_utc": "2026-12-14T20:15:26+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -32,11 +32,11 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 19.6,
-      "tmin_f": 8.7,
-      "wind_max_kt": 9.3,
+      "tmax_f": 20.5,
+      "tmin_f": 8.9,
+      "wind_max_kt": 7.8,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-14T12",
+      "init_time_utc": "2026-12-14T18",
       "valid_range_utc": [
         "2026-12-15 06:00:00",
         "2026-12-16 06:00:00"
@@ -59,10 +59,10 @@
     },
     "IFS": {
       "tmax_f": 17.4,
-      "tmin_f": 5.1,
-      "wind_max_kt": 5.4,
+      "tmin_f": 5.5,
+      "wind_max_kt": 5.6,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-14T06",
+      "init_time_utc": "2026-12-14T12",
       "valid_range_utc": [
         "2026-12-15 06:00:00",
         "2026-12-16 06:00:00"
@@ -71,11 +71,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS_HRES": {
-      "tmax_f": 17.6,
-      "tmin_f": 5.3,
-      "wind_max_kt": 5.8,
+      "tmax_f": 17.7,
+      "tmin_f": 5.6,
+      "wind_max_kt": 5.9,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-14T06",
+      "init_time_utc": "2026-12-14T12",
       "valid_range_utc": [
         "2026-12-15T06",
         "2026-12-16T06"
@@ -147,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-14T17",
+      "init_time_utc": "2026-12-14T18",
       "valid_range_utc": [
         "2026-12-15T06",
         "2026-12-16T06"
@@ -663,7 +663,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-14T06",
+      "init_time_utc": "2026-12-14T12",
       "valid_range_utc": [
         "2026-12-15T06",
         "2026-12-16T06"
@@ -692,7 +692,7 @@
             "p25": 0.001,
             "p50": 0.002,
             "p75": 0.003,
-            "p90": 0.005,
+            "p90": 0.004,
             "p100": 0.006
           },
           "precip_prob": {
@@ -727,20 +727,20 @@
             0.004,
             0.005,
             0.0,
-            0.002,
+            0.001,
             0.006,
-            0.002,
-            0.0,
-            0.004,
-            0.001,
             0.001,
             0.002,
+            0.003,
+            0.001,
+            0.0,
+            0.001,
             0.0,
             0.002,
             0.0,
             0.002,
             0.002,
-            0.004,
+            0.003,
             0.002
           ]
         }
@@ -832,7 +832,7 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-14T06",
+      "init_time_utc": "2026-12-14T12",
       "valid_range_utc": [
         "2026-12-15T06",
         "2026-12-16T06"
@@ -859,9 +859,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 20.8,
-      "tmin_f": 5.7,
-      "wind_max_kt": 6.2,
+      "tmax_f": 21.0,
+      "tmin_f": 5.8,
+      "wind_max_kt": 6.0,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-14T18:18:33+00:00",
+    "checked_at_utc": "2026-12-14T20:15:26+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
