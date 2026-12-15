@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T20:15:12+00:00",
+  "generated_at_utc": "2026-12-15T21:15:13+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -45,11 +45,11 @@
       "temp_source": "instantaneous 2 m T"
     },
     "RRFS": {
-      "tmax_f": 27.1,
-      "tmin_f": 11.6,
-      "wind_max_kt": 8.5,
-      "precip_in": 0.02,
-      "init_time_utc": "2026-12-15T12",
+      "tmax_f": 27.6,
+      "tmin_f": 10.3,
+      "wind_max_kt": 10.8,
+      "precip_in": 0.09,
+      "init_time_utc": "2026-12-15T18",
       "valid_range_utc": [
         "2026-12-16 06:00:00",
         "2026-12-17 06:00:00"
@@ -126,28 +126,28 @@
       ]
     },
     "NBM": {
-      "tmax_f": 31.0,
-      "tmin_f": 10.0,
-      "wind_max_kt": 6.0,
-      "precip_in": 0.02,
-      "pop06_max_pct": 45,
+      "tmax_f": 32.0,
+      "tmin_f": 11.0,
+      "wind_max_kt": 7.0,
+      "precip_in": 0.0,
+      "pop06_max_pct": 29,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.05,
+          "06-12": 0.06,
           "12-18": 0.29,
-          "18-00": 0.45,
-          "00-06": 0.11
+          "18-00": 0.11,
+          "00-06": 0.05
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.45,
-          0.67
+          0.29,
+          0.436
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-15T18",
+      "init_time_utc": "2026-12-15T20",
       "valid_range_utc": [
         "2026-12-16T06",
         "2026-12-17T06"
@@ -751,8 +751,8 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.04,
-      "precip_mean_in": 0.06,
-      "init_time_utc": "2026-12-15T12",
+      "precip_mean_in": 0.05,
+      "init_time_utc": "2026-12-15T18",
       "valid_range_utc": [
         "2026-12-16T06",
         "2026-12-17T06"
@@ -774,55 +774,55 @@
         "n_members": 14,
         "stats": {
           "precip_in": {
-            "mean": 0.056,
-            "std": 0.041,
+            "mean": 0.054,
+            "std": 0.038,
             "p0": 0.005,
             "p10": 0.015,
             "p25": 0.025,
             "p50": 0.043,
-            "p75": 0.094,
-            "p90": 0.121,
-            "p100": 0.128
+            "p75": 0.086,
+            "p90": 0.107,
+            "p100": 0.13
           },
           "precip_prob": {
             "0.01": 0.929,
-            "0.10": 0.286,
+            "0.10": 0.143,
             "0.25": 0.0,
             "0.50": 0.0
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
+            0.086,
+            0.094,
+            0.113,
+            0.086,
+            0.13,
+            0.044,
+            0.034,
             0.017,
             0.027,
             0.044,
             0.042,
             0.005,
             0.025,
-            0.015,
-            0.103,
-            0.054,
-            0.066,
-            0.111,
-            0.027,
-            0.128,
-            0.125
+            0.015
           ]
         }
       }
@@ -859,10 +859,10 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 30.2,
+      "tmax_f": 30.4,
       "tmin_f": 9.7,
-      "wind_max_kt": 9.3,
-      "precip_in": 0.03,
+      "wind_max_kt": 9.8,
+      "precip_in": 0.04,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-15T20:15:12+00:00",
+    "checked_at_utc": "2026-12-15T21:15:13+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
