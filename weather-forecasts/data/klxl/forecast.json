@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T21:15:13+00:00",
+  "generated_at_utc": "2026-12-15T22:15:16+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -134,7 +134,7 @@
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.06,
+          "06-12": 0.05,
           "12-18": 0.29,
           "18-00": 0.11,
           "00-06": 0.05
@@ -143,11 +143,11 @@
         "basis": "NBS P06",
         "p24_range": [
           0.29,
-          0.436
+          0.43
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-15T20",
+      "init_time_utc": "2026-12-15T21",
       "valid_range_utc": [
         "2026-12-16T06",
         "2026-12-17T06"
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-15T21:15:13+00:00",
+    "checked_at_utc": "2026-12-15T22:15:16+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
