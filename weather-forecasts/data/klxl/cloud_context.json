@@ -5139,8 +5139,93 @@
     "missing": {},
     "attempts": 1,
     "complete": true
+   },
+   "2026-12-15": {
+    "date": "2026-12-15",
+    "day_hours_utc": [
+     "2026-12-15T14:00",
+     "2026-12-15T22:00"
+    ],
+    "night_hours_utc": [
+     "2026-12-15T06:00",
+     "2026-12-15T13:00"
+    ],
+    "obs": {
+     "day_pct": 9.8,
+     "night_pct": 0.0,
+     "goes_day_pct": 2.7,
+     "goes_night_pct": 0.4
+    },
+    "models": {
+     "HRRR": {
+      "init_time_utc": "2026-12-14T18",
+      "day_pct": 59.2,
+      "night_pct": 55.9,
+      "day_err": 49,
+      "night_err": 56
+     },
+     "RRFS": {
+      "init_time_utc": "2026-12-14T18",
+      "day_pct": 0.6,
+      "night_pct": 18.6,
+      "day_err": -9,
+      "night_err": 19
+     },
+     "IFS": {
+      "init_time_utc": "2026-12-14T12",
+      "day_pct": 1.1,
+      "night_pct": 5.9,
+      "day_err": -9,
+      "night_err": 6
+     },
+     "IFS_HRES": {
+      "init_time_utc": "2026-12-14T12",
+      "day_pct": 1.7,
+      "night_pct": 3.8,
+      "day_err": -8,
+      "night_err": 4
+     },
+     "GFS": {
+      "init_time_utc": "2026-12-14T18",
+      "day_pct": 8.3,
+      "night_pct": 5.0,
+      "day_err": -2,
+      "night_err": 5
+     },
+     "GFS_MOS": {
+      "init_time_utc": "2026-12-14T18",
+      "day_pct": 0.0,
+      "night_pct": 27.5,
+      "day_err": -10,
+      "night_err": 28
+     },
+     "NBM": {
+      "init_time_utc": "2026-12-14T22",
+      "day_pct": 16.2,
+      "night_pct": 27.0,
+      "day_err": 6,
+      "night_err": 27
+     },
+     "ENS": {
+      "init_time_utc": "2026-12-14T12",
+      "day_pct": 6.3,
+      "night_pct": 20.1,
+      "day_err": -4,
+      "night_err": 20
+     },
+     "GEFS": {
+      "init_time_utc": "2026-12-14T12",
+      "day_pct": 1.1,
+      "night_pct": 2.0,
+      "day_err": -9,
+      "night_err": 2
+     }
+    },
+    "missing": {},
+    "attempts": 1,
+    "complete": true
    }
   }
  },
- "generated_at_utc": "2026-12-15T15:45:49+00:00"
+ "generated_at_utc": "2026-12-16T14:19:25+00:00"
 }
