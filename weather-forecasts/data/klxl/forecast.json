@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T18:15:22+00:00",
+  "generated_at_utc": "2026-12-17T22:15:17+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -32,11 +32,11 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 27.8,
-      "tmin_f": 13.1,
-      "wind_max_kt": 11.3,
+      "tmax_f": 26.8,
+      "tmin_f": 17.6,
+      "wind_max_kt": 11.0,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-17T12",
+      "init_time_utc": "2026-12-17T18",
       "valid_range_utc": [
         "2026-12-18 06:00:00",
         "2026-12-19 06:00:00"
@@ -45,11 +45,11 @@
       "temp_source": "instantaneous 2 m T"
     },
     "RRFS": {
-      "tmax_f": 26.3,
-      "tmin_f": 9.4,
-      "wind_max_kt": 9.8,
+      "tmax_f": 25.8,
+      "tmin_f": 9.9,
+      "wind_max_kt": 10.3,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-17T12",
+      "init_time_utc": "2026-12-17T18",
       "valid_range_utc": [
         "2026-12-18 06:00:00",
         "2026-12-19 06:00:00"
@@ -58,11 +58,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS": {
-      "tmax_f": 24.5,
-      "tmin_f": 10.0,
-      "wind_max_kt": 10.1,
+      "tmax_f": 23.3,
+      "tmin_f": 8.2,
+      "wind_max_kt": 10.4,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-17T06",
+      "init_time_utc": "2026-12-17T12",
       "valid_range_utc": [
         "2026-12-18 06:00:00",
         "2026-12-19 06:00:00"
@@ -71,11 +71,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS_HRES": {
-      "tmax_f": 24.8,
-      "tmin_f": 9.3,
-      "wind_max_kt": 9.9,
+      "tmax_f": 23.8,
+      "tmin_f": 7.7,
+      "wind_max_kt": 10.2,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-17T06",
+      "init_time_utc": "2026-12-17T12",
       "valid_range_utc": [
         "2026-12-18T06",
         "2026-12-19T06"
@@ -99,7 +99,7 @@
     },
     "GFS_MOS": {
       "tmax_f": 27.0,
-      "tmin_f": 13.0,
+      "tmin_f": 11.0,
       "wind_max_kt": 9.0,
       "precip_in": 0.0,
       "pop06_max_pct": 1,
@@ -119,7 +119,7 @@
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-17T12",
+      "init_time_utc": "2026-12-17T18",
       "valid_range_utc": [
         "2026-12-18T06",
         "2026-12-19T06"
@@ -127,27 +127,27 @@
     },
     "NBM": {
       "tmax_f": 27.0,
-      "tmin_f": 8.0,
+      "tmin_f": 5.0,
       "wind_max_kt": 7.0,
       "precip_in": 0.0,
-      "pop06_max_pct": 1,
+      "pop06_max_pct": 8,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.0,
           "12-18": 0.0,
-          "18-00": 0.01,
-          "00-06": 0.0
+          "18-00": 0.0,
+          "00-06": 0.08
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.01,
-          0.01
+          0.08,
+          0.08
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-17T17",
+      "init_time_utc": "2026-12-17T21",
       "valid_range_utc": [
         "2026-12-18T06",
         "2026-12-19T06"
@@ -663,7 +663,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-17T06",
+      "init_time_utc": "2026-12-17T12",
       "valid_range_utc": [
         "2026-12-18T06",
         "2026-12-19T06"
@@ -671,7 +671,7 @@
       "note": "median of 18 members",
       "precip_only": true,
       "pop": {
-        "p24": 0.056,
+        "p24": 0.0,
         "blocks": {
           "06-12": null,
           "12-18": null,
@@ -686,17 +686,17 @@
         "stats": {
           "precip_in": {
             "mean": 0.002,
-            "std": 0.003,
+            "std": 0.002,
             "p0": 0.0,
             "p10": 0.0,
-            "p25": 0.0,
-            "p50": 0.001,
+            "p25": 0.001,
+            "p50": 0.002,
             "p75": 0.003,
-            "p90": 0.008,
-            "p100": 0.01
+            "p90": 0.005,
+            "p100": 0.007
           },
           "precip_prob": {
-            "0.01": 0.056,
+            "0.01": 0.0,
             "0.10": 0.0,
             "0.25": 0.0,
             "0.50": 0.0
@@ -724,24 +724,24 @@
         ],
         "members": {
           "precip_in": [
-            0.004,
-            0.008,
+            0.003,
+            0.007,
             0.0,
             0.002,
-            0.007,
+            0.006,
+            0.001,
+            0.002,
+            0.004,
             0.001,
             0.0,
-            0.01,
             0.001,
-            0.0,
-            0.0,
             0.0,
             0.003,
             0.0,
-            0.001,
             0.002,
             0.002,
-            0.002
+            0.003,
+            0.003
           ]
         }
       }
@@ -752,7 +752,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-17T12",
+      "init_time_utc": "2026-12-17T18",
       "valid_range_utc": [
         "2026-12-18T06",
         "2026-12-19T06"
@@ -775,14 +775,14 @@
         "stats": {
           "precip_in": {
             "mean": 0.0,
-            "std": 0.001,
+            "std": 0.0,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.0,
             "p75": 0.0,
             "p90": 0.0,
-            "p100": 0.005
+            "p100": 0.0
           },
           "precip_prob": {
             "0.01": 0.0,
@@ -792,20 +792,20 @@
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
@@ -822,7 +822,7 @@
             0.0,
             0.0,
             0.0,
-            0.005
+            0.0
           ]
         }
       }
@@ -832,7 +832,7 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-17T06",
+      "init_time_utc": "2026-12-17T12",
       "valid_range_utc": [
         "2026-12-18T06",
         "2026-12-19T06"
@@ -840,12 +840,12 @@
       "note": null,
       "precip_only": true,
       "pop": {
-        "p24": 0.005,
+        "p24": 0.0,
         "blocks": {
           "06-12": 0.0,
           "12-18": 0.0,
           "18-00": 0.0,
-          "00-06": 0.001
+          "00-06": 0.0
         },
         "n_members": null,
         "basis": "NBM QMD",
@@ -859,9 +859,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 26.7,
-      "tmin_f": 8.5,
-      "wind_max_kt": 10.5,
+      "tmax_f": 26.4,
+      "tmin_f": 6.9,
+      "wind_max_kt": 10.6,
       "precip_in": 0.0,
       "method": {
         "tmax_f": {
@@ -888,7 +888,6 @@
         "tmin_f": {
           "method": "bias-corrected (n_eff/(n_eff+1) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
           "members": [
-            "HRRR",
             "RRFS",
             "IFS",
             "GFS",
@@ -897,14 +896,16 @@
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.164,
-            "RRFS": 0.125,
-            "IFS": 0.138,
-            "GFS": 0.093,
-            "GFS_MOS": 0.155,
-            "NBM": 0.177,
-            "ENS": 0.148
-          }
+            "RRFS": 0.15,
+            "IFS": 0.165,
+            "GFS": 0.112,
+            "GFS_MOS": 0.185,
+            "NBM": 0.212,
+            "ENS": 0.177
+          },
+          "excluded_outliers": [
+            "HRRR"
+          ]
         },
         "wind_max_kt": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -953,7 +954,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-17T18:15:22+00:00",
+    "checked_at_utc": "2026-12-17T22:15:17+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
