@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T20:15:14+00:00",
+  "generated_at_utc": "2026-12-18T21:15:12+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -45,11 +45,11 @@
       "temp_source": "instantaneous 2 m T"
     },
     "RRFS": {
-      "tmax_f": 40.5,
-      "tmin_f": 20.9,
-      "wind_max_kt": 14.8,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-18T12",
+      "tmax_f": 34.0,
+      "tmin_f": 22.3,
+      "wind_max_kt": 14.0,
+      "precip_in": 0.04,
+      "init_time_utc": "2026-12-18T18",
       "valid_range_utc": [
         "2026-12-19 06:00:00",
         "2026-12-20 06:00:00"
@@ -127,27 +127,27 @@
     },
     "NBM": {
       "tmax_f": 41.0,
-      "tmin_f": 17.0,
-      "wind_max_kt": 10.0,
+      "tmin_f": 16.0,
+      "wind_max_kt": 11.0,
       "precip_in": 0.0,
-      "pop06_max_pct": 8,
+      "pop06_max_pct": 18,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.07,
-          "12-18": 0.07,
-          "18-00": 0.01,
-          "00-06": 0.08
+          "06-12": 0.18,
+          "12-18": 0.05,
+          "18-00": 0.03,
+          "00-06": 0.1
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
-          0.08,
-          0.212
+          0.18,
+          0.32
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-18T18",
+      "init_time_utc": "2026-12-18T20",
       "valid_range_utc": [
         "2026-12-19T06",
         "2026-12-20T06"
@@ -750,9 +750,9 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.02,
-      "precip_mean_in": 0.02,
-      "init_time_utc": "2026-12-18T12",
+      "precip_in": 0.03,
+      "precip_mean_in": 0.03,
+      "init_time_utc": "2026-12-18T18",
       "valid_range_utc": [
         "2026-12-19T06",
         "2026-12-20T06"
@@ -760,7 +760,7 @@
       "note": "median of 14 members",
       "precip_only": true,
       "pop": {
-        "p24": 0.643,
+        "p24": 0.714,
         "blocks": {
           "06-12": null,
           "12-18": null,
@@ -774,55 +774,55 @@
         "n_members": 14,
         "stats": {
           "precip_in": {
-            "mean": 0.02,
+            "mean": 0.026,
             "std": 0.017,
             "p0": 0.0,
             "p10": 0.001,
-            "p25": 0.006,
-            "p50": 0.018,
-            "p75": 0.032,
-            "p90": 0.04,
-            "p100": 0.059
+            "p25": 0.008,
+            "p50": 0.028,
+            "p75": 0.039,
+            "p90": 0.048,
+            "p100": 0.049
           },
           "precip_prob": {
-            "0.01": 0.643,
+            "0.01": 0.714,
             "0.10": 0.0,
             "0.25": 0.0,
             "0.50": 0.0
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
+            0.044,
+            0.0,
+            0.049,
+            0.039,
+            0.049,
+            0.005,
+            0.037,
             0.005,
             0.0,
             0.037,
             0.02,
             0.017,
             0.034,
-            0.022,
-            0.002,
-            0.025,
-            0.042,
-            0.0,
-            0.007,
-            0.059,
-            0.011
+            0.022
           ]
         }
       }
@@ -859,7 +859,7 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 41.3,
+      "tmax_f": 40.6,
       "tmin_f": 18.2,
       "wind_max_kt": 14.1,
       "precip_in": 0.01,
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-18T20:15:14+00:00",
+    "checked_at_utc": "2026-12-18T21:15:12+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
