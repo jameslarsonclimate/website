@@ -5394,8 +5394,93 @@
     "missing": {},
     "attempts": 1,
     "complete": true
+   },
+   "2026-12-18": {
+    "date": "2026-12-18",
+    "day_hours_utc": [
+     "2026-12-18T14:00",
+     "2026-12-18T22:00"
+    ],
+    "night_hours_utc": [
+     "2026-12-18T06:00",
+     "2026-12-18T13:00"
+    ],
+    "obs": {
+     "day_pct": 22.2,
+     "night_pct": 0.0,
+     "goes_day_pct": 42.1,
+     "goes_night_pct": 2.5
+    },
+    "models": {
+     "HRRR": {
+      "init_time_utc": "2026-12-17T18",
+      "day_pct": 99.1,
+      "night_pct": 88.0,
+      "day_err": 77,
+      "night_err": 88
+     },
+     "RRFS": {
+      "init_time_utc": "2026-12-17T18",
+      "day_pct": 91.2,
+      "night_pct": 24.9,
+      "day_err": 69,
+      "night_err": 25
+     },
+     "IFS": {
+      "init_time_utc": "2026-12-17T12",
+      "day_pct": 40.4,
+      "night_pct": 4.2,
+      "day_err": 18,
+      "night_err": 4
+     },
+     "IFS_HRES": {
+      "init_time_utc": "2026-12-17T12",
+      "day_pct": 48.1,
+      "night_pct": 5.4,
+      "day_err": 26,
+      "night_err": 5
+     },
+     "GFS": {
+      "init_time_utc": "2026-12-17T18",
+      "day_pct": 79.0,
+      "night_pct": 15.6,
+      "day_err": 57,
+      "night_err": 16
+     },
+     "GFS_MOS": {
+      "init_time_utc": "2026-12-17T18",
+      "day_pct": 2.8,
+      "night_pct": 0.0,
+      "day_err": -19,
+      "night_err": 0
+     },
+     "NBM": {
+      "init_time_utc": "2026-12-17T22",
+      "day_pct": 60.0,
+      "night_pct": 30.5,
+      "day_err": 38,
+      "night_err": 30
+     },
+     "ENS": {
+      "init_time_utc": "2026-12-17T12",
+      "day_pct": 61.6,
+      "night_pct": 21.8,
+      "day_err": 39,
+      "night_err": 22
+     },
+     "GEFS": {
+      "init_time_utc": "2026-12-17T12",
+      "day_pct": 62.7,
+      "night_pct": 6.0,
+      "day_err": 40,
+      "night_err": 6
+     }
+    },
+    "missing": {},
+    "attempts": 1,
+    "complete": true
    }
   }
  },
- "generated_at_utc": "2026-12-18T15:46:31+00:00"
+ "generated_at_utc": "2026-12-19T14:18:48+00:00"
 }
