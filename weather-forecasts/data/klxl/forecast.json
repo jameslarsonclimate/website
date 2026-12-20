@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-20T18:15:15+00:00",
+  "generated_at_utc": "2026-12-20T19:15:22+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -71,11 +71,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS_HRES": {
-      "tmax_f": 31.9,
-      "tmin_f": 19.9,
-      "wind_max_kt": 13.9,
+      "tmax_f": 31.8,
+      "tmin_f": 21.9,
+      "wind_max_kt": 13.7,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-20T06",
+      "init_time_utc": "2026-12-20T12",
       "valid_range_utc": [
         "2026-12-21T06",
         "2026-12-22T06"
@@ -147,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-20T17",
+      "init_time_utc": "2026-12-20T18",
       "valid_range_utc": [
         "2026-12-21T06",
         "2026-12-22T06"
@@ -663,7 +663,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-20T06",
+      "init_time_utc": "2026-12-20T12",
       "valid_range_utc": [
         "2026-12-21T06",
         "2026-12-22T06"
@@ -685,15 +685,15 @@
         "n_members": 18,
         "stats": {
           "precip_in": {
-            "mean": 0.003,
-            "std": 0.004,
+            "mean": 0.002,
+            "std": 0.003,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
-            "p50": 0.002,
-            "p75": 0.003,
-            "p90": 0.006,
-            "p100": 0.019
+            "p50": 0.001,
+            "p75": 0.002,
+            "p90": 0.005,
+            "p100": 0.015
           },
           "precip_prob": {
             "0.01": 0.056,
@@ -724,23 +724,23 @@
         ],
         "members": {
           "precip_in": [
-            0.003,
-            0.006,
-            0.0,
-            0.0,
-            0.007,
             0.002,
+            0.005,
             0.0,
-            0.019,
-            0.002,
-            0.0,
-            0.002,
-            0.0,
-            0.004,
             0.001,
+            0.005,
+            0.001,
+            0.0,
+            0.015,
+            0.001,
+            0.0,
             0.002,
+            0.0,
             0.002,
-            0.004,
+            0.0,
+            0.002,
+            0.001,
+            0.003,
             0.001
           ]
         }
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-20T18:15:15+00:00",
+    "checked_at_utc": "2026-12-20T19:15:22+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
