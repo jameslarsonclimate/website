@@ -5564,8 +5564,93 @@
     "missing": {},
     "attempts": 1,
     "complete": true
+   },
+   "2026-12-20": {
+    "date": "2026-12-20",
+    "day_hours_utc": [
+     "2026-12-20T15:00",
+     "2026-12-20T22:00"
+    ],
+    "night_hours_utc": [
+     "2026-12-20T06:00",
+     "2026-12-20T14:00"
+    ],
+    "obs": {
+     "day_pct": 31.2,
+     "night_pct": 35.4,
+     "goes_day_pct": 74.9,
+     "goes_night_pct": 68.5
+    },
+    "models": {
+     "HRRR": {
+      "init_time_utc": "2026-12-19T18",
+      "day_pct": 95.1,
+      "night_pct": 56.4,
+      "day_err": 64,
+      "night_err": 21
+     },
+     "RRFS": {
+      "init_time_utc": "2026-12-19T18",
+      "day_pct": 58.5,
+      "night_pct": 92.6,
+      "day_err": 27,
+      "night_err": 57
+     },
+     "IFS": {
+      "init_time_utc": "2026-12-19T12",
+      "day_pct": 42.2,
+      "night_pct": 73.8,
+      "day_err": 11,
+      "night_err": 38
+     },
+     "IFS_HRES": {
+      "init_time_utc": "2026-12-19T12",
+      "day_pct": 44.2,
+      "night_pct": 78.4,
+      "day_err": 13,
+      "night_err": 43
+     },
+     "GFS": {
+      "init_time_utc": "2026-12-19T18",
+      "day_pct": 51.2,
+      "night_pct": 91.8,
+      "day_err": 20,
+      "night_err": 56
+     },
+     "GFS_MOS": {
+      "init_time_utc": "2026-12-19T18",
+      "day_pct": 19.5,
+      "night_pct": 97.2,
+      "day_err": -12,
+      "night_err": 62
+     },
+     "NBM": {
+      "init_time_utc": "2026-12-19T22",
+      "day_pct": 48.5,
+      "night_pct": 64.9,
+      "day_err": 17,
+      "night_err": 30
+     },
+     "ENS": {
+      "init_time_utc": "2026-12-19T12",
+      "day_pct": 51.6,
+      "night_pct": 74.3,
+      "day_err": 20,
+      "night_err": 39
+     },
+     "GEFS": {
+      "init_time_utc": "2026-12-19T12",
+      "day_pct": 46.1,
+      "night_pct": 91.6,
+      "day_err": 15,
+      "night_err": 56
+     }
+    },
+    "missing": {},
+    "attempts": 1,
+    "complete": true
    }
   }
  },
- "generated_at_utc": "2026-12-20T14:18:47+00:00"
+ "generated_at_utc": "2026-12-21T14:18:39+00:00"
 }
