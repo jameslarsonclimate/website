@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T19:15:14+00:00",
+  "generated_at_utc": "2026-12-21T20:15:11+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -32,11 +32,11 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 39.3,
-      "tmin_f": 25.7,
-      "wind_max_kt": 14.8,
-      "precip_in": 0.02,
-      "init_time_utc": "2026-12-21T12",
+      "tmax_f": 37.0,
+      "tmin_f": 26.9,
+      "wind_max_kt": 14.6,
+      "precip_in": 0.07,
+      "init_time_utc": "2026-12-21T18",
       "valid_range_utc": [
         "2026-12-22 06:00:00",
         "2026-12-23 06:00:00"
@@ -58,11 +58,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS": {
-      "tmax_f": 35.0,
-      "tmin_f": 27.1,
-      "wind_max_kt": 11.1,
+      "tmax_f": 36.1,
+      "tmin_f": 27.3,
+      "wind_max_kt": 10.7,
       "precip_in": 0.06,
-      "init_time_utc": "2026-12-21T06",
+      "init_time_utc": "2026-12-21T12",
       "valid_range_utc": [
         "2026-12-22 06:00:00",
         "2026-12-23 06:00:00"
@@ -126,7 +126,7 @@
       ],
       "stale": {
         "fetched_at_utc": "2026-12-21T15:15:29+00:00",
-        "error": "HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/mos.json?station=KLXL&model=GFS (Caused by ConnectTimeoutError(<HTTPSConnection(host='mesonet.agron.iastate.edu', port=443) at 0x1626bc550>, 'Connection to mesonet.agron.iastate.edu timed out. (connect timeout=60)'))"
+        "error": "HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/mos.json?station=KLXL&model=GFS (Caused by ConnectTimeoutError(<HTTPSConnection(host='mesonet.agron.iastate.edu', port=443) at 0x16be26fd0>, 'Connection to mesonet.agron.iastate.edu timed out. (connect timeout=60)'))"
       }
     },
     "NBM": {
@@ -667,7 +667,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.01,
-      "init_time_utc": "2026-12-21T06",
+      "init_time_utc": "2026-12-21T12",
       "valid_range_utc": [
         "2026-12-22T06",
         "2026-12-23T06"
@@ -675,7 +675,7 @@
       "note": "median of 18 members",
       "precip_only": true,
       "pop": {
-        "p24": 0.222,
+        "p24": 0.333,
         "blocks": {
           "06-12": null,
           "12-18": null,
@@ -689,18 +689,18 @@
         "n_members": 18,
         "stats": {
           "precip_in": {
-            "mean": 0.011,
-            "std": 0.022,
+            "mean": 0.008,
+            "std": 0.01,
             "p0": 0.0,
             "p10": 0.001,
             "p25": 0.001,
-            "p50": 0.004,
-            "p75": 0.008,
-            "p90": 0.019,
-            "p100": 0.097
+            "p50": 0.003,
+            "p75": 0.013,
+            "p90": 0.025,
+            "p100": 0.028
           },
           "precip_prob": {
-            "0.01": 0.222,
+            "0.01": 0.333,
             "0.10": 0.0,
             "0.25": 0.0,
             "0.50": 0.0
@@ -728,24 +728,24 @@
         ],
         "members": {
           "precip_in": [
-            0.007,
-            0.004,
+            0.01,
+            0.024,
             0.001,
-            0.003,
-            0.011,
-            0.031,
             0.001,
-            0.097,
+            0.027,
+            0.006,
             0.001,
+            0.023,
+            0.028,
             0.0,
-            0.007,
+            0.002,
             0.0,
             0.013,
             0.003,
-            0.001,
-            0.008,
-            0.004,
-            0.005
+            0.002,
+            0.003,
+            0.002,
+            0.004
           ]
         }
       }
@@ -835,8 +835,8 @@
       "tmax_f": null,
       "tmin_f": null,
       "wind_max_kt": null,
-      "precip_in": 0.0,
-      "init_time_utc": "2026-12-21T06",
+      "precip_in": 0.03,
+      "init_time_utc": "2026-12-21T12",
       "valid_range_utc": [
         "2026-12-22T06",
         "2026-12-23T06"
@@ -844,29 +844,29 @@
       "note": null,
       "precip_only": true,
       "pop": {
-        "p24": 0.207,
+        "p24": 0.636,
         "blocks": {
-          "06-12": 0.001,
-          "12-18": 0.197,
-          "18-00": 0.079,
-          "00-06": 0.022
+          "06-12": 0.041,
+          "12-18": 0.303,
+          "18-00": 0.414,
+          "00-06": 0.013
         },
         "n_members": null,
         "basis": "NBM QMD",
         "q24_in": {
           "10": 0.0,
           "25": 0.0,
-          "50": 0.0,
-          "75": 0.0,
-          "90": 0.04
+          "50": 0.03,
+          "75": 0.105,
+          "90": 0.224
         }
       }
     },
     "CONSENSUS": {
-      "tmax_f": 38.2,
-      "tmin_f": 25.1,
-      "wind_max_kt": 11.8,
-      "precip_in": 0.03,
+      "tmax_f": 38.0,
+      "tmin_f": 25.3,
+      "wind_max_kt": 11.7,
+      "precip_in": 0.04,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -957,7 +957,7 @@
   },
   "run_status": {
     "ok": false,
-    "checked_at_utc": "2026-12-21T19:15:14+00:00",
+    "checked_at_utc": "2026-12-21T20:15:11+00:00",
     "connectivity": true,
     "failed": [
       "GFS_MOS"
@@ -965,6 +965,6 @@
     "carried_over": [
       "GFS_MOS"
     ],
-    "message": "Connectivity issues: the update at 19:15Z couldn't reach some data sources; latest forecasts not pulled for GFS_MOS. Showing the last good forecasts for GFS_MOS."
+    "message": "Connectivity issues: the update at 20:15Z couldn't reach some data sources; latest forecasts not pulled for GFS_MOS. Showing the last good forecasts for GFS_MOS."
   }
 }
