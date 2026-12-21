@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-21T18:15:16+00:00",
+  "generated_at_utc": "2026-12-21T19:15:14+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -71,11 +71,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS_HRES": {
-      "tmax_f": 35.0,
-      "tmin_f": 27.5,
-      "wind_max_kt": 10.9,
+      "tmax_f": 35.9,
+      "tmin_f": 27.9,
+      "wind_max_kt": 10.4,
       "precip_in": 0.06,
-      "init_time_utc": "2026-12-21T06",
+      "init_time_utc": "2026-12-21T12",
       "valid_range_utc": [
         "2026-12-22T06",
         "2026-12-23T06"
@@ -126,7 +126,7 @@
       ],
       "stale": {
         "fetched_at_utc": "2026-12-21T15:15:29+00:00",
-        "error": "HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/mos.json?station=KLXL&model=GFS (Caused by ConnectTimeoutError(<HTTPSConnection(host='mesonet.agron.iastate.edu', port=443) at 0x168fbd1d0>, 'Connection to mesonet.agron.iastate.edu timed out. (connect timeout=60)'))"
+        "error": "HTTPSConnectionPool(host='mesonet.agron.iastate.edu', port=443): Max retries exceeded with url: /api/1/mos.json?station=KLXL&model=GFS (Caused by ConnectTimeoutError(<HTTPSConnection(host='mesonet.agron.iastate.edu', port=443) at 0x1626bc550>, 'Connection to mesonet.agron.iastate.edu timed out. (connect timeout=60)'))"
       }
     },
     "NBM": {
@@ -141,17 +141,17 @@
           "06-12": 0.02,
           "12-18": 0.2,
           "18-00": 0.36,
-          "00-06": 0.02
+          "00-06": 0.07
         },
         "n_members": null,
         "basis": "NBS P06",
         "p24_range": [
           0.36,
-          0.508
+          0.533
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-21T17",
+      "init_time_utc": "2026-12-21T18",
       "valid_range_utc": [
         "2026-12-22T06",
         "2026-12-23T06"
@@ -957,7 +957,7 @@
   },
   "run_status": {
     "ok": false,
-    "checked_at_utc": "2026-12-21T18:15:16+00:00",
+    "checked_at_utc": "2026-12-21T19:15:14+00:00",
     "connectivity": true,
     "failed": [
       "GFS_MOS"
@@ -965,6 +965,6 @@
     "carried_over": [
       "GFS_MOS"
     ],
-    "message": "Connectivity issues: the update at 18:15Z couldn't reach some data sources; latest forecasts not pulled for GFS_MOS. Showing the last good forecasts for GFS_MOS."
+    "message": "Connectivity issues: the update at 19:15Z couldn't reach some data sources; latest forecasts not pulled for GFS_MOS. Showing the last good forecasts for GFS_MOS."
   }
 }
