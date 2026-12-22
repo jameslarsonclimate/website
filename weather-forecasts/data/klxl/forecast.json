@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-22T21:15:14+00:00",
+  "generated_at_utc": "2026-12-22T22:15:21+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -98,28 +98,28 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "GFS_MOS": {
-      "tmax_f": 25.0,
-      "tmin_f": 18.0,
-      "wind_max_kt": 14.0,
+      "tmax_f": 22.0,
+      "tmin_f": 16.0,
+      "wind_max_kt": 15.0,
       "precip_in": 0.1,
-      "pop06_max_pct": 45,
+      "pop06_max_pct": 60,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.0,
-          "12-18": 0.26,
-          "18-00": 0.42,
-          "00-06": 0.45
+          "12-18": 0.28,
+          "18-00": 0.56,
+          "00-06": 0.6
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.45,
-          0.764
+          0.6,
+          0.873
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 1, 1] -> midpoints",
-      "init_time_utc": "2026-12-22T12",
+      "init_time_utc": "2026-12-22T18",
       "valid_range_utc": [
         "2026-12-23T06",
         "2026-12-24T06"
@@ -135,7 +135,7 @@
         "p24": null,
         "blocks": {
           "06-12": 0.0,
-          "12-18": 0.26,
+          "12-18": 0.31,
           "18-00": 0.8,
           "00-06": 0.58
         },
@@ -143,11 +143,11 @@
         "basis": "NBS P06",
         "p24_range": [
           0.8,
-          0.938
+          0.942
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-22T20",
+      "init_time_utc": "2026-12-22T21",
       "valid_range_utc": [
         "2026-12-23T06",
         "2026-12-24T06"
@@ -859,9 +859,9 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 27.0,
-      "tmin_f": 12.6,
-      "wind_max_kt": 18.1,
+      "tmax_f": 26.4,
+      "tmin_f": 12.3,
+      "wind_max_kt": 18.2,
       "precip_in": 0.19,
       "method": {
         "tmax_f": {
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-22T21:15:14+00:00",
+    "checked_at_utc": "2026-12-22T22:15:21+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
