@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T21:15:16+00:00",
+  "generated_at_utc": "2026-12-23T22:15:14+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -98,28 +98,28 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "GFS_MOS": {
-      "tmax_f": 20.0,
+      "tmax_f": 17.0,
       "tmin_f": 13.0,
-      "wind_max_kt": 17.0,
-      "precip_in": 0.0,
-      "pop06_max_pct": 36,
+      "wind_max_kt": 16.0,
+      "precip_in": 0.05,
+      "pop06_max_pct": 39,
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.36,
-          "12-18": 0.09,
+          "06-12": 0.39,
+          "12-18": 0.12,
           "18-00": 0.01,
           "00-06": 0.01
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.36,
-          0.429
+          0.39,
+          0.474
         ]
       },
-      "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-23T12",
+      "precip_note": "MOS Q06 categories [1, 0, 0, 0] -> midpoints",
+      "init_time_utc": "2026-12-23T18",
       "valid_range_utc": [
         "2026-12-24T06",
         "2026-12-25T06"
@@ -147,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-23T20",
+      "init_time_utc": "2026-12-23T21",
       "valid_range_utc": [
         "2026-12-24T06",
         "2026-12-25T06"
@@ -859,10 +859,10 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 16.6,
+      "tmax_f": 16.1,
       "tmin_f": 7.2,
-      "wind_max_kt": 18.5,
-      "precip_in": 0.04,
+      "wind_max_kt": 18.3,
+      "precip_in": 0.05,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-23T21:15:16+00:00",
+    "checked_at_utc": "2026-12-23T22:15:14+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
