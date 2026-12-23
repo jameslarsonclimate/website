@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-23T16:15:13+00:00",
+  "generated_at_utc": "2026-12-23T17:15:34+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -85,11 +85,11 @@
       "note": "not in the consensus"
     },
     "GFS": {
-      "tmax_f": 14.3,
-      "tmin_f": 11.0,
-      "wind_max_kt": 18.7,
-      "precip_in": 0.03,
-      "init_time_utc": "2026-12-23T06",
+      "tmax_f": 14.7,
+      "tmin_f": 11.4,
+      "wind_max_kt": 18.3,
+      "precip_in": 0.04,
+      "init_time_utc": "2026-12-23T12",
       "valid_range_utc": [
         "2026-12-24 06:00:00",
         "2026-12-25 06:00:00"
@@ -147,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-23T15",
+      "init_time_utc": "2026-12-23T16",
       "valid_range_utc": [
         "2026-12-24T06",
         "2026-12-25T06"
@@ -859,10 +859,10 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 16.3,
-      "tmin_f": 7.0,
-      "wind_max_kt": 18.7,
-      "precip_in": 0.03,
+      "tmax_f": 16.4,
+      "tmin_f": 7.1,
+      "wind_max_kt": 18.6,
+      "precip_in": 0.04,
       "method": {
         "tmax_f": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-23T16:15:13+00:00",
+    "checked_at_utc": "2026-12-23T17:15:34+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
