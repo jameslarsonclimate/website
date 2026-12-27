@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T19:15:18+00:00",
+  "generated_at_utc": "2026-12-27T20:15:15+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -32,11 +32,11 @@
   },
   "models": {
     "HRRR": {
-      "tmax_f": 29.4,
-      "tmin_f": 20.7,
-      "wind_max_kt": 10.7,
+      "tmax_f": 31.5,
+      "tmin_f": 24.6,
+      "wind_max_kt": 11.1,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-27T12",
+      "init_time_utc": "2026-12-27T18",
       "valid_range_utc": [
         "2026-12-28 06:00:00",
         "2026-12-29 06:00:00"
@@ -58,11 +58,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS": {
-      "tmax_f": 29.9,
-      "tmin_f": 13.5,
-      "wind_max_kt": 9.0,
+      "tmax_f": 30.7,
+      "tmin_f": 18.2,
+      "wind_max_kt": 8.6,
       "precip_in": 0.02,
-      "init_time_utc": "2026-12-27T06",
+      "init_time_utc": "2026-12-27T12",
       "valid_range_utc": [
         "2026-12-28 06:00:00",
         "2026-12-29 06:00:00"
@@ -832,7 +832,7 @@
       "tmin_f": null,
       "wind_max_kt": null,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-27T06",
+      "init_time_utc": "2026-12-27T12",
       "valid_range_utc": [
         "2026-12-28T06",
         "2026-12-29T06"
@@ -840,11 +840,11 @@
       "note": null,
       "precip_only": true,
       "pop": {
-        "p24": 0.056,
+        "p24": 0.048,
         "blocks": {
-          "06-12": 0.002,
-          "12-18": 0.105,
-          "18-00": 0.016,
+          "06-12": 0.0,
+          "12-18": 0.042,
+          "18-00": 0.017,
           "00-06": 0.004
         },
         "n_members": null,
@@ -859,8 +859,8 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 32.7,
-      "tmin_f": 17.2,
+      "tmax_f": 33.0,
+      "tmin_f": 19.5,
       "wind_max_kt": 9.5,
       "precip_in": 0.01,
       "method": {
@@ -891,20 +891,21 @@
             "HRRR",
             "RRFS",
             "IFS",
-            "GFS",
             "GFS_MOS",
             "NBM",
             "ENS"
           ],
           "weights": {
-            "HRRR": 0.15,
-            "RRFS": 0.129,
-            "IFS": 0.15,
-            "GFS": 0.127,
-            "GFS_MOS": 0.139,
-            "NBM": 0.155,
-            "ENS": 0.15
-          }
+            "HRRR": 0.172,
+            "RRFS": 0.148,
+            "IFS": 0.171,
+            "GFS_MOS": 0.16,
+            "NBM": 0.177,
+            "ENS": 0.172
+          },
+          "excluded_outliers": [
+            "GFS"
+          ]
         },
         "wind_max_kt": {
           "method": "bias-corrected (n_eff/(n_eff+3) of each model's decay-weighted mean error), 1/(MAE+0.5) weighted",
@@ -953,7 +954,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-27T19:15:18+00:00",
+    "checked_at_utc": "2026-12-27T20:15:15+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
