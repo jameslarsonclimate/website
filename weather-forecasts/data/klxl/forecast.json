@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-27T21:15:24+00:00",
+  "generated_at_utc": "2026-12-27T22:15:18+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -102,24 +102,24 @@
       "tmin_f": 23.0,
       "wind_max_kt": 6.0,
       "precip_in": 0.0,
-      "pop06_max_pct": 12,
+      "pop06_max_pct": 11,
       "pop": {
         "p24": null,
         "blocks": {
           "06-12": 0.0,
-          "12-18": 0.11,
-          "18-00": 0.12,
-          "00-06": 0.03
+          "12-18": 0.06,
+          "18-00": 0.11,
+          "00-06": 0.04
         },
         "n_members": null,
         "basis": "GFS MOS P06",
         "p24_range": [
-          0.12,
-          0.24
+          0.11,
+          0.197
         ]
       },
       "precip_note": "MOS Q06 categories [0, 0, 0, 0] -> midpoints",
-      "init_time_utc": "2026-12-27T12",
+      "init_time_utc": "2026-12-27T18",
       "valid_range_utc": [
         "2026-12-28T06",
         "2026-12-29T06"
@@ -134,7 +134,7 @@
       "pop": {
         "p24": null,
         "blocks": {
-          "06-12": 0.11,
+          "06-12": 0.09,
           "12-18": 0.14,
           "18-00": 0.07,
           "00-06": 0.0
@@ -143,11 +143,11 @@
         "basis": "NBS P06",
         "p24_range": [
           0.14,
-          0.288
+          0.272
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-27T20",
+      "init_time_utc": "2026-12-27T21",
       "valid_range_utc": [
         "2026-12-28T06",
         "2026-12-29T06"
@@ -954,7 +954,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-27T21:15:24+00:00",
+    "checked_at_utc": "2026-12-27T22:15:18+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
