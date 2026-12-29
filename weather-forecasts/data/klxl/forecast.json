@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-29T20:15:10+00:00",
+  "generated_at_utc": "2026-12-29T21:15:26+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -45,11 +45,11 @@
       "temp_source": "instantaneous 2 m T"
     },
     "RRFS": {
-      "tmax_f": 31.5,
-      "tmin_f": 25.1,
-      "wind_max_kt": 8.5,
+      "tmax_f": 32.2,
+      "tmin_f": 29.0,
+      "wind_max_kt": 8.9,
       "precip_in": 0.0,
-      "init_time_utc": "2026-12-29T12",
+      "init_time_utc": "2026-12-29T18",
       "valid_range_utc": [
         "2026-12-30 06:00:00",
         "2026-12-31 06:00:00"
@@ -127,7 +127,7 @@
     },
     "NBM": {
       "tmax_f": 31.0,
-      "tmin_f": 18.0,
+      "tmin_f": 21.0,
       "wind_max_kt": 6.0,
       "precip_in": 0.0,
       "pop06_max_pct": 0,
@@ -147,7 +147,7 @@
         ]
       },
       "precip_note": "NBS Q06 amounts",
-      "init_time_utc": "2026-12-29T18",
+      "init_time_utc": "2026-12-29T20",
       "valid_range_utc": [
         "2026-12-30T06",
         "2026-12-31T06"
@@ -752,7 +752,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2026-12-29T12",
+      "init_time_utc": "2026-12-29T18",
       "valid_range_utc": [
         "2026-12-30T06",
         "2026-12-31T06"
@@ -781,8 +781,8 @@
             "p25": 0.0,
             "p50": 0.002,
             "p75": 0.002,
-            "p90": 0.005,
-            "p100": 0.007
+            "p90": 0.004,
+            "p100": 0.005
           },
           "precip_prob": {
             "0.01": 0.0,
@@ -792,37 +792,37 @@
           }
         },
         "member_names": [
+          "RRFS 18Z",
+          "RRFS m001 18Z",
+          "RRFS m002 18Z",
+          "RRFS m003 18Z",
+          "RRFS m004 18Z",
+          "RRFS m005 18Z",
+          "HRRR 18Z",
           "RRFS 12Z",
           "RRFS m001 12Z",
           "RRFS m002 12Z",
           "RRFS m003 12Z",
           "RRFS m004 12Z",
           "RRFS m005 12Z",
-          "HRRR 12Z",
-          "RRFS 06Z",
-          "RRFS m001 06Z",
-          "RRFS m002 06Z",
-          "RRFS m003 06Z",
-          "RRFS m004 06Z",
-          "RRFS m005 06Z",
-          "HRRR 06Z"
+          "HRRR 12Z"
         ],
         "members": {
           "precip_in": [
+            0.002,
+            0.0,
+            0.0,
+            0.002,
+            0.0,
+            0.0,
+            0.004,
             0.002,
             0.002,
             0.0,
             0.005,
             0.002,
             0.002,
-            0.004,
-            0.002,
-            0.0,
-            0.0,
-            0.002,
-            0.0,
-            0.0,
-            0.007
+            0.004
           ]
         }
       }
@@ -859,8 +859,8 @@
       }
     },
     "CONSENSUS": {
-      "tmax_f": 33.0,
-      "tmin_f": 20.8,
+      "tmax_f": 33.1,
+      "tmin_f": 21.8,
       "wind_max_kt": 7.7,
       "precip_in": 0.0,
       "method": {
@@ -953,7 +953,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2026-12-29T20:15:10+00:00",
+    "checked_at_utc": "2026-12-29T21:15:26+00:00",
     "connectivity": false,
     "failed": [],
     "carried_over": []
