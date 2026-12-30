@@ -6688,7 +6688,7 @@
     }
   },
   "period_start": "2026-11-25",
-  "generated_at_utc": "2026-12-30T20:15:16+00:00",
+  "generated_at_utc": "2026-12-30T21:15:13+00:00",
   "observations": [
     {
       "date": "2026-11-25",
@@ -12140,11 +12140,11 @@
   },
   "today": {
     "date": "2026-12-30",
-    "through_utc": "2026-12-30T19:55",
-    "n_obs": 14,
+    "through_utc": "2026-12-30T20:55",
+    "n_obs": 15,
     "provisional": true,
     "obs": {
-      "tmax_f": 30,
+      "tmax_f": 32,
       "tmin_f": 28,
       "wind_max_kt": 8,
       "precip_in": 0.0
@@ -12158,12 +12158,12 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": -1,
+          "tmax_f": -3,
           "tmin_f": -2,
           "wind_max_kt": 0,
           "precip_in": 0.0
         },
-        "points": 3.0,
+        "points": 5.0,
         "run": "2026-12-29T23:18:12+00:00"
       },
       "RRFS": {
@@ -12174,12 +12174,12 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 2,
+          "tmax_f": 0,
           "tmin_f": 1,
           "wind_max_kt": 1,
           "precip_in": 0.0
         },
-        "points": 3.5,
+        "points": 1.5,
         "run": "2026-12-29T23:18:12+00:00"
       },
       "IFS": {
@@ -12190,12 +12190,12 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 0,
+          "tmax_f": -2,
           "tmin_f": -4,
           "wind_max_kt": -1,
           "precip_in": 0.0
         },
-        "points": 4.5,
+        "points": 6.5,
         "run": "2026-12-29T23:18:12+00:00"
       },
       "IFS_HRES": {
@@ -12206,12 +12206,12 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 0,
+          "tmax_f": -2,
           "tmin_f": -4,
           "wind_max_kt": -1,
           "precip_in": 0.0
         },
-        "points": 4.5,
+        "points": 6.5,
         "run": "2026-12-29T23:18:12+00:00"
       },
       "GFS": {
@@ -12222,12 +12222,12 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 0,
+          "tmax_f": -2,
           "tmin_f": -11,
           "wind_max_kt": 0,
           "precip_in": 0.0
         },
-        "points": 11.0,
+        "points": 13.0,
         "run": "2026-12-29T23:18:12+00:00"
       },
       "GFS_MOS": {
@@ -12238,12 +12238,12 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 6,
+          "tmax_f": 4,
           "tmin_f": -8,
           "wind_max_kt": -2,
           "precip_in": 0.0
         },
-        "points": 15.0,
+        "points": 13.0,
         "run": "2026-12-29T23:18:12+00:00"
       },
       "NBM": {
@@ -12254,7 +12254,7 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 1,
+          "tmax_f": -1,
           "tmin_f": -7,
           "wind_max_kt": -2,
           "precip_in": 0.0
@@ -12270,7 +12270,7 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 1,
+          "tmax_f": -1,
           "tmin_f": -4,
           "wind_max_kt": 0,
           "precip_in": 0.0
@@ -12286,7 +12286,7 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 1,
+          "tmax_f": -1,
           "tmin_f": -5,
           "wind_max_kt": 1,
           "precip_in": 0.0
@@ -12302,12 +12302,12 @@
           "precip_in": 0.0
         },
         "error": {
-          "tmax_f": 3,
+          "tmax_f": 1,
           "tmin_f": -6,
           "wind_max_kt": 0,
           "precip_in": 0.0
         },
-        "points": 9.0,
+        "points": 7.0,
         "run": "2026-12-29T23:18:12+00:00"
       }
     }
