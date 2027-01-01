@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T18:15:48+00:00",
+  "generated_at_utc": "2027-01-01T19:15:48+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -71,11 +71,11 @@
       "temp_source": "2 m T + interval max/min fields"
     },
     "IFS_HRES": {
-      "tmax_f": 34.2,
-      "tmin_f": 25.4,
-      "wind_max_kt": 13.8,
+      "tmax_f": 34.1,
+      "tmin_f": 29.2,
+      "wind_max_kt": 13.7,
       "precip_in": 0.0,
-      "init_time_utc": "2027-01-01T06",
+      "init_time_utc": "2027-01-01T12",
       "valid_range_utc": [
         "2027-01-02T06",
         "2027-01-03T06"
@@ -644,7 +644,7 @@
       "wind_max_kt": null,
       "precip_in": 0.0,
       "precip_mean_in": 0.0,
-      "init_time_utc": "2027-01-01T06",
+      "init_time_utc": "2027-01-01T12",
       "valid_range_utc": [
         "2027-01-02T06",
         "2027-01-03T06"
@@ -652,7 +652,7 @@
       "note": "median of 18 members",
       "precip_only": true,
       "pop": {
-        "p24": 0.0,
+        "p24": 0.056,
         "blocks": {
           "06-12": null,
           "12-18": null,
@@ -667,17 +667,17 @@
         "stats": {
           "precip_in": {
             "mean": 0.002,
-            "std": 0.002,
+            "std": 0.003,
             "p0": 0.0,
             "p10": 0.0,
             "p25": 0.0,
             "p50": 0.001,
             "p75": 0.003,
             "p90": 0.004,
-            "p100": 0.007
+            "p100": 0.013
           },
           "precip_prob": {
-            "0.01": 0.0,
+            "0.01": 0.056,
             "0.10": 0.0,
             "0.25": 0.0,
             "0.50": 0.0
@@ -709,20 +709,20 @@
             0.003,
             0.0,
             0.0,
-            0.007,
+            0.004,
             0.002,
             0.0,
+            0.013,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.005,
+            0.0,
+            0.0,
+            0.001,
             0.002,
-            0.001,
-            0.001,
-            0.0,
-            0.0,
-            0.007,
-            0.0,
-            0.0,
-            0.001,
-            0.003,
-            0.002
+            0.003
           ]
         }
       }
@@ -926,7 +926,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2027-01-01T18:15:48+00:00",
+    "checked_at_utc": "2027-01-01T19:15:48+00:00",
     "connectivity": false,
     "failed": [
       "NBM"
