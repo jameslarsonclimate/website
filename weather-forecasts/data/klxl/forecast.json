@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2027-01-01T16:15:50+00:00",
+  "generated_at_utc": "2027-01-01T17:15:42+00:00",
   "meta": {
     "page": "klxl",
     "site": "Little Falls, MN (KLXL)",
@@ -85,11 +85,11 @@
       "note": "not in the consensus"
     },
     "GFS": {
-      "tmax_f": 32.2,
-      "tmin_f": 25.1,
-      "wind_max_kt": 14.4,
+      "tmax_f": 32.3,
+      "tmin_f": 23.9,
+      "wind_max_kt": 14.7,
       "precip_in": 0.0,
-      "init_time_utc": "2027-01-01T06",
+      "init_time_utc": "2027-01-01T12",
       "valid_range_utc": [
         "2027-01-02 06:00:00",
         "2027-01-03 06:00:00"
@@ -841,7 +841,7 @@
     },
     "CONSENSUS": {
       "tmax_f": 35.3,
-      "tmin_f": 26.4,
+      "tmin_f": 26.2,
       "wind_max_kt": 14.2,
       "precip_in": 0.0,
       "method": {
@@ -926,7 +926,7 @@
   },
   "run_status": {
     "ok": true,
-    "checked_at_utc": "2027-01-01T16:15:50+00:00",
+    "checked_at_utc": "2027-01-01T17:15:42+00:00",
     "connectivity": false,
     "failed": [
       "NBM"
